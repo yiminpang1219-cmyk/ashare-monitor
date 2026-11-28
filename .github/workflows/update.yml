@@ -2,6 +2,7 @@ name: A股数据更新
 
 on:
   schedule:
+    # GitHub Actions 使用 UTC。北京时间 = UTC+8。
     - cron: '0,30 1,2,3,4,5,6 * * 1-5'
     - cron: '0 7 * * 1-5'
     - cron: '30 8 * * 1-5'
@@ -19,26 +20,33 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
       - name: 运行测试
         run: python -m unittest discover -s tests -v
+
       - name: 判断当前时段并更新数据
         shell: bash
         run: |
           HOUR=$(date -u +%H)
+          MIN=$(date -u +%M)
+          # 手动触发一律走全量；定时触发只在收盘后(UTC 08)走全量
+          # 每个脚本失败只记录、不中断整条链路（数据脚本本身会保留上次有效数据）
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$HOUR" = "08" ]; then
-            python run_update.py
-            python compute_indicators.py
-            python run_alerts.py
-            python run_stocks.py
-            python escape_top_bottom.py
-            python calibrate_alerts.py
-            python build_site.py
+            python run_update.py            || echo "::warning::run_update 返回非0，继续后续步骤"
+            python compute_indicators.py    || echo "::warning::compute_indicators 返回非0，继续"
+            python run_alerts.py            || echo "::warning::run_alerts 返回非0，继续"
+            python run_stocks.py            || echo "::warning::run_stocks 返回非0，继续"
+            python escape_top_bottom.py     || echo "::warning::escape_top_bottom 返回非0，继续"
+            python calibrate_alerts.py      || echo "::warning::calibrate_alerts 返回非0，继续"
+            python build_site.py            || echo "::warning::build_site 返回非0，继续"
           else
             python run_update.py --mode intraday
           fi
+
       - name: 提交数据变更
         shell: bash
         run: |
