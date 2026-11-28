@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T20:33:24+08:00",
-  "mode": "full",
+  "generated_at": "2026-11-28T15:08:54+00:00",
+  "mode": "intraday",
   "overall_status": "ok",
   "checks": {
     "quote_sources": {
@@ -17,105 +17,7 @@
         "detail": "返回 6 个指数"
       }
     },
-    "history_sources": {
-      "000001": [
-        {
-          "source": "eastmoney_history",
-          "status": "error",
-          "detail": "FetchError: 请求失败（RemoteDisconnected: Remote end closed connection without response）url=https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.000001&ut=fa5fd1943c7b386f172d6893dbbd1&fields1=f1%2Cf2%2C",
-          "elapsed_sec": 1.63
-        },
-        {
-          "source": "sina_history",
-          "status": "ok",
-          "rows": 3000,
-          "elapsed_sec": 0.46,
-          "meta": {
-            "dktotal": 3000
-          }
-        }
-      ],
-      "000300": [
-        {
-          "source": "eastmoney_history",
-          "status": "skipped",
-          "detail": "本轮该源已失败，跳过"
-        },
-        {
-          "source": "sina_history",
-          "status": "ok",
-          "rows": 3000,
-          "elapsed_sec": 0.51,
-          "meta": {
-            "dktotal": 3000
-          }
-        }
-      ],
-      "000905": [
-        {
-          "source": "eastmoney_history",
-          "status": "skipped",
-          "detail": "本轮该源已失败，跳过"
-        },
-        {
-          "source": "sina_history",
-          "status": "ok",
-          "rows": 3000,
-          "elapsed_sec": 0.55,
-          "meta": {
-            "dktotal": 3000
-          }
-        }
-      ],
-      "000852": [
-        {
-          "source": "eastmoney_history",
-          "status": "skipped",
-          "detail": "本轮该源已失败，跳过"
-        },
-        {
-          "source": "sina_history",
-          "status": "ok",
-          "rows": 2946,
-          "elapsed_sec": 0.53,
-          "meta": {
-            "dktotal": 2946
-          }
-        }
-      ],
-      "399006": [
-        {
-          "source": "eastmoney_history",
-          "status": "skipped",
-          "detail": "本轮该源已失败，跳过"
-        },
-        {
-          "source": "sina_history",
-          "status": "ok",
-          "rows": 3000,
-          "elapsed_sec": 0.5,
-          "meta": {
-            "dktotal": 3000
-          }
-        }
-      ],
-      "000688": [
-        {
-          "source": "eastmoney_history",
-          "status": "skipped",
-          "detail": "本轮该源已失败，跳过"
-        },
-        {
-          "source": "sina_history",
-          "status": "ok",
-          "rows": 1673,
-          "elapsed_sec": 0.41,
-          "meta": {
-            "dktotal": 1673
-          }
-        }
-      ]
-    },
+    "history_sources": {},
     "quote_consistency": {
       "000001": {
         "prices": {
@@ -178,19 +80,8 @@
       "history_source": "sina_history",
       "history_attempts": [
         {
-          "source": "eastmoney_history",
-          "status": "error",
-          "detail": "FetchError: 请求失败（RemoteDisconnected: Remote end closed connection without response）url=https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.000001&ut=fa5fd1943c7b386f172d6893dbbd1&fields1=f1%2Cf2%2C",
-          "elapsed_sec": 1.63
-        },
-        {
-          "source": "sina_history",
-          "status": "ok",
-          "rows": 3000,
-          "elapsed_sec": 0.46,
-          "meta": {
-            "dktotal": 3000
-          }
+          "source": "intraday",
+          "status": "reuse_local_history"
         }
       ],
       "quality": {
@@ -243,18 +134,8 @@
       "history_source": "sina_history",
       "history_attempts": [
         {
-          "source": "eastmoney_history",
-          "status": "skipped",
-          "detail": "本轮该源已失败，跳过"
-        },
-        {
-          "source": "sina_history",
-          "status": "ok",
-          "rows": 3000,
-          "elapsed_sec": 0.51,
-          "meta": {
-            "dktotal": 3000
-          }
+          "source": "intraday",
+          "status": "reuse_local_history"
         }
       ],
       "quality": {
@@ -307,18 +188,8 @@
       "history_source": "sina_history",
       "history_attempts": [
         {
-          "source": "eastmoney_history",
-          "status": "skipped",
-          "detail": "本轮该源已失败，跳过"
-        },
-        {
-          "source": "sina_history",
-          "status": "ok",
-          "rows": 3000,
-          "elapsed_sec": 0.55,
-          "meta": {
-            "dktotal": 3000
-          }
+          "source": "intraday",
+          "status": "reuse_local_history"
         }
       ],
       "quality": {
@@ -371,18 +242,8 @@
       "history_source": "sina_history",
       "history_attempts": [
         {
-          "source": "eastmoney_history",
-          "status": "skipped",
-          "detail": "本轮该源已失败，跳过"
-        },
-        {
-          "source": "sina_history",
-          "status": "ok",
-          "rows": 2946,
-          "elapsed_sec": 0.53,
-          "meta": {
-            "dktotal": 2946
-          }
+          "source": "intraday",
+          "status": "reuse_local_history"
         }
       ],
       "quality": {
@@ -435,18 +296,8 @@
       "history_source": "sina_history",
       "history_attempts": [
         {
-          "source": "eastmoney_history",
-          "status": "skipped",
-          "detail": "本轮该源已失败，跳过"
-        },
-        {
-          "source": "sina_history",
-          "status": "ok",
-          "rows": 3000,
-          "elapsed_sec": 0.5,
-          "meta": {
-            "dktotal": 3000
-          }
+          "source": "intraday",
+          "status": "reuse_local_history"
         }
       ],
       "quality": {
@@ -500,18 +351,8 @@
       "history_source": "sina_history",
       "history_attempts": [
         {
-          "source": "eastmoney_history",
-          "status": "skipped",
-          "detail": "本轮该源已失败，跳过"
-        },
-        {
-          "source": "sina_history",
-          "status": "ok",
-          "rows": 1673,
-          "elapsed_sec": 0.41,
-          "meta": {
-            "dktotal": 1673
-          }
+          "source": "intraday",
+          "status": "reuse_local_history"
         }
       ],
       "quality": {
