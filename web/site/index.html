@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A股市场技术监测与系统性风险预警平台 - 大盘、板块、个股多维度风险监测">
+<title>观市 · A股风险监测平台</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <!-- 顶部栏 -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">观</span>
+        <div><div class="brand-name">观市</div><div class="brand-sub">A股风险监测平台</div></div>
+      </div>
+      <div class="topbar-right">
+        <div class="status-pill" id="dataStatus"><span class="dot"></span><span>数据加载中</span></div>
+        <button class="menu-toggle" id="menuToggle" aria-label="菜单">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 导航 -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="nav-item active" data-view="overview" href="#overview">市场总览</a>
+      <a class="nav-item" data-view="indices" href="#indices">指数技术</a>
+      <a class="nav-item" data-view="breadth" href="#breadth">市场宽度</a>
+      <a class="nav-item" data-view="sectors" href="#sectors">板块轮动</a>
+      <a class="nav-item" data-view="stocks" href="#stocks">个股态势</a>
+      <a class="nav-item" data-view="alerts" href="#alerts">预警历史</a>
+      <a class="nav-item" data-view="status" href="#status">数据状态</a>
+    </div>
+  </nav>
+
+  <!-- 主内容 -->
+  <main class="main" id="main">
+    <!-- ============ 视图1：市场总览 ============ -->
+    <section class="view active" id="view-overview">
+      <div class="page-head">
+        <div><h1>市场总览</h1><p class="subtitle">每天两分钟，看懂当前市场环境</p></div>
+        <div class="asof" id="overview-asof"></div>
+      </div>
+
+      <!-- 风险等级 Hero -->
+      <div class="hero-card" id="riskHero">
+        <div class="hero-left">
+          <div class="hero-label">当前市场风险等级</div>
+          <div class="hero-level" id="heroLevel">—</div>
+          <div class="hero-desc" id="heroDesc">加载中…</div>
+        </div>
+        <div class="hero-right">
+          <div class="score-ring" id="scoreRing">
+            <svg viewBox="0 0 120 120" width="120" height="120">
+              <circle cx="60" cy="60" r="52" fill="none" stroke="#eef1f5" stroke-width="10"/>
+              <circle id="scoreArc" cx="60" cy="60" r="52" fill="none" stroke="#2e7d32"
+                      stroke-width="10" stroke-linecap="round" stroke-dasharray="326.7"
+                      stroke-dashoffset="326.7" transform="rotate(-90 60 60)"/>
+            </svg>
+            <div class="score-num" id="heroScore">—</div>
+          </div>
+          <div class="score-caption">风险评分 0–100</div>
+        </div>
+      </div>
+
+      <!-- 评分分项 -->
+      <div class="card">
+        <div class="card-head"><h2>风险评分构成</h2><span class="hint">权重为初始设计值，未经长期回测</span></div>
+        <div class="score-bars" id="scoreBars"></div>
+      </div>
+
+      <!-- 六大指数 -->
+      <div class="card">
+        <div class="card-head"><h2>六大核心指数</h2><span class="hint">红涨绿跌 · 数据截止见顶部</span></div>
+        <div class="index-grid" id="overviewIndices"></div>
+      </div>
+
+      <!-- 两栏：诊断 + 板块 -->
+      <div class="two-col">
+        <div class="card">
+          <div class="card-head"><h2>今日市场诊断</h2><span class="tag tag-auto">自动生成</span></div>
+          <div class="diagnosis" id="diagnosis">加载中…</div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h2>板块轮动提示</h2><span class="hint">申万一级行业 31 个</span></div>
+          <div id="overviewScenarios"></div>
+          <div class="board-mini" id="boardMini"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 视图2：指数技术 ============ -->
+    <section class="view" id="view-indices">
+      <div class="page-head">
+        <div><h1>指数技术分析</h1><p class="subtitle">K线、成交量与五大类技术指标</p></div>
+        <div class="asof" id="indices-asof"></div>
+      </div>
+      <div class="tabbar" id="indexTabs"></div>
+      <div class="card">
+        <div class="card-head">
+          <h2 id="chartTitle">—</h2>
+          <div class="chart-controls">
+            <label>叠加指标</label>
+            <button class="chip active" data-layer="ma">均线</button>
+            <button class="chip" data-layer="boll">布林带</button>
+          </div>
+        </div>
+        <div class="chart-wrap" id="klineWrap"><canvas id="klineChart"></canvas></div>
+        <div class="chart-legend" id="klineLegend"></div>
+      </div>
+      <div class="chart-grid">
+        <div class="card"><div class="card-head"><h3>MACD</h3><span class="hint">DIF/DEA 与柱</span></div>
+          <div class="chart-wrap sm"><canvas id="macdChart"></canvas></div></div>
+        <div class="card"><div class="card-head"><h3>RSI</h3><span class="hint">6/12 日</span></div>
+          <div class="chart-wrap sm"><canvas id="rsiChart"></canvas></div></div>
+        <div class="card"><div class="card-head"><h3>KDJ</h3><span class="hint">K/D/J</span></div>
+          <div class="chart-wrap sm"><canvas id="kdjChart"></canvas></div></div>
+        <div class="card"><div class="card-head"><h3>ATR</h3><span class="hint">真实波幅</span></div>
+          <div class="chart-wrap sm"><canvas id="atrChart"></canvas></div></div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h2>指标状态与信号</h2><span class="hint">仅用截至当日的数据计算</span></div>
+        <div id="indicatorPanel"></div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h2>近期触发信号</h2><span class="hint">信号含义见下方说明</span></div>
+        <div id="signalLog"></div>
+      </div>
+    </section>
+
+    <!-- ============ 视图3：市场宽度 ============ -->
+    <section class="view" id="view-breadth">
+      <div class="page-head">
+        <div><h1>市场宽度</h1><p class="subtitle">指数之外的赚钱效应：上涨下跌家数与板块广度</p></div>
+      </div>
+      <div class="notice">📌 口径说明：涨跌家数来自腾讯申万一级行业 31 个板块的成分股汇总，并非逐笔全市场统计；此处如实显示覆盖范围。</div>
+      <div class="card" id="breadthStats"></div>
+      <div class="card">
+        <div class="card-head"><h2>全行业涨跌分布</h2><span class="hint">红涨绿跌 · 当日</span></div>
+        <div class="heatmap" id="breadthHeatmap"></div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h2>行业20日强弱</h2><span class="hint">近20个交易日累计涨跌幅</span></div>
+        <div class="rank-list" id="breadthRank"></div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h2>指数与个股背离观察</h2></div>
+        <div id="breadthDivergence"></div>
+      </div>
+    </section>
+
+    <!-- ============ 视图4：板块轮动 ============ -->
+    <section class="view" id="view-sectors">
+      <div class="page-head">
+        <div><h1>板块轮动</h1><p class="subtitle">申万一级行业 31 个 · 多周期强弱与风格切换</p></div>
+      </div>
+      <div class="notice">📌 「主力净额」按单笔成交金额分档统计，不等于真实资金净流入；本页用「主力口径净额」表述，不据此断定资金流向。</div>
+      <div class="tabbar" id="sectorPeriodTabs">
+        <button class="tab active" data-period="pct_change">当日</button>
+        <button class="tab" data-period="pct_5d">近5日</button>
+        <button class="tab" data-period="pct_20d">近20日</button>
+        <button class="tab" data-period="pct_60d">近60日</button>
+      </div>
+      <div class="card">
+        <div class="card-head"><h2>行业涨跌幅热力图</h2><span class="hint" id="sectorPeriodLabel">当日</span></div>
+        <div class="heatmap" id="sectorHeatmap"></div>
+      </div>
+      <div class="two-col">
+        <div class="card"><div class="card-head"><h3>强弱排行</h3></div><div class="rank-list" id="sectorRank"></div></div>
+        <div class="card"><div class="card-head"><h3>风险情景识别</h3></div><div id="sectorScenarios"></div></div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h2>重点板块对照</h2><span class="hint">银行 / 半导体 / 红利等风格切换观察</span></div>
+        <div id="sectorCompare"></div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h2>行业明细</h2><span class="hint">点击行业可查看主力口径净额与成分股涨跌</span></div>
+        <div class="table-scroll"><table class="data-table" id="sectorTable"></table></div>
+      </div>
+    </section>
+
+    <!-- ============ 视图5：个股态势 ============ -->
+    <section class="view" id="view-stocks">
+      <div class="page-head">
+        <div><h1>个股近期态势</h1><p class="subtitle">最多 10 支 · 趋势、相对强弱与风险信号</p></div>
+      </div>
+      <div class="notice">📌 个股采用腾讯前复权价格（消除分红送转造成的价格断点）。修改关注列表请编辑项目根目录 watchlist.json 后运行 python run_stocks.py。本页只描述态势，不给买卖建议。</div>
+      <div class="table-scroll card"><table class="data-table" id="stockTable"></table></div>
+      <h2 class="section-title">逐支解读</h2>
+      <div class="stock-cards" id="stockCards"></div>
+    </section>
+
+    <!-- ============ 视图6：预警历史 ============ -->
+    <section class="view" id="view-alerts">
+      <div class="page-head">
+        <div><h1>预警历史</h1><p class="subtitle">每日风险评分与等级变化记录</p></div>
+      </div>
+      <div class="notice">📌 预警历史按数据日期去重，同日重复运行只保留一条。当前记录数有限，随着系统持续运行会逐渐积累。</div>
+      <div class="card">
+        <div class="card-head"><h2>评分变化时间线</h2></div>
+        <div id="alertTimeline"></div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h2>历史记录明细</h2></div>
+        <div class="table-scroll"><table class="data-table" id="alertTable"></table></div>
+      </div>
+    </section>
+
+    <!-- ============ 视图7：数据状态 ============ -->
+    <section class="view" id="view-status">
+      <div class="page-head">
+        <div><h1>数据源状态</h1><p class="subtitle">数据真实性、时效性与质量问题</p></div>
+      </div>
+      <div class="card" id="statusSummary"></div>
+      <div class="card">
+        <div class="card-head"><h2>六大指数数据质量</h2><span class="hint">重复日期、价格逻辑、交叉验证</span></div>
+        <div class="table-scroll"><table class="data-table" id="qualityTable"></table></div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h2>已知限制</h2></div>
+        <div id="knownLimits"></div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h2>研究结论索引</h2><span class="hint">回测与校准报告</span></div>
+        <div class="research-links">
+          <a href="backtest_report.html" target="_blank">短期大跌信号回测报告 →</a>
+          <a href="escape_top_bottom_report.html" target="_blank">逃顶组合与底部金叉验证 →</a>
+          <a href="alert_calibration.html" target="_blank">一周预警窗口校准 →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div id="footTime"></div>
+    <div>免责声明：本网站基于公开行情数据的量化统计与规则判断，仅供个人市场监测参考，不构成投资建议。市场有风险，投资需谨慎；过往表现不预示未来收益。</div>
+  </footer>
+</div>
+
+<script src="site_data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

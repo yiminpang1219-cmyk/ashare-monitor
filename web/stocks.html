@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>个股近期态势 · A股风险监测</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--border:#e3e6ea;--text:#1c2430;--muted:#667085;--up:#c62828;--down:#2e7d32}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.65}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 18px 60px}
+h1{font-size:23px;margin:0 0 4px}h2{font-size:17px;margin:26px 0 12px}
+.sub{color:var(--muted);margin-bottom:18px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin-bottom:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:right;padding:9px 8px;border-bottom:1px solid var(--border);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--muted);font-weight:500;font-size:12px;background:#fafbfc}
+.up{color:var(--up);font-weight:600}.down{color:var(--down);font-weight:600}.flat{color:var(--muted)}
+.scroll{overflow-x:auto}.muted{color:var(--muted);font-size:13px}
+.tag{display:inline-block;padding:2px 8px;border-radius:9px;font-size:11px;margin:2px 5px 2px 0;background:#edf1f5;color:#41506a}
+.tag.w{background:#fff2e2;color:#a65a00}.tag.g{background:#eaf6ec;color:#256b31}
+.nav a{color:#1d4ed8;text-decoration:none;margin-right:16px}
+.foot{color:var(--muted);font-size:12px;margin-top:26px;line-height:1.8}
+@media(max-width:640px){.wrap{padding:18px 12px 40px}h1{font-size:19px}}
+</style>
+</head>
+<body><div class="wrap">
+<div class="nav"><a href="index.html">基础数据</a><a href="alerts.html">市场总览</a><a href="stocks.html">个股态势</a><a href="escape_top_bottom_report.html">逃顶/底部验证</a><a href="alert_calibration.html">预警校准</a><a href="backtest_report.html">大跌回测</a></div>
+<h1>个股近期态势</h1>
+<div class="sub">最多10支，编辑项目根目录 watchlist.json 后运行 python run_stocks.py 刷新。个股采用前复权（新浪备份为不复权，已标注）。</div>
+<div id="warn"></div>
+<div class="card scroll"><table><thead><tr>
+<th>股票</th><th>收盘</th><th>近5日</th><th>近20日</th><th>近60日</th>
+<th>超沪深300(20日)</th><th>60日位置</th><th>趋势</th><th>数据源</th>
+</tr></thead><tbody id="tbl"></tbody></table></div>
+<h2>逐支解读</h2><div class="grid" id="cards"></div>
+<div class="foot" id="foot"></div>
+</div>
+<script src="stocks_snapshot.js"></script>
+<script>
+(function(){
+  var d=window.__ASHARE_DATA__;
+  if(!d){document.getElementById('warn').innerHTML='<div class="card" style="border-left:4px solid #c62828">个股数据未生成。请先运行 <b>python run_stocks.py</b>。</div>';return;}
+  document.getElementById('tbl').innerHTML=(d.stocks||[]).map(function(s){
+    return '<tr><td><b>'+esc(s.name)+'</b> <span class="muted">'+esc(s.code)+'</span></td><td>'+num(s.close)+'</td>'+
+      '<td>'+pct(s.return_5d)+'</td><td>'+pct(s.return_20d)+'</td><td>'+pct(s.return_60d)+'</td>'+
+      '<td>'+pct(s.excess_20d_vs_hs300)+'</td><td>'+esc(s.pos60)+'/100</td><td>'+esc(s.trend)+'</td><td class="muted">'+esc(s.adjustment)+'</td></tr>';
+  }).join('');
+  document.getElementById('cards').innerHTML=(d.stocks||[]).map(function(s){
+    var w=(s.warnings||[]).map(function(x){return '<span class="tag w">'+esc(x)+'</span>'}).join('');
+    var g=(s.positives||[]).map(function(x){return '<span class="tag g">'+esc(x)+'</span>'}).join('');
+    return '<div class="card"><div style="font-size:16px;font-weight:650;margin-bottom:6px">'+esc(s.name)+' <span class="muted" style="font-size:12px">'+esc(s.code)+' · '+esc(s.sector)+'</span></div>'+
+      '<div class="muted">数据日期 '+esc(s.date)+' · '+esc(s.source)+' · '+esc(s.adjustment)+'口径</div>'+
+      '<p>'+esc(s.summary)+'</p><div>'+w+g+'</div>'+
+      '<div class="muted" style="margin-top:8px">'+esc(s.note)+'</div></div>';
+  }).join('');
+  document.getElementById('foot').innerHTML='生成时间：'+esc(d.generated_at)+' ｜ 基准：'+esc(d.benchmark)+
+    '（5日 '+esc(d.benchmark_5d)+'%，20日 '+esc(d.benchmark_20d)+'%）<br>'+esc(d.note)+
+    '<br>免责声明：个股态势基于公开行情与技术指标，仅供参考，不构成买卖建议。市场有风险，投资需谨慎。';
+  function esc(x){return String(x===null||x===undefined?'—':x).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+  function num(x){return x===null||x===undefined?'—':Number(x).toFixed(2)}
+  function pct(x){if(x===null||x===undefined)return '—';return '<span class="'+(x>0?'up':x<0?'down':'flat')+'">'+(x>0?'+':'')+Number(x).toFixed(2)+'%</span>'}
+})();
+</script></body></html>

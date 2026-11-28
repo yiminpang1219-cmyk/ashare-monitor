@@ -1,0 +1,3891 @@
+{
+  "generated_at": "2026-11-28T21:47:45+08:00",
+  "start_date": "2025-01-01",
+  "threshold_note": "大盘10日跌幅≤-5%，中小盘≤-7%，科技成长≤-8%；均为分析参数",
+  "lookback_days": 20,
+  "horizon_days": 10,
+  "indices": {
+    "000001": {
+      "name": "上证指数",
+      "threshold": -5.0,
+      "events": [
+        {
+          "i": 2546,
+          "date": "2025-01-13",
+          "r10": -7.04,
+          "window_start": "2025-01-09",
+          "window_end": "2025-01-13",
+          "duration_days": 3
+        },
+        {
+          "i": 2599,
+          "date": "2025-04-07",
+          "r10": -7.97,
+          "window_start": "2025-04-07",
+          "window_end": "2025-04-09",
+          "duration_days": 3
+        },
+        {
+          "i": 2831,
+          "date": "2026-03-23",
+          "r10": -6.92,
+          "window_start": "2026-03-23",
+          "window_end": "2026-03-26",
+          "duration_days": 3
+        },
+        {
+          "i": 2910,
+          "date": "2026-07-17",
+          "r10": -6.91,
+          "window_start": "2026-07-17",
+          "window_end": "2026-07-20",
+          "duration_days": 2
+        },
+        {
+          "i": 2968,
+          "date": "2026-10-15",
+          "r10": -5.82,
+          "window_start": "2026-10-15",
+          "window_end": "2026-10-15",
+          "duration_days": 1
+        },
+        {
+          "i": 2997,
+          "date": "2026-11-25",
+          "r10": -5.55,
+          "window_start": "2026-11-25",
+          "window_end": "2026-11-25",
+          "duration_days": 1
+        }
+      ],
+      "rules": {
+        "R1_任意2信号": {
+          "rule": "R1_任意2信号",
+          "events": 6,
+          "hit": 6,
+          "miss": 0,
+          "recall": 1.0,
+          "avg_lead_days": 16.0,
+          "hits": [
+            {
+              "event": "2025-01-13",
+              "alert": "2025-01-02",
+              "lead_days": 7,
+              "capped": false
+            },
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-21",
+              "lead_days": 10,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-02-13",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-06-18",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-10",
+              "lead_days": 19,
+              "capped": false
+            },
+            {
+              "event": "2026-11-25",
+              "alert": "2026-10-28",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [],
+          "alert_events": 40,
+          "true_alerts": 6,
+          "false_alerts": 34,
+          "precision": 0.15,
+          "false_alert_dates": [
+            "2025-02-25",
+            "2025-02-28",
+            "2025-05-26",
+            "2025-06-20",
+            "2025-07-09",
+            "2025-07-11",
+            "2025-08-19",
+            "2025-09-04",
+            "2025-09-18",
+            "2025-09-22",
+            "2025-09-26",
+            "2025-10-13",
+            "2025-10-17",
+            "2025-11-05",
+            "2025-11-12"
+          ]
+        },
+        "R2_任意3信号": {
+          "rule": "R2_任意3信号",
+          "events": 6,
+          "hit": 6,
+          "miss": 0,
+          "recall": 1.0,
+          "avg_lead_days": 14.0,
+          "hits": [
+            {
+              "event": "2025-01-13",
+              "alert": "2025-01-02",
+              "lead_days": 7,
+              "capped": false
+            },
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-21",
+              "lead_days": 10,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-03-04",
+              "lead_days": 13,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-06-26",
+              "lead_days": 15,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-10",
+              "lead_days": 19,
+              "capped": false
+            },
+            {
+              "event": "2026-11-25",
+              "alert": "2026-10-28",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [],
+          "alert_events": 34,
+          "true_alerts": 5,
+          "false_alerts": 29,
+          "precision": 0.1471,
+          "false_alert_dates": [
+            "2025-01-27",
+            "2025-02-07",
+            "2025-02-25",
+            "2025-02-28",
+            "2025-04-07",
+            "2025-05-26",
+            "2025-05-28",
+            "2025-09-04",
+            "2025-09-26",
+            "2025-11-05",
+            "2025-11-14",
+            "2025-11-18",
+            "2025-11-21",
+            "2025-12-02",
+            "2025-12-10"
+          ]
+        },
+        "R3_跌破MA20": {
+          "rule": "R3_跌破MA20",
+          "events": 6,
+          "hit": 6,
+          "miss": 0,
+          "recall": 1.0,
+          "avg_lead_days": 15.17,
+          "hits": [
+            {
+              "event": "2025-01-13",
+              "alert": "2025-01-02",
+              "lead_days": 7,
+              "capped": false
+            },
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-21",
+              "lead_days": 10,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-02-13",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-06-26",
+              "lead_days": 15,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-10",
+              "lead_days": 19,
+              "capped": false
+            },
+            {
+              "event": "2026-11-25",
+              "alert": "2026-10-28",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [],
+          "alert_events": 27,
+          "true_alerts": 6,
+          "false_alerts": 21,
+          "precision": 0.2222,
+          "false_alert_dates": [
+            "2025-02-05",
+            "2025-02-28",
+            "2025-05-27",
+            "2025-05-30",
+            "2025-06-19",
+            "2025-09-04",
+            "2025-09-18",
+            "2025-09-26",
+            "2025-10-17",
+            "2025-11-17",
+            "2025-12-09",
+            "2026-02-02",
+            "2026-02-13",
+            "2026-03-04",
+            "2026-05-21"
+          ]
+        },
+        "R4_MACD死叉": {
+          "rule": "R4_MACD死叉",
+          "events": 6,
+          "hit": 5,
+          "miss": 1,
+          "recall": 0.8333,
+          "avg_lead_days": 12.4,
+          "hits": [
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-13",
+              "lead_days": 16,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-03-04",
+              "lead_days": 13,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-07-02",
+              "lead_days": 11,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-11",
+              "lead_days": 18,
+              "capped": false
+            },
+            {
+              "event": "2026-11-25",
+              "alert": "2026-11-19",
+              "lead_days": 4,
+              "capped": false
+            }
+          ],
+          "misses": [
+            "2025-01-13"
+          ],
+          "alert_events": 20,
+          "true_alerts": 3,
+          "false_alerts": 17,
+          "precision": 0.15,
+          "false_alert_dates": [
+            "2025-03-03",
+            "2025-03-13",
+            "2025-05-26",
+            "2025-06-17",
+            "2025-08-01",
+            "2025-09-03",
+            "2025-10-13",
+            "2025-10-17",
+            "2025-11-05",
+            "2025-11-12",
+            "2025-11-14",
+            "2025-12-11",
+            "2026-01-22",
+            "2026-03-04",
+            "2026-05-18"
+          ]
+        },
+        "R5_MA20与MACD共振": {
+          "rule": "R5_MA20与MACD共振",
+          "events": 6,
+          "hit": 5,
+          "miss": 1,
+          "recall": 0.8333,
+          "avg_lead_days": 11.2,
+          "hits": [
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-21",
+              "lead_days": 10,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-03-04",
+              "lead_days": 13,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-07-02",
+              "lead_days": 11,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-11",
+              "lead_days": 18,
+              "capped": false
+            },
+            {
+              "event": "2026-11-25",
+              "alert": "2026-11-19",
+              "lead_days": 4,
+              "capped": false
+            }
+          ],
+          "misses": [
+            "2025-01-13"
+          ],
+          "alert_events": 9,
+          "true_alerts": 3,
+          "false_alerts": 6,
+          "precision": 0.3333,
+          "false_alert_dates": [
+            "2025-03-03",
+            "2025-10-17",
+            "2025-12-11",
+            "2026-03-04",
+            "2026-07-02",
+            "2026-09-11"
+          ]
+        },
+        "R6_中期转弱": {
+          "rule": "R6_中期转弱",
+          "events": 6,
+          "hit": 5,
+          "miss": 1,
+          "recall": 0.8333,
+          "avg_lead_days": 12.6,
+          "hits": [
+            {
+              "event": "2025-01-13",
+              "alert": "2025-01-03",
+              "lead_days": 6,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-03-18",
+              "lead_days": 3,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-06-26",
+              "lead_days": 15,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-10",
+              "lead_days": 19,
+              "capped": false
+            },
+            {
+              "event": "2026-11-25",
+              "alert": "2026-10-28",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [
+            "2025-04-07"
+          ],
+          "alert_events": 14,
+          "true_alerts": 5,
+          "false_alerts": 9,
+          "precision": 0.3571,
+          "false_alert_dates": [
+            "2025-03-03",
+            "2025-04-07",
+            "2025-11-24",
+            "2025-12-02",
+            "2025-12-10",
+            "2026-06-04",
+            "2026-06-26",
+            "2026-07-02",
+            "2026-09-10"
+          ]
+        },
+        "R7_波动形态异常": {
+          "rule": "R7_波动形态异常",
+          "events": 6,
+          "hit": 5,
+          "miss": 1,
+          "recall": 0.8333,
+          "avg_lead_days": 8.0,
+          "hits": [
+            {
+              "event": "2025-01-13",
+              "alert": "2025-01-02",
+              "lead_days": 7,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-03-17",
+              "lead_days": 4,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-06-26",
+              "lead_days": 15,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-28",
+              "lead_days": 8,
+              "capped": false
+            },
+            {
+              "event": "2026-11-25",
+              "alert": "2026-11-17",
+              "lead_days": 6,
+              "capped": false
+            }
+          ],
+          "misses": [
+            "2025-04-07"
+          ],
+          "alert_events": 17,
+          "true_alerts": 8,
+          "false_alerts": 9,
+          "precision": 0.4706,
+          "false_alert_dates": [
+            "2025-04-07",
+            "2025-11-21",
+            "2026-02-02",
+            "2026-05-21",
+            "2026-06-08",
+            "2026-06-26",
+            "2026-08-19",
+            "2026-10-15",
+            "2026-11-25"
+          ]
+        }
+      },
+      "single_signals": {
+        "ma5_death_ma10": {
+          "count": 25,
+          "avg_5d": 0.5,
+          "avg_10d": 0.32,
+          "down_5d_pct": 44.0,
+          "down_10d_pct": 41.7,
+          "worst_10d": -5.44
+        },
+        "ma20_death_ma60": {
+          "count": 6,
+          "avg_5d": -0.22,
+          "avg_10d": -0.73,
+          "down_5d_pct": 33.3,
+          "down_10d_pct": 33.3,
+          "worst_10d": -4.04
+        },
+        "below_ma20": {
+          "count": 193,
+          "avg_5d": -0.06,
+          "avg_10d": -0.0,
+          "down_5d_pct": 47.6,
+          "down_10d_pct": 45.7,
+          "worst_10d": -7.97
+        },
+        "below_ma60": {
+          "count": 189,
+          "avg_5d": 0.21,
+          "avg_10d": 0.43,
+          "down_5d_pct": 42.9,
+          "down_10d_pct": 38.0,
+          "worst_10d": -6.91
+        },
+        "below_ma120": {
+          "count": 143,
+          "avg_5d": -0.0,
+          "avg_10d": -0.11,
+          "down_5d_pct": 50.7,
+          "down_10d_pct": 48.1,
+          "worst_10d": -6.91
+        },
+        "bear_align": {
+          "count": 74,
+          "avg_5d": -0.17,
+          "avg_10d": -0.07,
+          "down_5d_pct": 55.1,
+          "down_10d_pct": 50.0,
+          "worst_10d": -4.55
+        },
+        "ma20_slope_down": {
+          "count": 191,
+          "avg_5d": 0.27,
+          "avg_10d": 0.36,
+          "down_5d_pct": 40.9,
+          "down_10d_pct": 41.4,
+          "worst_10d": -6.92
+        },
+        "macd_death": {
+          "count": 20,
+          "avg_5d": 0.13,
+          "avg_10d": -0.38,
+          "down_5d_pct": 35.0,
+          "down_10d_pct": 52.6,
+          "worst_10d": -7.97
+        },
+        "macd_death_below_zero": {
+          "count": 4,
+          "avg_5d": -1.12,
+          "avg_10d": -1.94,
+          "down_5d_pct": 50.0,
+          "down_10d_pct": 66.7,
+          "worst_10d": -4.43
+        },
+        "macd_top_div": {
+          "count": 24,
+          "avg_5d": 0.21,
+          "avg_10d": 0.73,
+          "down_5d_pct": 45.8,
+          "down_10d_pct": 37.5,
+          "worst_10d": -4.52
+        },
+        "macd_bottom_div": {
+          "count": 9,
+          "avg_5d": -0.33,
+          "avg_10d": -0.88,
+          "down_5d_pct": 62.5,
+          "down_10d_pct": 80.0,
+          "worst_10d": -2.62
+        },
+        "rsi_oversold": {
+          "count": 20,
+          "avg_5d": 0.95,
+          "avg_10d": 1.13,
+          "down_5d_pct": 44.4,
+          "down_10d_pct": 29.4,
+          "worst_10d": -3.16
+        },
+        "kdj_high_death": {
+          "count": 23,
+          "avg_5d": 0.22,
+          "avg_10d": 0.97,
+          "down_5d_pct": 39.1,
+          "down_10d_pct": 26.1,
+          "worst_10d": -2.55
+        },
+        "boll_break_low": {
+          "count": 24,
+          "avg_5d": 0.38,
+          "avg_10d": 0.73,
+          "down_5d_pct": 50.0,
+          "down_10d_pct": 40.0,
+          "worst_10d": -3.9
+        },
+        "atr_spike": {
+          "count": 2,
+          "note": "样本不足，不评估"
+        },
+        "big_bearish": {
+          "count": 8,
+          "avg_5d": 1.01,
+          "avg_10d": 0.91,
+          "down_5d_pct": 12.5,
+          "down_10d_pct": 37.5,
+          "worst_10d": -0.81
+        },
+        "bearish_3": {
+          "count": 28,
+          "avg_5d": 0.28,
+          "avg_10d": 0.21,
+          "down_5d_pct": 39.3,
+          "down_10d_pct": 34.6,
+          "worst_10d": -7.97
+        },
+        "gap_down": {
+          "count": 53,
+          "avg_5d": 0.22,
+          "avg_10d": 0.09,
+          "down_5d_pct": 49.0,
+          "down_10d_pct": 51.0,
+          "worst_10d": -6.92
+        },
+        "long_upper_shadow": {
+          "count": 63,
+          "avg_5d": 0.17,
+          "avg_10d": 0.19,
+          "down_5d_pct": 42.9,
+          "down_10d_pct": 42.9,
+          "worst_10d": -6.91
+        }
+      }
+    },
+    "000300": {
+      "name": "沪深300",
+      "threshold": -5.0,
+      "events": [
+        {
+          "i": 2546,
+          "date": "2025-01-13",
+          "r10": -6.49,
+          "window_start": "2025-01-09",
+          "window_end": "2025-01-13",
+          "duration_days": 3
+        },
+        {
+          "i": 2599,
+          "date": "2025-04-07",
+          "r10": -8.31,
+          "window_start": "2025-04-07",
+          "window_end": "2025-04-09",
+          "duration_days": 3
+        },
+        {
+          "i": 2754,
+          "date": "2025-11-24",
+          "r10": -5.26,
+          "window_start": "2025-11-24",
+          "window_end": "2025-11-24",
+          "duration_days": 1
+        },
+        {
+          "i": 2910,
+          "date": "2026-07-17",
+          "r10": -6.47,
+          "window_start": "2026-07-17",
+          "window_end": "2026-07-20",
+          "duration_days": 2
+        },
+        {
+          "i": 2968,
+          "date": "2026-10-15",
+          "r10": -7.78,
+          "window_start": "2026-10-13",
+          "window_end": "2026-10-27",
+          "duration_days": 7
+        }
+      ],
+      "rules": {
+        "R1_任意2信号": {
+          "rule": "R1_任意2信号",
+          "events": 5,
+          "hit": 5,
+          "miss": 0,
+          "recall": 1.0,
+          "avg_lead_days": 13.0,
+          "hits": [
+            {
+              "event": "2025-01-13",
+              "alert": "2025-01-02",
+              "lead_days": 7,
+              "capped": false
+            },
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-21",
+              "lead_days": 10,
+              "capped": false
+            },
+            {
+              "event": "2025-11-24",
+              "alert": "2025-11-05",
+              "lead_days": 13,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-06-26",
+              "lead_days": 15,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-09",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [],
+          "alert_events": 39,
+          "true_alerts": 7,
+          "false_alerts": 32,
+          "precision": 0.1795,
+          "false_alert_dates": [
+            "2025-02-25",
+            "2025-02-28",
+            "2025-05-19",
+            "2025-05-26",
+            "2025-06-06",
+            "2025-06-10",
+            "2025-06-13",
+            "2025-06-17",
+            "2025-07-30",
+            "2025-08-01",
+            "2025-08-21",
+            "2025-09-04",
+            "2025-09-24",
+            "2025-10-10",
+            "2025-11-05"
+          ]
+        },
+        "R2_任意3信号": {
+          "rule": "R2_任意3信号",
+          "events": 5,
+          "hit": 5,
+          "miss": 0,
+          "recall": 1.0,
+          "avg_lead_days": 12.0,
+          "hits": [
+            {
+              "event": "2025-01-13",
+              "alert": "2025-01-02",
+              "lead_days": 7,
+              "capped": false
+            },
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-28",
+              "lead_days": 5,
+              "capped": false
+            },
+            {
+              "event": "2025-11-24",
+              "alert": "2025-11-05",
+              "lead_days": 13,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-06-26",
+              "lead_days": 15,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-09",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [],
+          "alert_events": 33,
+          "true_alerts": 5,
+          "false_alerts": 28,
+          "precision": 0.1515,
+          "false_alert_dates": [
+            "2025-02-05",
+            "2025-02-07",
+            "2025-02-25",
+            "2025-03-03",
+            "2025-05-26",
+            "2025-06-06",
+            "2025-06-13",
+            "2025-06-19",
+            "2025-08-01",
+            "2025-09-24",
+            "2025-11-05",
+            "2025-12-02",
+            "2025-12-11",
+            "2025-12-15",
+            "2025-12-18"
+          ]
+        },
+        "R3_跌破MA20": {
+          "rule": "R3_跌破MA20",
+          "events": 5,
+          "hit": 5,
+          "miss": 0,
+          "recall": 1.0,
+          "avg_lead_days": 14.6,
+          "hits": [
+            {
+              "event": "2025-01-13",
+              "alert": "2025-01-02",
+              "lead_days": 7,
+              "capped": false
+            },
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-12",
+              "lead_days": 17,
+              "capped": false
+            },
+            {
+              "event": "2025-11-24",
+              "alert": "2025-11-04",
+              "lead_days": 14,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-06-26",
+              "lead_days": 15,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-09",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [],
+          "alert_events": 29,
+          "true_alerts": 3,
+          "false_alerts": 26,
+          "precision": 0.1034,
+          "false_alert_dates": [
+            "2025-02-05",
+            "2025-02-28",
+            "2025-03-12",
+            "2025-05-27",
+            "2025-06-06",
+            "2025-06-10",
+            "2025-06-13",
+            "2025-06-17",
+            "2025-06-19",
+            "2025-08-01",
+            "2025-10-14",
+            "2025-10-17",
+            "2025-11-04",
+            "2025-12-11",
+            "2025-12-16"
+          ]
+        },
+        "R4_MACD死叉": {
+          "rule": "R4_MACD死叉",
+          "events": 5,
+          "hit": 4,
+          "miss": 1,
+          "recall": 0.8,
+          "avg_lead_days": 11.0,
+          "hits": [
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-21",
+              "lead_days": 10,
+              "capped": false
+            },
+            {
+              "event": "2025-11-24",
+              "alert": "2025-11-03",
+              "lead_days": 15,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-07-02",
+              "lead_days": 11,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-28",
+              "lead_days": 8,
+              "capped": false
+            }
+          ],
+          "misses": [
+            "2025-01-13"
+          ],
+          "alert_events": 16,
+          "true_alerts": 2,
+          "false_alerts": 14,
+          "precision": 0.125,
+          "false_alert_dates": [
+            "2025-03-03",
+            "2025-05-27",
+            "2025-06-13",
+            "2025-08-01",
+            "2025-09-05",
+            "2025-10-13",
+            "2025-11-03",
+            "2025-12-16",
+            "2026-01-19",
+            "2026-03-03",
+            "2026-05-18",
+            "2026-07-02",
+            "2026-08-24",
+            "2026-09-02"
+          ]
+        },
+        "R5_MA20与MACD共振": {
+          "rule": "R5_MA20与MACD共振",
+          "events": 5,
+          "hit": 3,
+          "miss": 2,
+          "recall": 0.6,
+          "avg_lead_days": 9.67,
+          "hits": [
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-21",
+              "lead_days": 10,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-07-02",
+              "lead_days": 11,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-28",
+              "lead_days": 8,
+              "capped": false
+            }
+          ],
+          "misses": [
+            "2025-01-13",
+            "2025-11-24"
+          ],
+          "alert_events": 11,
+          "true_alerts": 2,
+          "false_alerts": 9,
+          "precision": 0.1818,
+          "false_alert_dates": [
+            "2025-03-03",
+            "2025-05-27",
+            "2025-06-13",
+            "2025-08-01",
+            "2025-12-16",
+            "2026-03-03",
+            "2026-07-02",
+            "2026-08-24",
+            "2026-09-02"
+          ]
+        },
+        "R6_中期转弱": {
+          "rule": "R6_中期转弱",
+          "events": 5,
+          "hit": 5,
+          "miss": 0,
+          "recall": 1.0,
+          "avg_lead_days": 8.4,
+          "hits": [
+            {
+              "event": "2025-01-13",
+              "alert": "2025-01-03",
+              "lead_days": 6,
+              "capped": false
+            },
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-31",
+              "lead_days": 4,
+              "capped": false
+            },
+            {
+              "event": "2025-11-24",
+              "alert": "2025-11-21",
+              "lead_days": 1,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-07-02",
+              "lead_days": 11,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-09",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [],
+          "alert_events": 16,
+          "true_alerts": 5,
+          "false_alerts": 11,
+          "precision": 0.3125,
+          "false_alert_dates": [
+            "2025-03-03",
+            "2025-05-27",
+            "2025-12-02",
+            "2025-12-11",
+            "2026-03-03",
+            "2026-03-17",
+            "2026-06-08",
+            "2026-06-11",
+            "2026-07-02",
+            "2026-08-21",
+            "2026-09-02"
+          ]
+        },
+        "R7_波动形态异常": {
+          "rule": "R7_波动形态异常",
+          "events": 5,
+          "hit": 4,
+          "miss": 1,
+          "recall": 0.8,
+          "avg_lead_days": 10.75,
+          "hits": [
+            {
+              "event": "2025-01-13",
+              "alert": "2025-01-02",
+              "lead_days": 7,
+              "capped": false
+            },
+            {
+              "event": "2025-11-24",
+              "alert": "2025-11-21",
+              "lead_days": 1,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-06-23",
+              "lead_days": 18,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-14",
+              "lead_days": 17,
+              "capped": false
+            }
+          ],
+          "misses": [
+            "2025-04-07"
+          ],
+          "alert_events": 19,
+          "true_alerts": 5,
+          "false_alerts": 14,
+          "precision": 0.2632,
+          "false_alert_dates": [
+            "2025-04-07",
+            "2025-09-04",
+            "2026-02-02",
+            "2026-03-04",
+            "2026-03-19",
+            "2026-06-08",
+            "2026-06-23",
+            "2026-06-26",
+            "2026-07-02",
+            "2026-07-17",
+            "2026-08-19",
+            "2026-09-14",
+            "2026-10-15",
+            "2026-11-25"
+          ]
+        }
+      },
+      "single_signals": {
+        "ma5_death_ma10": {
+          "count": 26,
+          "avg_5d": 0.06,
+          "avg_10d": 0.1,
+          "down_5d_pct": 50.0,
+          "down_10d_pct": 42.3,
+          "worst_10d": -6.24
+        },
+        "ma20_death_ma60": {
+          "count": 5,
+          "avg_5d": -0.07,
+          "avg_10d": 0.11,
+          "down_5d_pct": 40.0,
+          "down_10d_pct": 20.0,
+          "worst_10d": -2.84
+        },
+        "below_ma20": {
+          "count": 219,
+          "avg_5d": -0.16,
+          "avg_10d": -0.3,
+          "down_5d_pct": 47.0,
+          "down_10d_pct": 51.4,
+          "worst_10d": -8.31
+        },
+        "below_ma60": {
+          "count": 202,
+          "avg_5d": -0.04,
+          "avg_10d": -0.03,
+          "down_5d_pct": 44.2,
+          "down_10d_pct": 47.4,
+          "worst_10d": -7.78
+        },
+        "below_ma120": {
+          "count": 149,
+          "avg_5d": -0.29,
+          "avg_10d": -0.43,
+          "down_5d_pct": 52.8,
+          "down_10d_pct": 54.7,
+          "worst_10d": -7.78
+        },
+        "bear_align": {
+          "count": 91,
+          "avg_5d": -0.39,
+          "avg_10d": -0.54,
+          "down_5d_pct": 57.0,
+          "down_10d_pct": 56.8,
+          "worst_10d": -7.19
+        },
+        "ma20_slope_down": {
+          "count": 217,
+          "avg_5d": 0.05,
+          "avg_10d": 0.04,
+          "down_5d_pct": 45.3,
+          "down_10d_pct": 46.9,
+          "worst_10d": -7.78
+        },
+        "macd_death": {
+          "count": 16,
+          "avg_5d": 0.63,
+          "avg_10d": -0.22,
+          "down_5d_pct": 25.0,
+          "down_10d_pct": 43.8,
+          "worst_10d": -8.31
+        },
+        "macd_death_below_zero": {
+          "count": 4,
+          "avg_5d": 0.86,
+          "avg_10d": -0.41,
+          "down_5d_pct": 25.0,
+          "down_10d_pct": 50.0,
+          "worst_10d": -3.83
+        },
+        "macd_top_div": {
+          "count": 21,
+          "avg_5d": 0.28,
+          "avg_10d": 0.74,
+          "down_5d_pct": 52.4,
+          "down_10d_pct": 47.6,
+          "worst_10d": -4.3
+        },
+        "macd_bottom_div": {
+          "count": 6,
+          "avg_5d": -0.06,
+          "avg_10d": -3.77,
+          "down_5d_pct": 60.0,
+          "down_10d_pct": 100.0,
+          "worst_10d": -6.05
+        },
+        "rsi_oversold": {
+          "count": 21,
+          "avg_5d": -0.3,
+          "avg_10d": -0.76,
+          "down_5d_pct": 63.2,
+          "down_10d_pct": 57.9,
+          "worst_10d": -5.29
+        },
+        "kdj_high_death": {
+          "count": 16,
+          "avg_5d": 0.06,
+          "avg_10d": 0.65,
+          "down_5d_pct": 43.8,
+          "down_10d_pct": 43.8,
+          "worst_10d": -1.26
+        },
+        "boll_break_low": {
+          "count": 23,
+          "avg_5d": 0.43,
+          "avg_10d": 0.12,
+          "down_5d_pct": 50.0,
+          "down_10d_pct": 40.9,
+          "worst_10d": -6.36
+        },
+        "atr_spike": {
+          "count": 0,
+          "note": "样本不足，不评估"
+        },
+        "big_bearish": {
+          "count": 11,
+          "avg_5d": 1.13,
+          "avg_10d": -0.18,
+          "down_5d_pct": 27.3,
+          "down_10d_pct": 54.5,
+          "worst_10d": -3.83
+        },
+        "bearish_3": {
+          "count": 31,
+          "avg_5d": 1.09,
+          "avg_10d": 1.28,
+          "down_5d_pct": 32.3,
+          "down_10d_pct": 27.6,
+          "worst_10d": -3.83
+        },
+        "gap_down": {
+          "count": 67,
+          "avg_5d": 0.25,
+          "avg_10d": 0.04,
+          "down_5d_pct": 43.1,
+          "down_10d_pct": 52.4,
+          "worst_10d": -5.29
+        },
+        "long_upper_shadow": {
+          "count": 65,
+          "avg_5d": -0.03,
+          "avg_10d": 0.3,
+          "down_5d_pct": 49.2,
+          "down_10d_pct": 44.6,
+          "worst_10d": -6.47
+        }
+      }
+    },
+    "000852": {
+      "name": "中证1000",
+      "threshold": -7.0,
+      "events": [
+        {
+          "i": 2487,
+          "date": "2025-01-06",
+          "r10": -10.58,
+          "window_start": "2025-01-03",
+          "window_end": "2025-01-13",
+          "duration_days": 5
+        },
+        {
+          "i": 2545,
+          "date": "2025-04-07",
+          "r10": -14.19,
+          "window_start": "2025-04-07",
+          "window_end": "2025-04-11",
+          "duration_days": 5
+        },
+        {
+          "i": 2777,
+          "date": "2026-03-23",
+          "r10": -9.69,
+          "window_start": "2026-03-23",
+          "window_end": "2026-03-26",
+          "duration_days": 4
+        },
+        {
+          "i": 2828,
+          "date": "2026-06-08",
+          "r10": -8.16,
+          "window_start": "2026-06-08",
+          "window_end": "2026-06-08",
+          "duration_days": 1
+        },
+        {
+          "i": 2857,
+          "date": "2026-07-20",
+          "r10": -17.79,
+          "window_start": "2026-07-08",
+          "window_end": "2026-07-30",
+          "duration_days": 15
+        },
+        {
+          "i": 2943,
+          "date": "2026-11-25",
+          "r10": -16.91,
+          "window_start": "2026-10-12",
+          "window_end": "2026-11-26",
+          "duration_days": 19
+        }
+      ],
+      "rules": {
+        "R1_任意2信号": {
+          "rule": "R1_任意2信号",
+          "events": 6,
+          "hit": 6,
+          "miss": 0,
+          "recall": 1.0,
+          "avg_lead_days": 15.33,
+          "hits": [
+            {
+              "event": "2025-01-06",
+              "alert": "2025-01-02",
+              "lead_days": 2,
+              "capped": false
+            },
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-11",
+              "lead_days": 18,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-02-13",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-06-08",
+              "alert": "2026-05-21",
+              "lead_days": 12,
+              "capped": false
+            },
+            {
+              "event": "2026-07-20",
+              "alert": "2026-06-22",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-11-25",
+              "alert": "2026-10-28",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [],
+          "alert_events": 40,
+          "true_alerts": 6,
+          "false_alerts": 34,
+          "precision": 0.15,
+          "false_alert_dates": [
+            "2025-02-25",
+            "2025-02-28",
+            "2025-03-11",
+            "2025-03-18",
+            "2025-05-15",
+            "2025-05-22",
+            "2025-06-13",
+            "2025-06-19",
+            "2025-09-02",
+            "2025-09-04",
+            "2025-09-10",
+            "2025-10-14",
+            "2025-10-16",
+            "2025-10-28",
+            "2025-11-05"
+          ]
+        },
+        "R2_任意3信号": {
+          "rule": "R2_任意3信号",
+          "events": 6,
+          "hit": 6,
+          "miss": 0,
+          "recall": 1.0,
+          "avg_lead_days": 12.17,
+          "hits": [
+            {
+              "event": "2025-01-06",
+              "alert": "2025-01-02",
+              "lead_days": 2,
+              "capped": false
+            },
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-24",
+              "lead_days": 9,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-02-13",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-06-08",
+              "alert": "2026-05-21",
+              "lead_days": 12,
+              "capped": false
+            },
+            {
+              "event": "2026-07-20",
+              "alert": "2026-07-06",
+              "lead_days": 10,
+              "capped": false
+            },
+            {
+              "event": "2026-11-25",
+              "alert": "2026-10-28",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [],
+          "alert_events": 34,
+          "true_alerts": 9,
+          "false_alerts": 25,
+          "precision": 0.2647,
+          "false_alert_dates": [
+            "2025-01-27",
+            "2025-02-06",
+            "2025-02-28",
+            "2025-05-15",
+            "2025-05-23",
+            "2025-06-19",
+            "2025-09-04",
+            "2025-10-22",
+            "2025-11-14",
+            "2025-11-20",
+            "2025-12-09",
+            "2025-12-11",
+            "2025-12-15",
+            "2026-02-02",
+            "2026-02-06"
+          ]
+        },
+        "R3_跌破MA20": {
+          "rule": "R3_跌破MA20",
+          "events": 6,
+          "hit": 6,
+          "miss": 0,
+          "recall": 1.0,
+          "avg_lead_days": 12.33,
+          "hits": [
+            {
+              "event": "2025-01-06",
+              "alert": "2025-01-02",
+              "lead_days": 2,
+              "capped": false
+            },
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-21",
+              "lead_days": 10,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-02-13",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-06-08",
+              "alert": "2026-05-21",
+              "lead_days": 12,
+              "capped": false
+            },
+            {
+              "event": "2026-07-20",
+              "alert": "2026-07-06",
+              "lead_days": 10,
+              "capped": false
+            },
+            {
+              "event": "2026-11-25",
+              "alert": "2026-10-28",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [],
+          "alert_events": 30,
+          "true_alerts": 7,
+          "false_alerts": 23,
+          "precision": 0.2333,
+          "false_alert_dates": [
+            "2025-04-24",
+            "2025-04-28",
+            "2025-05-23",
+            "2025-05-30",
+            "2025-06-19",
+            "2025-09-03",
+            "2025-09-09",
+            "2025-10-14",
+            "2025-10-16",
+            "2025-11-04",
+            "2025-11-18",
+            "2025-12-11",
+            "2025-12-15",
+            "2026-02-02",
+            "2026-02-11"
+          ]
+        },
+        "R4_MACD死叉": {
+          "rule": "R4_MACD死叉",
+          "events": 6,
+          "hit": 5,
+          "miss": 1,
+          "recall": 0.8333,
+          "avg_lead_days": 11.6,
+          "hits": [
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-13",
+              "lead_days": 16,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-03-03",
+              "lead_days": 14,
+              "capped": false
+            },
+            {
+              "event": "2026-06-08",
+              "alert": "2026-05-21",
+              "lead_days": 12,
+              "capped": false
+            },
+            {
+              "event": "2026-07-20",
+              "alert": "2026-07-06",
+              "lead_days": 10,
+              "capped": false
+            },
+            {
+              "event": "2026-11-25",
+              "alert": "2026-11-17",
+              "lead_days": 6,
+              "capped": false
+            }
+          ],
+          "misses": [
+            "2025-01-06"
+          ],
+          "alert_events": 17,
+          "true_alerts": 2,
+          "false_alerts": 15,
+          "precision": 0.1176,
+          "false_alert_dates": [
+            "2025-03-03",
+            "2025-03-13",
+            "2025-03-19",
+            "2025-05-26",
+            "2025-06-19",
+            "2025-08-01",
+            "2025-09-02",
+            "2025-11-17",
+            "2025-12-16",
+            "2026-01-29",
+            "2026-03-03",
+            "2026-05-21",
+            "2026-09-04",
+            "2026-09-11",
+            "2026-09-28"
+          ]
+        },
+        "R5_MA20与MACD共振": {
+          "rule": "R5_MA20与MACD共振",
+          "events": 6,
+          "hit": 4,
+          "miss": 2,
+          "recall": 0.6667,
+          "avg_lead_days": 10.5,
+          "hits": [
+            {
+              "event": "2026-03-23",
+              "alert": "2026-03-03",
+              "lead_days": 14,
+              "capped": false
+            },
+            {
+              "event": "2026-06-08",
+              "alert": "2026-05-21",
+              "lead_days": 12,
+              "capped": false
+            },
+            {
+              "event": "2026-07-20",
+              "alert": "2026-07-06",
+              "lead_days": 10,
+              "capped": false
+            },
+            {
+              "event": "2026-11-25",
+              "alert": "2026-11-17",
+              "lead_days": 6,
+              "capped": false
+            }
+          ],
+          "misses": [
+            "2025-01-06",
+            "2025-04-07"
+          ],
+          "alert_events": 10,
+          "true_alerts": 2,
+          "false_alerts": 8,
+          "precision": 0.2,
+          "false_alert_dates": [
+            "2025-05-26",
+            "2025-06-19",
+            "2025-12-16",
+            "2026-03-03",
+            "2026-05-21",
+            "2026-09-04",
+            "2026-09-11",
+            "2026-09-28"
+          ]
+        },
+        "R6_中期转弱": {
+          "rule": "R6_中期转弱",
+          "events": 6,
+          "hit": 4,
+          "miss": 2,
+          "recall": 0.6667,
+          "avg_lead_days": 8.5,
+          "hits": [
+            {
+              "event": "2025-01-06",
+              "alert": "2025-01-02",
+              "lead_days": 2,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-03-19",
+              "lead_days": 2,
+              "capped": false
+            },
+            {
+              "event": "2026-07-20",
+              "alert": "2026-07-06",
+              "lead_days": 10,
+              "capped": false
+            },
+            {
+              "event": "2026-11-25",
+              "alert": "2026-10-28",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [
+            "2025-04-07",
+            "2026-06-08"
+          ],
+          "alert_events": 15,
+          "true_alerts": 4,
+          "false_alerts": 11,
+          "precision": 0.2667,
+          "false_alert_dates": [
+            "2025-04-07",
+            "2025-05-26",
+            "2025-06-19",
+            "2025-11-24",
+            "2025-12-09",
+            "2026-04-15",
+            "2026-06-08",
+            "2026-06-10",
+            "2026-09-04",
+            "2026-09-08",
+            "2026-09-28"
+          ]
+        },
+        "R7_波动形态异常": {
+          "rule": "R7_波动形态异常",
+          "events": 6,
+          "hit": 5,
+          "miss": 1,
+          "recall": 0.8333,
+          "avg_lead_days": 10.2,
+          "hits": [
+            {
+              "event": "2025-01-06",
+              "alert": "2025-01-02",
+              "lead_days": 2,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-03-03",
+              "lead_days": 14,
+              "capped": false
+            },
+            {
+              "event": "2026-06-08",
+              "alert": "2026-05-21",
+              "lead_days": 12,
+              "capped": false
+            },
+            {
+              "event": "2026-07-20",
+              "alert": "2026-07-13",
+              "lead_days": 5,
+              "capped": false
+            },
+            {
+              "event": "2026-11-25",
+              "alert": "2026-10-30",
+              "lead_days": 18,
+              "capped": false
+            }
+          ],
+          "misses": [
+            "2025-04-07"
+          ],
+          "alert_events": 22,
+          "true_alerts": 6,
+          "false_alerts": 16,
+          "precision": 0.2727,
+          "false_alert_dates": [
+            "2025-02-28",
+            "2025-04-07",
+            "2025-09-02",
+            "2025-10-17",
+            "2025-11-20",
+            "2026-02-02",
+            "2026-03-03",
+            "2026-05-21",
+            "2026-06-08",
+            "2026-08-19",
+            "2026-09-28",
+            "2026-10-08",
+            "2026-10-12",
+            "2026-10-15",
+            "2026-10-30"
+          ]
+        }
+      },
+      "single_signals": {
+        "ma5_death_ma10": {
+          "count": 21,
+          "avg_5d": 0.25,
+          "avg_10d": -0.63,
+          "down_5d_pct": 52.4,
+          "down_10d_pct": 55.0,
+          "worst_10d": -13.05
+        },
+        "ma20_death_ma60": {
+          "count": 6,
+          "avg_5d": -1.75,
+          "avg_10d": -1.46,
+          "down_5d_pct": 50.0,
+          "down_10d_pct": 66.7,
+          "worst_10d": -9.24
+        },
+        "below_ma20": {
+          "count": 195,
+          "avg_5d": -0.09,
+          "avg_10d": 0.1,
+          "down_5d_pct": 45.8,
+          "down_10d_pct": 40.0,
+          "worst_10d": -17.79
+        },
+        "below_ma60": {
+          "count": 202,
+          "avg_5d": 0.18,
+          "avg_10d": 0.46,
+          "down_5d_pct": 45.7,
+          "down_10d_pct": 38.0,
+          "worst_10d": -17.79
+        },
+        "below_ma120": {
+          "count": 143,
+          "avg_5d": -0.51,
+          "avg_10d": -0.84,
+          "down_5d_pct": 51.4,
+          "down_10d_pct": 47.4,
+          "worst_10d": -16.91
+        },
+        "bear_align": {
+          "count": 72,
+          "avg_5d": 0.27,
+          "avg_10d": 0.79,
+          "down_5d_pct": 47.8,
+          "down_10d_pct": 41.9,
+          "worst_10d": -10.7
+        },
+        "ma20_slope_down": {
+          "count": 195,
+          "avg_5d": 0.28,
+          "avg_10d": 0.53,
+          "down_5d_pct": 43.2,
+          "down_10d_pct": 38.9,
+          "worst_10d": -16.91
+        },
+        "macd_death": {
+          "count": 17,
+          "avg_5d": -0.5,
+          "avg_10d": -0.6,
+          "down_5d_pct": 47.1,
+          "down_10d_pct": 56.2,
+          "worst_10d": -17.79
+        },
+        "macd_death_below_zero": {
+          "count": 5,
+          "avg_5d": -0.64,
+          "avg_10d": -0.45,
+          "down_5d_pct": 60.0,
+          "down_10d_pct": 50.0,
+          "worst_10d": -8.17
+        },
+        "macd_top_div": {
+          "count": 20,
+          "avg_5d": -1.18,
+          "avg_10d": -1.23,
+          "down_5d_pct": 70.0,
+          "down_10d_pct": 65.0,
+          "worst_10d": -5.51
+        },
+        "macd_bottom_div": {
+          "count": 8,
+          "avg_5d": -1.13,
+          "avg_10d": -2.49,
+          "down_5d_pct": 62.5,
+          "down_10d_pct": 75.0,
+          "worst_10d": -11.81
+        },
+        "rsi_oversold": {
+          "count": 19,
+          "avg_5d": 0.56,
+          "avg_10d": -0.26,
+          "down_5d_pct": 57.9,
+          "down_10d_pct": 44.4,
+          "worst_10d": -8.49
+        },
+        "kdj_high_death": {
+          "count": 24,
+          "avg_5d": 0.71,
+          "avg_10d": 1.32,
+          "down_5d_pct": 33.3,
+          "down_10d_pct": 37.5,
+          "worst_10d": -4.69
+        },
+        "boll_break_low": {
+          "count": 27,
+          "avg_5d": -0.0,
+          "avg_10d": 0.24,
+          "down_5d_pct": 57.7,
+          "down_10d_pct": 41.7,
+          "worst_10d": -9.58
+        },
+        "atr_spike": {
+          "count": 2,
+          "note": "样本不足，不评估"
+        },
+        "big_bearish": {
+          "count": 12,
+          "avg_5d": 0.85,
+          "avg_10d": 0.64,
+          "down_5d_pct": 33.3,
+          "down_10d_pct": 41.7,
+          "worst_10d": -8.17
+        },
+        "bearish_3": {
+          "count": 35,
+          "avg_5d": -1.22,
+          "avg_10d": -2.21,
+          "down_5d_pct": 61.8,
+          "down_10d_pct": 48.3,
+          "worst_10d": -17.79
+        },
+        "gap_down": {
+          "count": 78,
+          "avg_5d": 0.52,
+          "avg_10d": 0.37,
+          "down_5d_pct": 40.8,
+          "down_10d_pct": 46.6,
+          "worst_10d": -13.17
+        },
+        "long_upper_shadow": {
+          "count": 60,
+          "avg_5d": -0.59,
+          "avg_10d": -0.56,
+          "down_5d_pct": 55.0,
+          "down_10d_pct": 47.5,
+          "worst_10d": -16.85
+        }
+      }
+    },
+    "399006": {
+      "name": "创业板指",
+      "threshold": -8.0,
+      "events": [
+        {
+          "i": 2545,
+          "date": "2025-01-10",
+          "r10": -10.61,
+          "window_start": "2025-01-03",
+          "window_end": "2025-01-13",
+          "duration_days": 6
+        },
+        {
+          "i": 2599,
+          "date": "2025-04-07",
+          "r10": -16.03,
+          "window_start": "2025-04-07",
+          "window_end": "2025-04-17",
+          "duration_days": 9
+        },
+        {
+          "i": 2728,
+          "date": "2025-10-17",
+          "r10": -9.28,
+          "window_start": "2025-10-17",
+          "window_end": "2025-10-17",
+          "duration_days": 1
+        },
+        {
+          "i": 2753,
+          "date": "2025-11-21",
+          "r10": -8.98,
+          "window_start": "2025-11-21",
+          "window_end": "2025-11-21",
+          "duration_days": 1
+        },
+        {
+          "i": 2910,
+          "date": "2026-07-17",
+          "r10": -14.71,
+          "window_start": "2026-07-06",
+          "window_end": "2026-07-30",
+          "duration_days": 15
+        },
+        {
+          "i": 2942,
+          "date": "2026-09-01",
+          "r10": -8.42,
+          "window_start": "2026-08-31",
+          "window_end": "2026-09-01",
+          "duration_days": 2
+        },
+        {
+          "i": 2968,
+          "date": "2026-10-15",
+          "r10": -17.65,
+          "window_start": "2026-10-08",
+          "window_end": "2026-11-26",
+          "duration_days": 25
+        }
+      ],
+      "rules": {
+        "R1_任意2信号": {
+          "rule": "R1_任意2信号",
+          "events": 7,
+          "hit": 7,
+          "miss": 0,
+          "recall": 1.0,
+          "avg_lead_days": 16.29,
+          "hits": [
+            {
+              "event": "2025-01-10",
+              "alert": "2025-01-02",
+              "lead_days": 6,
+              "capped": false
+            },
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-07",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2025-10-17",
+              "alert": "2025-09-12",
+              "lead_days": 19,
+              "capped": false
+            },
+            {
+              "event": "2025-11-21",
+              "alert": "2025-10-28",
+              "lead_days": 18,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-07-02",
+              "lead_days": 11,
+              "capped": false
+            },
+            {
+              "event": "2026-09-01",
+              "alert": "2026-08-04",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-09",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [],
+          "alert_events": 54,
+          "true_alerts": 11,
+          "false_alerts": 43,
+          "precision": 0.2037,
+          "false_alert_dates": [
+            "2025-02-25",
+            "2025-02-28",
+            "2025-03-07",
+            "2025-03-11",
+            "2025-03-13",
+            "2025-06-13",
+            "2025-06-19",
+            "2025-08-01",
+            "2025-08-26",
+            "2025-09-02",
+            "2025-09-04",
+            "2025-09-09",
+            "2025-09-12",
+            "2025-09-19",
+            "2025-09-24"
+          ]
+        },
+        "R2_任意3信号": {
+          "rule": "R2_任意3信号",
+          "events": 7,
+          "hit": 7,
+          "miss": 0,
+          "recall": 1.0,
+          "avg_lead_days": 11.71,
+          "hits": [
+            {
+              "event": "2025-01-10",
+              "alert": "2025-01-02",
+              "lead_days": 6,
+              "capped": false
+            },
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-21",
+              "lead_days": 10,
+              "capped": false
+            },
+            {
+              "event": "2025-10-17",
+              "alert": "2025-10-14",
+              "lead_days": 3,
+              "capped": false
+            },
+            {
+              "event": "2025-11-21",
+              "alert": "2025-11-05",
+              "lead_days": 12,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-07-02",
+              "lead_days": 11,
+              "capped": false
+            },
+            {
+              "event": "2026-09-01",
+              "alert": "2026-08-04",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-09",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [],
+          "alert_events": 31,
+          "true_alerts": 9,
+          "false_alerts": 22,
+          "precision": 0.2903,
+          "false_alert_dates": [
+            "2025-02-25",
+            "2025-02-28",
+            "2025-05-15",
+            "2025-05-21",
+            "2025-05-26",
+            "2025-06-19",
+            "2025-08-01",
+            "2025-10-22",
+            "2025-11-05",
+            "2025-11-21",
+            "2025-12-02",
+            "2026-01-20",
+            "2026-02-05",
+            "2026-02-13",
+            "2026-02-27"
+          ]
+        },
+        "R3_跌破MA20": {
+          "rule": "R3_跌破MA20",
+          "events": 7,
+          "hit": 7,
+          "miss": 0,
+          "recall": 1.0,
+          "avg_lead_days": 12.71,
+          "hits": [
+            {
+              "event": "2025-01-10",
+              "alert": "2025-01-02",
+              "lead_days": 6,
+              "capped": false
+            },
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-07",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2025-10-17",
+              "alert": "2025-10-13",
+              "lead_days": 4,
+              "capped": false
+            },
+            {
+              "event": "2025-11-21",
+              "alert": "2025-11-11",
+              "lead_days": 8,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-07-02",
+              "lead_days": 11,
+              "capped": false
+            },
+            {
+              "event": "2026-09-01",
+              "alert": "2026-08-04",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-09",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [],
+          "alert_events": 28,
+          "true_alerts": 7,
+          "false_alerts": 21,
+          "precision": 0.25,
+          "false_alert_dates": [
+            "2025-02-28",
+            "2025-03-04",
+            "2025-03-07",
+            "2025-03-17",
+            "2025-03-20",
+            "2025-05-26",
+            "2025-06-19",
+            "2025-12-02",
+            "2025-12-16",
+            "2026-01-20",
+            "2026-01-29",
+            "2026-02-02",
+            "2026-02-11",
+            "2026-02-13",
+            "2026-02-27"
+          ]
+        },
+        "R4_MACD死叉": {
+          "rule": "R4_MACD死叉",
+          "events": 7,
+          "hit": 5,
+          "miss": 2,
+          "recall": 0.7143,
+          "avg_lead_days": 10.0,
+          "hits": [
+            {
+              "event": "2025-10-17",
+              "alert": "2025-09-22",
+              "lead_days": 13,
+              "capped": false
+            },
+            {
+              "event": "2025-11-21",
+              "alert": "2025-11-04",
+              "lead_days": 13,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-07-02",
+              "lead_days": 11,
+              "capped": false
+            },
+            {
+              "event": "2026-09-01",
+              "alert": "2026-08-25",
+              "lead_days": 5,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-28",
+              "lead_days": 8,
+              "capped": false
+            }
+          ],
+          "misses": [
+            "2025-01-10",
+            "2025-04-07"
+          ],
+          "alert_events": 17,
+          "true_alerts": 3,
+          "false_alerts": 14,
+          "precision": 0.1765,
+          "false_alert_dates": [
+            "2025-03-03",
+            "2025-05-27",
+            "2025-06-19",
+            "2025-08-01",
+            "2025-09-10",
+            "2025-09-22",
+            "2025-11-04",
+            "2026-01-20",
+            "2026-02-27",
+            "2026-03-24",
+            "2026-05-20",
+            "2026-06-01",
+            "2026-07-02",
+            "2026-11-20"
+          ]
+        },
+        "R5_MA20与MACD共振": {
+          "rule": "R5_MA20与MACD共振",
+          "events": 7,
+          "hit": 3,
+          "miss": 4,
+          "recall": 0.4286,
+          "avg_lead_days": 8.0,
+          "hits": [
+            {
+              "event": "2026-07-17",
+              "alert": "2026-07-02",
+              "lead_days": 11,
+              "capped": false
+            },
+            {
+              "event": "2026-09-01",
+              "alert": "2026-08-25",
+              "lead_days": 5,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-28",
+              "lead_days": 8,
+              "capped": false
+            }
+          ],
+          "misses": [
+            "2025-01-10",
+            "2025-04-07",
+            "2025-10-17",
+            "2025-11-21"
+          ],
+          "alert_events": 9,
+          "true_alerts": 2,
+          "false_alerts": 7,
+          "precision": 0.2222,
+          "false_alert_dates": [
+            "2025-05-27",
+            "2025-06-19",
+            "2026-01-20",
+            "2026-02-27",
+            "2026-03-24",
+            "2026-07-02",
+            "2026-11-20"
+          ]
+        },
+        "R6_中期转弱": {
+          "rule": "R6_中期转弱",
+          "events": 7,
+          "hit": 5,
+          "miss": 2,
+          "recall": 0.7143,
+          "avg_lead_days": 12.6,
+          "hits": [
+            {
+              "event": "2025-01-10",
+              "alert": "2025-01-02",
+              "lead_days": 6,
+              "capped": false
+            },
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-21",
+              "lead_days": 10,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-07-08",
+              "lead_days": 7,
+              "capped": false
+            },
+            {
+              "event": "2026-09-01",
+              "alert": "2026-08-04",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-09",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [
+            "2025-10-17",
+            "2025-11-21"
+          ],
+          "alert_events": 13,
+          "true_alerts": 5,
+          "false_alerts": 8,
+          "precision": 0.3846,
+          "false_alert_dates": [
+            "2025-05-27",
+            "2025-06-20",
+            "2025-11-21",
+            "2025-12-02",
+            "2026-03-03",
+            "2026-03-23",
+            "2026-03-26",
+            "2026-09-03"
+          ]
+        },
+        "R7_波动形态异常": {
+          "rule": "R7_波动形态异常",
+          "events": 7,
+          "hit": 6,
+          "miss": 1,
+          "recall": 0.8571,
+          "avg_lead_days": 7.17,
+          "hits": [
+            {
+              "event": "2025-01-10",
+              "alert": "2025-01-02",
+              "lead_days": 6,
+              "capped": false
+            },
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-31",
+              "lead_days": 4,
+              "capped": false
+            },
+            {
+              "event": "2025-10-17",
+              "alert": "2025-10-10",
+              "lead_days": 5,
+              "capped": false
+            },
+            {
+              "event": "2026-07-17",
+              "alert": "2026-07-02",
+              "lead_days": 11,
+              "capped": false
+            },
+            {
+              "event": "2026-09-01",
+              "alert": "2026-08-19",
+              "lead_days": 9,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-28",
+              "lead_days": 8,
+              "capped": false
+            }
+          ],
+          "misses": [
+            "2025-11-21"
+          ],
+          "alert_events": 21,
+          "true_alerts": 8,
+          "false_alerts": 13,
+          "precision": 0.381,
+          "false_alert_dates": [
+            "2025-02-28",
+            "2025-09-02",
+            "2025-09-04",
+            "2025-11-21",
+            "2026-02-02",
+            "2026-02-05",
+            "2026-03-03",
+            "2026-04-02",
+            "2026-07-02",
+            "2026-07-17",
+            "2026-07-28",
+            "2026-11-17",
+            "2026-11-20"
+          ]
+        }
+      },
+      "single_signals": {
+        "ma5_death_ma10": {
+          "count": 22,
+          "avg_5d": 1.26,
+          "avg_10d": 0.83,
+          "down_5d_pct": 31.8,
+          "down_10d_pct": 42.9,
+          "worst_10d": -14.51
+        },
+        "ma20_death_ma60": {
+          "count": 5,
+          "avg_5d": 0.17,
+          "avg_10d": 2.2,
+          "down_5d_pct": 60.0,
+          "down_10d_pct": 40.0,
+          "worst_10d": -0.89
+        },
+        "below_ma20": {
+          "count": 204,
+          "avg_5d": -0.23,
+          "avg_10d": -0.55,
+          "down_5d_pct": 49.0,
+          "down_10d_pct": 48.2,
+          "worst_10d": -16.03
+        },
+        "below_ma60": {
+          "count": 196,
+          "avg_5d": -0.69,
+          "avg_10d": -1.16,
+          "down_5d_pct": 52.9,
+          "down_10d_pct": 51.6,
+          "worst_10d": -17.65
+        },
+        "below_ma120": {
+          "count": 155,
+          "avg_5d": -0.91,
+          "avg_10d": -1.97,
+          "down_5d_pct": 56.7,
+          "down_10d_pct": 59.3,
+          "worst_10d": -17.65
+        },
+        "bear_align": {
+          "count": 88,
+          "avg_5d": -0.41,
+          "avg_10d": -0.94,
+          "down_5d_pct": 53.0,
+          "down_10d_pct": 53.8,
+          "worst_10d": -15.14
+        },
+        "ma20_slope_down": {
+          "count": 199,
+          "avg_5d": -0.23,
+          "avg_10d": -0.69,
+          "down_5d_pct": 50.0,
+          "down_10d_pct": 49.2,
+          "worst_10d": -17.65
+        },
+        "macd_death": {
+          "count": 17,
+          "avg_5d": 1.1,
+          "avg_10d": 0.49,
+          "down_5d_pct": 35.3,
+          "down_10d_pct": 43.8,
+          "worst_10d": -12.53
+        },
+        "macd_death_below_zero": {
+          "count": 3,
+          "avg_5d": 1.58,
+          "avg_10d": -6.82,
+          "down_5d_pct": 66.7,
+          "down_10d_pct": 100.0,
+          "worst_10d": -12.53
+        },
+        "macd_top_div": {
+          "count": 26,
+          "avg_5d": -0.3,
+          "avg_10d": -0.47,
+          "down_5d_pct": 46.2,
+          "down_10d_pct": 65.4,
+          "worst_10d": -9.42
+        },
+        "macd_bottom_div": {
+          "count": 13,
+          "avg_5d": 1.18,
+          "avg_10d": -2.28,
+          "down_5d_pct": 41.7,
+          "down_10d_pct": 77.8,
+          "worst_10d": -14.05
+        },
+        "rsi_oversold": {
+          "count": 26,
+          "avg_5d": -2.51,
+          "avg_10d": -3.14,
+          "down_5d_pct": 65.4,
+          "down_10d_pct": 57.7,
+          "worst_10d": -15.14
+        },
+        "kdj_high_death": {
+          "count": 17,
+          "avg_5d": 0.82,
+          "avg_10d": 2.32,
+          "down_5d_pct": 47.1,
+          "down_10d_pct": 29.4,
+          "worst_10d": -5.02
+        },
+        "boll_break_low": {
+          "count": 29,
+          "avg_5d": -0.74,
+          "avg_10d": -1.19,
+          "down_5d_pct": 51.7,
+          "down_10d_pct": 48.1,
+          "worst_10d": -15.14
+        },
+        "atr_spike": {
+          "count": 5,
+          "avg_5d": 4.82,
+          "avg_10d": 7.61,
+          "down_5d_pct": 20.0,
+          "down_10d_pct": 0.0,
+          "worst_10d": 4.49
+        },
+        "big_bearish": {
+          "count": 10,
+          "avg_5d": 0.96,
+          "avg_10d": 0.21,
+          "down_5d_pct": 40.0,
+          "down_10d_pct": 50.0,
+          "worst_10d": -12.53
+        },
+        "bearish_3": {
+          "count": 39,
+          "avg_5d": -0.35,
+          "avg_10d": -1.38,
+          "down_5d_pct": 56.4,
+          "down_10d_pct": 51.4,
+          "worst_10d": -16.03
+        },
+        "gap_down": {
+          "count": 115,
+          "avg_5d": 0.38,
+          "avg_10d": 0.71,
+          "down_5d_pct": 44.2,
+          "down_10d_pct": 43.1,
+          "worst_10d": -13.87
+        },
+        "long_upper_shadow": {
+          "count": 74,
+          "avg_5d": -0.35,
+          "avg_10d": -0.6,
+          "down_5d_pct": 47.3,
+          "down_10d_pct": 48.6,
+          "worst_10d": -14.71
+        }
+      }
+    },
+    "000688": {
+      "name": "科创50",
+      "threshold": -8.0,
+      "events": [
+        {
+          "i": 1272,
+          "date": "2025-04-07",
+          "r10": -11.38,
+          "window_start": "2025-04-07",
+          "window_end": "2025-04-08",
+          "duration_days": 2
+        },
+        {
+          "i": 1405,
+          "date": "2025-10-23",
+          "r10": -8.96,
+          "window_start": "2025-10-23",
+          "window_end": "2025-10-23",
+          "duration_days": 1
+        },
+        {
+          "i": 1426,
+          "date": "2025-11-21",
+          "r10": -9.17,
+          "window_start": "2025-11-21",
+          "window_end": "2025-11-21",
+          "duration_days": 1
+        },
+        {
+          "i": 1479,
+          "date": "2026-02-06",
+          "r10": -8.45,
+          "window_start": "2026-02-06",
+          "window_end": "2026-02-06",
+          "duration_days": 1
+        },
+        {
+          "i": 1504,
+          "date": "2026-03-23",
+          "r10": -9.28,
+          "window_start": "2026-03-23",
+          "window_end": "2026-03-24",
+          "duration_days": 2
+        },
+        {
+          "i": 1555,
+          "date": "2026-06-08",
+          "r10": -15.79,
+          "window_start": "2026-06-08",
+          "window_end": "2026-06-11",
+          "duration_days": 4
+        },
+        {
+          "i": 1587,
+          "date": "2026-07-23",
+          "r10": -18.12,
+          "window_start": "2026-07-14",
+          "window_end": "2026-08-05",
+          "duration_days": 13
+        },
+        {
+          "i": 1641,
+          "date": "2026-10-15",
+          "r10": -18.14,
+          "window_start": "2026-09-01",
+          "window_end": "2026-11-03",
+          "duration_days": 18
+        },
+        {
+          "i": 1671,
+          "date": "2026-11-26",
+          "r10": -10.68,
+          "window_start": "2026-11-25",
+          "window_end": "2026-11-26",
+          "duration_days": 2
+        }
+      ],
+      "rules": {
+        "R1_任意2信号": {
+          "rule": "R1_任意2信号",
+          "events": 9,
+          "hit": 9,
+          "miss": 0,
+          "recall": 1.0,
+          "avg_lead_days": 16.44,
+          "hits": [
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-11",
+              "lead_days": 18,
+              "capped": false
+            },
+            {
+              "event": "2025-10-23",
+              "alert": "2025-09-18",
+              "lead_days": 19,
+              "capped": false
+            },
+            {
+              "event": "2025-11-21",
+              "alert": "2025-10-28",
+              "lead_days": 18,
+              "capped": false
+            },
+            {
+              "event": "2026-02-06",
+              "alert": "2026-02-02",
+              "lead_days": 4,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-02-13",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-06-08",
+              "alert": "2026-05-19",
+              "lead_days": 14,
+              "capped": false
+            },
+            {
+              "event": "2026-07-23",
+              "alert": "2026-07-02",
+              "lead_days": 15,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-09",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-11-26",
+              "alert": "2026-10-29",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [],
+          "alert_events": 41,
+          "true_alerts": 12,
+          "false_alerts": 29,
+          "precision": 0.2927,
+          "false_alert_dates": [
+            "2025-01-02",
+            "2025-02-28",
+            "2025-03-11",
+            "2025-03-13",
+            "2025-03-17",
+            "2025-07-02",
+            "2025-07-14",
+            "2025-07-16",
+            "2025-08-08",
+            "2025-08-14",
+            "2025-08-26",
+            "2025-08-29",
+            "2025-09-03",
+            "2025-09-09",
+            "2025-09-18"
+          ]
+        },
+        "R2_任意3信号": {
+          "rule": "R2_任意3信号",
+          "events": 9,
+          "hit": 8,
+          "miss": 1,
+          "recall": 0.8889,
+          "avg_lead_days": 14.62,
+          "hits": [
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-11",
+              "lead_days": 18,
+              "capped": false
+            },
+            {
+              "event": "2025-10-23",
+              "alert": "2025-10-10",
+              "lead_days": 9,
+              "capped": false
+            },
+            {
+              "event": "2025-11-21",
+              "alert": "2025-11-03",
+              "lead_days": 14,
+              "capped": false
+            },
+            {
+              "event": "2026-02-06",
+              "alert": "2026-02-02",
+              "lead_days": 4,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-02-13",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-07-23",
+              "alert": "2026-07-07",
+              "lead_days": 12,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-09",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-11-26",
+              "alert": "2026-10-29",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [
+            "2026-06-08"
+          ],
+          "alert_events": 40,
+          "true_alerts": 13,
+          "false_alerts": 27,
+          "precision": 0.325,
+          "false_alert_dates": [
+            "2025-01-02",
+            "2025-01-23",
+            "2025-01-27",
+            "2025-02-06",
+            "2025-02-28",
+            "2025-03-11",
+            "2025-04-23",
+            "2025-05-09",
+            "2025-07-04",
+            "2025-07-14",
+            "2025-08-27",
+            "2025-09-03",
+            "2025-11-03",
+            "2025-12-09",
+            "2025-12-15"
+          ]
+        },
+        "R3_跌破MA20": {
+          "rule": "R3_跌破MA20",
+          "events": 9,
+          "hit": 9,
+          "miss": 0,
+          "recall": 1.0,
+          "avg_lead_days": 12.56,
+          "hits": [
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-13",
+              "lead_days": 16,
+              "capped": false
+            },
+            {
+              "event": "2025-10-23",
+              "alert": "2025-10-16",
+              "lead_days": 5,
+              "capped": false
+            },
+            {
+              "event": "2025-11-21",
+              "alert": "2025-10-31",
+              "lead_days": 15,
+              "capped": false
+            },
+            {
+              "event": "2026-02-06",
+              "alert": "2026-02-02",
+              "lead_days": 4,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-02-13",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-06-08",
+              "alert": "2026-06-01",
+              "lead_days": 5,
+              "capped": false
+            },
+            {
+              "event": "2026-07-23",
+              "alert": "2026-07-13",
+              "lead_days": 8,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-09",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-11-26",
+              "alert": "2026-10-29",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [],
+          "alert_events": 32,
+          "true_alerts": 10,
+          "false_alerts": 22,
+          "precision": 0.3125,
+          "false_alert_dates": [
+            "2025-01-02",
+            "2025-01-23",
+            "2025-01-27",
+            "2025-03-13",
+            "2025-03-17",
+            "2025-03-19",
+            "2025-04-18",
+            "2025-04-24",
+            "2025-05-09",
+            "2025-05-15",
+            "2025-06-06",
+            "2025-06-10",
+            "2025-07-07",
+            "2025-10-31",
+            "2025-12-11"
+          ]
+        },
+        "R4_MACD死叉": {
+          "rule": "R4_MACD死叉",
+          "events": 9,
+          "hit": 6,
+          "miss": 3,
+          "recall": 0.6667,
+          "avg_lead_days": 9.17,
+          "hits": [
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-11",
+              "lead_days": 18,
+              "capped": false
+            },
+            {
+              "event": "2025-10-23",
+              "alert": "2025-10-14",
+              "lead_days": 7,
+              "capped": false
+            },
+            {
+              "event": "2026-02-06",
+              "alert": "2026-01-29",
+              "lead_days": 6,
+              "capped": false
+            },
+            {
+              "event": "2026-06-08",
+              "alert": "2026-05-29",
+              "lead_days": 6,
+              "capped": false
+            },
+            {
+              "event": "2026-07-23",
+              "alert": "2026-07-07",
+              "lead_days": 12,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-30",
+              "lead_days": 6,
+              "capped": false
+            }
+          ],
+          "misses": [
+            "2025-11-21",
+            "2026-03-23",
+            "2026-11-26"
+          ],
+          "alert_events": 13,
+          "true_alerts": 5,
+          "false_alerts": 8,
+          "precision": 0.3846,
+          "false_alert_dates": [
+            "2025-03-11",
+            "2025-05-16",
+            "2025-06-16",
+            "2025-08-08",
+            "2025-09-05",
+            "2026-07-07",
+            "2026-08-24",
+            "2026-09-04"
+          ]
+        },
+        "R5_MA20与MACD共振": {
+          "rule": "R5_MA20与MACD共振",
+          "events": 9,
+          "hit": 1,
+          "miss": 8,
+          "recall": 0.1111,
+          "avg_lead_days": 6.0,
+          "hits": [
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-30",
+              "lead_days": 6,
+              "capped": false
+            }
+          ],
+          "misses": [
+            "2025-04-07",
+            "2025-10-23",
+            "2025-11-21",
+            "2026-02-06",
+            "2026-03-23",
+            "2026-06-08",
+            "2026-07-23",
+            "2026-11-26"
+          ],
+          "alert_events": 5,
+          "true_alerts": 1,
+          "false_alerts": 4,
+          "precision": 0.2,
+          "false_alert_dates": [
+            "2025-05-16",
+            "2025-06-16",
+            "2026-08-24",
+            "2026-09-04"
+          ]
+        },
+        "R6_中期转弱": {
+          "rule": "R6_中期转弱",
+          "events": 9,
+          "hit": 5,
+          "miss": 4,
+          "recall": 0.5556,
+          "avg_lead_days": 12.6,
+          "hits": [
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-31",
+              "lead_days": 4,
+              "capped": false
+            },
+            {
+              "event": "2025-11-21",
+              "alert": "2025-11-14",
+              "lead_days": 5,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-03-03",
+              "lead_days": 14,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-09-09",
+              "lead_days": 20,
+              "capped": true
+            },
+            {
+              "event": "2026-11-26",
+              "alert": "2026-10-29",
+              "lead_days": 20,
+              "capped": true
+            }
+          ],
+          "misses": [
+            "2025-10-23",
+            "2026-02-06",
+            "2026-06-08",
+            "2026-07-23"
+          ],
+          "alert_events": 9,
+          "true_alerts": 3,
+          "false_alerts": 6,
+          "precision": 0.3333,
+          "false_alert_dates": [
+            "2025-01-02",
+            "2025-05-16",
+            "2025-07-07",
+            "2026-03-03",
+            "2026-07-23",
+            "2026-09-04"
+          ]
+        },
+        "R7_波动形态异常": {
+          "rule": "R7_波动形态异常",
+          "events": 9,
+          "hit": 6,
+          "miss": 3,
+          "recall": 0.6667,
+          "avg_lead_days": 12.0,
+          "hits": [
+            {
+              "event": "2025-04-07",
+              "alert": "2025-03-21",
+              "lead_days": 10,
+              "capped": false
+            },
+            {
+              "event": "2025-10-23",
+              "alert": "2025-10-10",
+              "lead_days": 9,
+              "capped": false
+            },
+            {
+              "event": "2026-03-23",
+              "alert": "2026-03-03",
+              "lead_days": 14,
+              "capped": false
+            },
+            {
+              "event": "2026-07-23",
+              "alert": "2026-07-02",
+              "lead_days": 15,
+              "capped": false
+            },
+            {
+              "event": "2026-10-15",
+              "alert": "2026-10-08",
+              "lead_days": 5,
+              "capped": false
+            },
+            {
+              "event": "2026-11-26",
+              "alert": "2026-10-30",
+              "lead_days": 19,
+              "capped": false
+            }
+          ],
+          "misses": [
+            "2025-11-21",
+            "2026-02-06",
+            "2026-06-08"
+          ],
+          "alert_events": 19,
+          "true_alerts": 6,
+          "false_alerts": 13,
+          "precision": 0.3158,
+          "false_alert_dates": [
+            "2025-01-02",
+            "2025-02-28",
+            "2025-04-07",
+            "2025-05-23",
+            "2025-05-27",
+            "2025-06-17",
+            "2025-08-22",
+            "2025-11-21",
+            "2026-03-03",
+            "2026-03-23",
+            "2026-06-08",
+            "2026-07-02",
+            "2026-10-30"
+          ]
+        }
+      },
+      "single_signals": {
+        "ma5_death_ma10": {
+          "count": 23,
+          "avg_5d": 0.61,
+          "avg_10d": 0.04,
+          "down_5d_pct": 34.8,
+          "down_10d_pct": 40.9,
+          "worst_10d": -14.46
+        },
+        "ma20_death_ma60": {
+          "count": 5,
+          "avg_5d": 0.69,
+          "avg_10d": 1.48,
+          "down_5d_pct": 40.0,
+          "down_10d_pct": 40.0,
+          "worst_10d": -7.22
+        },
+        "below_ma20": {
+          "count": 231,
+          "avg_5d": -0.24,
+          "avg_10d": -0.37,
+          "down_5d_pct": 54.8,
+          "down_10d_pct": 55.4,
+          "worst_10d": -15.07
+        },
+        "below_ma60": {
+          "count": 240,
+          "avg_5d": -0.23,
+          "avg_10d": -0.2,
+          "down_5d_pct": 53.6,
+          "down_10d_pct": 50.9,
+          "worst_10d": -18.14
+        },
+        "below_ma120": {
+          "count": 153,
+          "avg_5d": -0.17,
+          "avg_10d": -0.51,
+          "down_5d_pct": 54.7,
+          "down_10d_pct": 49.7,
+          "worst_10d": -18.14
+        },
+        "bear_align": {
+          "count": 86,
+          "avg_5d": 0.26,
+          "avg_10d": 0.2,
+          "down_5d_pct": 48.8,
+          "down_10d_pct": 41.7,
+          "worst_10d": -14.56
+        },
+        "ma20_slope_down": {
+          "count": 245,
+          "avg_5d": -0.17,
+          "avg_10d": -0.03,
+          "down_5d_pct": 53.3,
+          "down_10d_pct": 53.2,
+          "worst_10d": -15.07
+        },
+        "macd_death": {
+          "count": 13,
+          "avg_5d": -1.93,
+          "avg_10d": -0.4,
+          "down_5d_pct": 69.2,
+          "down_10d_pct": 53.8,
+          "worst_10d": -13.45
+        },
+        "macd_death_below_zero": {
+          "count": 5,
+          "avg_5d": -1.73,
+          "avg_10d": -1.02,
+          "down_5d_pct": 80.0,
+          "down_10d_pct": 40.0,
+          "worst_10d": -12.2
+        },
+        "macd_top_div": {
+          "count": 16,
+          "avg_5d": 2.62,
+          "avg_10d": 2.57,
+          "down_5d_pct": 31.2,
+          "down_10d_pct": 37.5,
+          "worst_10d": -8.96
+        },
+        "macd_bottom_div": {
+          "count": 12,
+          "avg_5d": 1.2,
+          "avg_10d": 1.7,
+          "down_5d_pct": 50.0,
+          "down_10d_pct": 25.0,
+          "worst_10d": -10.33
+        },
+        "rsi_oversold": {
+          "count": 20,
+          "avg_5d": -1.22,
+          "avg_10d": -3.11,
+          "down_5d_pct": 60.0,
+          "down_10d_pct": 55.0,
+          "worst_10d": -14.56
+        },
+        "kdj_high_death": {
+          "count": 16,
+          "avg_5d": 2.52,
+          "avg_10d": 4.0,
+          "down_5d_pct": 31.2,
+          "down_10d_pct": 31.2,
+          "worst_10d": -10.63
+        },
+        "boll_break_low": {
+          "count": 22,
+          "avg_5d": 1.52,
+          "avg_10d": -0.1,
+          "down_5d_pct": 31.8,
+          "down_10d_pct": 45.5,
+          "worst_10d": -11.38
+        },
+        "atr_spike": {
+          "count": 12,
+          "avg_5d": 0.61,
+          "avg_10d": 2.57,
+          "down_5d_pct": 41.7,
+          "down_10d_pct": 50.0,
+          "worst_10d": -2.83
+        },
+        "big_bearish": {
+          "count": 6,
+          "avg_5d": 3.19,
+          "avg_10d": 0.91,
+          "down_5d_pct": 16.7,
+          "down_10d_pct": 33.3,
+          "worst_10d": -7.07
+        },
+        "bearish_3": {
+          "count": 39,
+          "avg_5d": 0.83,
+          "avg_10d": -0.74,
+          "down_5d_pct": 46.2,
+          "down_10d_pct": 43.6,
+          "worst_10d": -14.58
+        },
+        "gap_down": {
+          "count": 124,
+          "avg_5d": 0.39,
+          "avg_10d": -0.23,
+          "down_5d_pct": 48.4,
+          "down_10d_pct": 53.3,
+          "worst_10d": -14.58
+        },
+        "long_upper_shadow": {
+          "count": 87,
+          "avg_5d": 1.63,
+          "avg_10d": 2.31,
+          "down_5d_pct": 36.8,
+          "down_10d_pct": 40.0,
+          "worst_10d": -13.99
+        }
+      }
+    }
+  },
+  "resonance": {
+    "000001": {
+      "below_ma20_ge3": {
+        "rule": "3个指数同时below_ma20",
+        "events": 6,
+        "hit": 6,
+        "miss": 0,
+        "recall": 1.0,
+        "avg_lead_days": 15.67,
+        "hits": [
+          {
+            "event": "2025-01-13",
+            "alert": "2025-01-02",
+            "lead_days": 7,
+            "capped": false
+          },
+          {
+            "event": "2025-04-07",
+            "alert": "2025-03-13",
+            "lead_days": 16,
+            "capped": false
+          },
+          {
+            "event": "2026-03-23",
+            "alert": "2026-02-13",
+            "lead_days": 20,
+            "capped": true
+          },
+          {
+            "event": "2026-07-17",
+            "alert": "2026-07-02",
+            "lead_days": 11,
+            "capped": false
+          },
+          {
+            "event": "2026-10-15",
+            "alert": "2026-09-09",
+            "lead_days": 20,
+            "capped": true
+          },
+          {
+            "event": "2026-11-25",
+            "alert": "2026-10-28",
+            "lead_days": 20,
+            "capped": true
+          }
+        ],
+        "misses": [],
+        "alert_events": 29,
+        "true_alerts": 5,
+        "false_alerts": 24,
+        "precision": 0.1724,
+        "false_alert_dates": [
+          "2025-01-23",
+          "2025-02-28",
+          "2025-03-04",
+          "2025-03-13",
+          "2025-04-24",
+          "2025-05-26",
+          "2025-06-19",
+          "2025-10-14",
+          "2025-10-16",
+          "2025-11-04",
+          "2025-11-14",
+          "2025-12-11",
+          "2025-12-15",
+          "2025-12-18",
+          "2026-02-02"
+        ]
+      },
+      "below_ma20_ge4": {
+        "rule": "4个指数同时below_ma20",
+        "events": 6,
+        "hit": 6,
+        "miss": 0,
+        "recall": 1.0,
+        "avg_lead_days": 14.33,
+        "hits": [
+          {
+            "event": "2025-01-13",
+            "alert": "2025-01-02",
+            "lead_days": 7,
+            "capped": false
+          },
+          {
+            "event": "2025-04-07",
+            "alert": "2025-03-21",
+            "lead_days": 10,
+            "capped": false
+          },
+          {
+            "event": "2026-03-23",
+            "alert": "2026-02-13",
+            "lead_days": 20,
+            "capped": true
+          },
+          {
+            "event": "2026-07-17",
+            "alert": "2026-07-06",
+            "lead_days": 9,
+            "capped": false
+          },
+          {
+            "event": "2026-10-15",
+            "alert": "2026-09-09",
+            "lead_days": 20,
+            "capped": true
+          },
+          {
+            "event": "2026-11-25",
+            "alert": "2026-10-28",
+            "lead_days": 20,
+            "capped": true
+          }
+        ],
+        "misses": [],
+        "alert_events": 22,
+        "true_alerts": 7,
+        "false_alerts": 15,
+        "precision": 0.3182,
+        "false_alert_dates": [
+          "2025-04-24",
+          "2025-05-27",
+          "2025-05-30",
+          "2025-06-19",
+          "2025-10-17",
+          "2025-11-17",
+          "2025-12-11",
+          "2025-12-16",
+          "2026-02-02",
+          "2026-02-13",
+          "2026-03-03",
+          "2026-06-01",
+          "2026-06-05",
+          "2026-08-24",
+          "2026-09-02"
+        ]
+      },
+      "below_ma20_ge5": {
+        "rule": "5个指数同时below_ma20",
+        "events": 6,
+        "hit": 6,
+        "miss": 0,
+        "recall": 1.0,
+        "avg_lead_days": 13.33,
+        "hits": [
+          {
+            "event": "2025-01-13",
+            "alert": "2025-01-02",
+            "lead_days": 7,
+            "capped": false
+          },
+          {
+            "event": "2025-04-07",
+            "alert": "2025-03-21",
+            "lead_days": 10,
+            "capped": false
+          },
+          {
+            "event": "2026-03-23",
+            "alert": "2026-02-13",
+            "lead_days": 20,
+            "capped": true
+          },
+          {
+            "event": "2026-07-17",
+            "alert": "2026-07-13",
+            "lead_days": 4,
+            "capped": false
+          },
+          {
+            "event": "2026-10-15",
+            "alert": "2026-09-10",
+            "lead_days": 19,
+            "capped": false
+          },
+          {
+            "event": "2026-11-25",
+            "alert": "2026-10-28",
+            "lead_days": 20,
+            "capped": true
+          }
+        ],
+        "misses": [],
+        "alert_events": 30,
+        "true_alerts": 9,
+        "false_alerts": 21,
+        "precision": 0.3,
+        "false_alert_dates": [
+          "2025-04-18",
+          "2025-05-27",
+          "2025-05-30",
+          "2025-06-19",
+          "2025-10-17",
+          "2025-11-18",
+          "2025-12-02",
+          "2025-12-16",
+          "2026-02-02",
+          "2026-02-13",
+          "2026-03-04",
+          "2026-03-23",
+          "2026-03-26",
+          "2026-03-30",
+          "2026-06-05"
+        ]
+      },
+      "macd_death_ge3": {
+        "rule": "3个指数同时macd_death",
+        "events": 6,
+        "hit": 2,
+        "miss": 4,
+        "recall": 0.3333,
+        "avg_lead_days": 9.5,
+        "hits": [
+          {
+            "event": "2026-07-17",
+            "alert": "2026-07-02",
+            "lead_days": 11,
+            "capped": false
+          },
+          {
+            "event": "2026-10-15",
+            "alert": "2026-09-28",
+            "lead_days": 8,
+            "capped": false
+          }
+        ],
+        "misses": [
+          "2025-01-13",
+          "2025-04-07",
+          "2026-03-23",
+          "2026-11-25"
+        ],
+        "alert_events": 4,
+        "true_alerts": 1,
+        "false_alerts": 3,
+        "precision": 0.25,
+        "false_alert_dates": [
+          "2025-03-03",
+          "2025-08-01",
+          "2026-07-02"
+        ]
+      },
+      "macd_death_ge4": {
+        "rule": "4个指数同时macd_death",
+        "events": 6,
+        "hit": 0,
+        "miss": 6,
+        "recall": 0.0,
+        "avg_lead_days": null,
+        "hits": [],
+        "misses": [
+          "2025-01-13",
+          "2025-04-07",
+          "2026-03-23",
+          "2026-07-17",
+          "2026-10-15",
+          "2026-11-25"
+        ],
+        "alert_events": 2,
+        "true_alerts": 0,
+        "false_alerts": 2,
+        "precision": 0.0,
+        "false_alert_dates": [
+          "2025-03-03",
+          "2025-08-01"
+        ]
+      }
+    },
+    "000688": {
+      "below_ma20_ge3": {
+        "rule": "3个指数同时below_ma20",
+        "events": 9,
+        "hit": 9,
+        "miss": 0,
+        "recall": 1.0,
+        "avg_lead_days": 14.11,
+        "hits": [
+          {
+            "event": "2025-04-07",
+            "alert": "2025-03-13",
+            "lead_days": 16,
+            "capped": false
+          },
+          {
+            "event": "2025-10-23",
+            "alert": "2025-10-14",
+            "lead_days": 7,
+            "capped": false
+          },
+          {
+            "event": "2025-11-21",
+            "alert": "2025-11-04",
+            "lead_days": 13,
+            "capped": false
+          },
+          {
+            "event": "2026-02-06",
+            "alert": "2026-02-02",
+            "lead_days": 4,
+            "capped": false
+          },
+          {
+            "event": "2026-03-23",
+            "alert": "2026-02-13",
+            "lead_days": 20,
+            "capped": true
+          },
+          {
+            "event": "2026-06-08",
+            "alert": "2026-05-21",
+            "lead_days": 12,
+            "capped": false
+          },
+          {
+            "event": "2026-07-23",
+            "alert": "2026-07-02",
+            "lead_days": 15,
+            "capped": false
+          },
+          {
+            "event": "2026-10-15",
+            "alert": "2026-09-09",
+            "lead_days": 20,
+            "capped": true
+          },
+          {
+            "event": "2026-11-26",
+            "alert": "2026-10-29",
+            "lead_days": 20,
+            "capped": true
+          }
+        ],
+        "misses": [],
+        "alert_events": 29,
+        "true_alerts": 9,
+        "false_alerts": 20,
+        "precision": 0.3103,
+        "false_alert_dates": [
+          "2025-01-02",
+          "2025-01-23",
+          "2025-02-28",
+          "2025-03-04",
+          "2025-03-13",
+          "2025-04-24",
+          "2025-05-26",
+          "2025-06-19",
+          "2025-11-04",
+          "2025-12-11",
+          "2025-12-15",
+          "2025-12-18",
+          "2026-02-11",
+          "2026-02-13",
+          "2026-03-03"
+        ]
+      },
+      "below_ma20_ge4": {
+        "rule": "4个指数同时below_ma20",
+        "events": 9,
+        "hit": 9,
+        "miss": 0,
+        "recall": 1.0,
+        "avg_lead_days": 11.11,
+        "hits": [
+          {
+            "event": "2025-04-07",
+            "alert": "2025-03-21",
+            "lead_days": 10,
+            "capped": false
+          },
+          {
+            "event": "2025-10-23",
+            "alert": "2025-10-17",
+            "lead_days": 4,
+            "capped": false
+          },
+          {
+            "event": "2025-11-21",
+            "alert": "2025-11-17",
+            "lead_days": 4,
+            "capped": false
+          },
+          {
+            "event": "2026-02-06",
+            "alert": "2026-02-02",
+            "lead_days": 4,
+            "capped": false
+          },
+          {
+            "event": "2026-03-23",
+            "alert": "2026-02-13",
+            "lead_days": 20,
+            "capped": true
+          },
+          {
+            "event": "2026-06-08",
+            "alert": "2026-06-01",
+            "lead_days": 5,
+            "capped": false
+          },
+          {
+            "event": "2026-07-23",
+            "alert": "2026-07-06",
+            "lead_days": 13,
+            "capped": false
+          },
+          {
+            "event": "2026-10-15",
+            "alert": "2026-09-09",
+            "lead_days": 20,
+            "capped": true
+          },
+          {
+            "event": "2026-11-26",
+            "alert": "2026-10-29",
+            "lead_days": 20,
+            "capped": true
+          }
+        ],
+        "misses": [],
+        "alert_events": 22,
+        "true_alerts": 10,
+        "false_alerts": 12,
+        "precision": 0.4545,
+        "false_alert_dates": [
+          "2025-01-02",
+          "2025-04-24",
+          "2025-05-27",
+          "2025-05-30",
+          "2025-06-19",
+          "2025-12-11",
+          "2025-12-16",
+          "2026-02-13",
+          "2026-03-03",
+          "2026-07-06",
+          "2026-08-24",
+          "2026-09-02"
+        ]
+      },
+      "below_ma20_ge5": {
+        "rule": "5个指数同时below_ma20",
+        "events": 9,
+        "hit": 9,
+        "miss": 0,
+        "recall": 1.0,
+        "avg_lead_days": 9.89,
+        "hits": [
+          {
+            "event": "2025-04-07",
+            "alert": "2025-03-21",
+            "lead_days": 10,
+            "capped": false
+          },
+          {
+            "event": "2025-10-23",
+            "alert": "2025-10-17",
+            "lead_days": 4,
+            "capped": false
+          },
+          {
+            "event": "2025-11-21",
+            "alert": "2025-11-18",
+            "lead_days": 3,
+            "capped": false
+          },
+          {
+            "event": "2026-02-06",
+            "alert": "2026-02-02",
+            "lead_days": 4,
+            "capped": false
+          },
+          {
+            "event": "2026-03-23",
+            "alert": "2026-02-13",
+            "lead_days": 20,
+            "capped": true
+          },
+          {
+            "event": "2026-06-08",
+            "alert": "2026-06-05",
+            "lead_days": 1,
+            "capped": false
+          },
+          {
+            "event": "2026-07-23",
+            "alert": "2026-07-13",
+            "lead_days": 8,
+            "capped": false
+          },
+          {
+            "event": "2026-10-15",
+            "alert": "2026-09-10",
+            "lead_days": 19,
+            "capped": false
+          },
+          {
+            "event": "2026-11-26",
+            "alert": "2026-10-29",
+            "lead_days": 20,
+            "capped": true
+          }
+        ],
+        "misses": [],
+        "alert_events": 30,
+        "true_alerts": 13,
+        "false_alerts": 17,
+        "precision": 0.4333,
+        "false_alert_dates": [
+          "2025-01-02",
+          "2025-04-18",
+          "2025-05-27",
+          "2025-05-30",
+          "2025-06-19",
+          "2025-12-02",
+          "2025-12-16",
+          "2026-02-13",
+          "2026-03-04",
+          "2026-03-23",
+          "2026-03-26",
+          "2026-03-30",
+          "2026-08-24",
+          "2026-09-04",
+          "2026-09-10"
+        ]
+      },
+      "macd_death_ge3": {
+        "rule": "3个指数同时macd_death",
+        "events": 9,
+        "hit": 2,
+        "miss": 7,
+        "recall": 0.2222,
+        "avg_lead_days": 11.5,
+        "hits": [
+          {
+            "event": "2026-07-23",
+            "alert": "2026-07-02",
+            "lead_days": 15,
+            "capped": false
+          },
+          {
+            "event": "2026-10-15",
+            "alert": "2026-09-28",
+            "lead_days": 8,
+            "capped": false
+          }
+        ],
+        "misses": [
+          "2025-04-07",
+          "2025-10-23",
+          "2025-11-21",
+          "2026-02-06",
+          "2026-03-23",
+          "2026-06-08",
+          "2026-11-26"
+        ],
+        "alert_events": 4,
+        "true_alerts": 1,
+        "false_alerts": 3,
+        "precision": 0.25,
+        "false_alert_dates": [
+          "2025-03-03",
+          "2025-08-01",
+          "2026-07-02"
+        ]
+      },
+      "macd_death_ge4": {
+        "rule": "4个指数同时macd_death",
+        "events": 9,
+        "hit": 0,
+        "miss": 9,
+        "recall": 0.0,
+        "avg_lead_days": null,
+        "hits": [],
+        "misses": [
+          "2025-04-07",
+          "2025-10-23",
+          "2025-11-21",
+          "2026-02-06",
+          "2026-03-23",
+          "2026-06-08",
+          "2026-07-23",
+          "2026-10-15",
+          "2026-11-26"
+        ],
+        "alert_events": 2,
+        "true_alerts": 0,
+        "false_alerts": 2,
+        "precision": 0.0,
+        "false_alert_dates": [
+          "2025-03-03",
+          "2025-08-01"
+        ]
+      }
+    }
+  }
+}

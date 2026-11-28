@@ -1,0 +1,1680 @@
+{
+  "generated_at": "2026-11-28T22:28:26+08:00",
+  "indices": {
+    "000001": {
+      "short": "上证指数",
+      "last_date": "2026-11-27",
+      "latest_indicators": {
+        "close": 3606.487,
+        "ma5": 3529.4312,
+        "ma10": 3553.3547,
+        "ma20": 3605.0139,
+        "ma30": 3630.1946,
+        "ma60": 3755.8623,
+        "ma120": 3857.7436,
+        "ma250": 3951.0872,
+        "dif": -52.6343,
+        "dea": -52.0629,
+        "macd_hist": -1.1427,
+        "rsi6": 60.7167,
+        "rsi12": 49.703,
+        "rsi24": 44.1886,
+        "k": 43.9335,
+        "d": 29.9191,
+        "j": 71.9624,
+        "boll_upper": 3731.2073,
+        "boll_mid": 3605.0139,
+        "boll_lower": 3478.8206,
+        "boll_width": 7.001,
+        "atr": 59.5031,
+        "atr_pct": 1.6499
+      },
+      "active_signals": [
+        "below_ma60",
+        "below_ma120",
+        "bear_align",
+        "ma20_slope_down"
+      ],
+      "recent_signals": [
+        {
+          "date": "2026-10-30",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-02",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-03",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-05",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-06",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-09",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-10",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-11",
+          "signals": [
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-13",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "signals": [
+            "ma5_death_ma10",
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "bearish_3",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_bottom_div",
+            "boll_break_low",
+            "bearish_3"
+          ]
+        },
+        {
+          "date": "2026-11-18",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-19",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_death",
+            "macd_death_below_zero",
+            "macd_bottom_div"
+          ]
+        },
+        {
+          "date": "2026-11-20",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_bottom_div",
+            "rsi_oversold",
+            "boll_break_low",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_bottom_div",
+            "rsi_oversold",
+            "boll_break_low",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "rsi_oversold",
+            "boll_break_low"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "signals": [
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        }
+      ]
+    },
+    "000300": {
+      "short": "沪深300",
+      "last_date": "2026-11-27",
+      "latest_indicators": {
+        "close": 4063.064,
+        "ma5": 3956.793,
+        "ma10": 3966.3404,
+        "ma20": 4010.4681,
+        "ma30": 4035.129,
+        "ma60": 4242.0109,
+        "ma120": 4492.654,
+        "ma250": 4591.6429,
+        "dif": -58.5364,
+        "dea": -68.9179,
+        "macd_hist": 20.763,
+        "rsi6": 68.4927,
+        "rsi12": 54.4157,
+        "rsi24": 44.7048,
+        "k": 46.5535,
+        "d": 32.6823,
+        "j": 74.296,
+        "boll_upper": 4128.46,
+        "boll_mid": 4010.4681,
+        "boll_lower": 3892.4763,
+        "boll_width": 5.8842,
+        "atr": 70.7683,
+        "atr_pct": 1.7417
+      },
+      "active_signals": [
+        "below_ma60",
+        "below_ma120",
+        "bear_align",
+        "ma20_slope_down"
+      ],
+      "recent_signals": [
+        {
+          "date": "2026-10-30",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-02",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-03",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-05",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-06",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-09",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-10",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-11",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-13",
+          "signals": [
+            "ma5_death_ma10",
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_bottom_div",
+            "bearish_3",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_bottom_div",
+            "bearish_3"
+          ]
+        },
+        {
+          "date": "2026-11-18",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-19",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-20",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_bottom_div",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_bottom_div",
+            "rsi_oversold",
+            "boll_break_low",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "rsi_oversold"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "signals": [
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        }
+      ]
+    },
+    "000905": {
+      "short": "中证500",
+      "last_date": "2026-11-27",
+      "latest_indicators": {
+        "close": 6313.63,
+        "ma5": 6061.7612,
+        "ma10": 6142.9255,
+        "ma20": 6357.5862,
+        "ma30": 6456.3005,
+        "ma60": 6999.5302,
+        "ma120": 7563.345,
+        "ma250": 7777.5993,
+        "dif": -219.9176,
+        "dea": -219.1214,
+        "macd_hist": -1.5924,
+        "rsi6": 58.0294,
+        "rsi12": 47.8672,
+        "rsi24": 42.6942,
+        "k": 37.5696,
+        "d": 23.4105,
+        "j": 65.8879,
+        "boll_upper": 6875.2551,
+        "boll_mid": 6357.5862,
+        "boll_lower": 5839.9172,
+        "boll_width": 16.2851,
+        "atr": 207.8006,
+        "atr_pct": 3.2913
+      },
+      "active_signals": [
+        "below_ma20",
+        "below_ma60",
+        "below_ma120",
+        "bear_align",
+        "ma20_slope_down"
+      ],
+      "recent_signals": [
+        {
+          "date": "2026-10-30",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-02",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-03",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-05",
+          "signals": [
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-06",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "gap_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-09",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-10",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-11",
+          "signals": [
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-13",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "signals": [
+            "ma5_death_ma10",
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "bearish_3",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "bearish_3",
+            "gap_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-18",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "bearish_3"
+          ]
+        },
+        {
+          "date": "2026-11-19",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_bottom_div",
+            "bearish_3",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-20",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_death",
+            "macd_death_below_zero",
+            "macd_bottom_div",
+            "rsi_oversold",
+            "boll_break_low",
+            "bearish_3",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_bottom_div",
+            "boll_break_low",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_bottom_div",
+            "bearish_3"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        }
+      ]
+    },
+    "000852": {
+      "short": "中证1000",
+      "last_date": "2026-11-27",
+      "latest_indicators": {
+        "close": 5982.906,
+        "ma5": 5733.5256,
+        "ma10": 5856.4999,
+        "ma20": 6171.3305,
+        "ma30": 6305.365,
+        "ma60": 6867.9448,
+        "ma120": 7392.1271,
+        "ma250": 7722.9789,
+        "dif": -285.0966,
+        "dea": -264.1121,
+        "macd_hist": -41.9688,
+        "rsi6": 53.9636,
+        "rsi12": 44.6079,
+        "rsi24": 41.0181,
+        "k": 29.8968,
+        "d": 19.9168,
+        "j": 49.8567,
+        "boll_upper": 6896.8388,
+        "boll_mid": 6171.3305,
+        "boll_lower": 5445.8221,
+        "boll_width": 23.5122,
+        "atr": 228.7357,
+        "atr_pct": 3.8232
+      },
+      "active_signals": [
+        "below_ma20",
+        "below_ma60",
+        "below_ma120",
+        "bear_align",
+        "ma20_slope_down"
+      ],
+      "recent_signals": [
+        {
+          "date": "2026-10-30",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "boll_break_low",
+            "gap_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-02",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-03",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-05",
+          "signals": [
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-06",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "gap_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-09",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-10",
+          "signals": [
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-11",
+          "signals": [
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-13",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "signals": [
+            "ma5_death_ma10",
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "bearish_3",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_death",
+            "macd_death_below_zero",
+            "macd_bottom_div",
+            "bearish_3",
+            "gap_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-18",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_bottom_div",
+            "bearish_3"
+          ]
+        },
+        {
+          "date": "2026-11-19",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_bottom_div",
+            "boll_break_low",
+            "bearish_3"
+          ]
+        },
+        {
+          "date": "2026-11-20",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_bottom_div",
+            "rsi_oversold",
+            "boll_break_low",
+            "bearish_3",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "boll_break_low",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "bearish_3"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        }
+      ]
+    },
+    "399006": {
+      "short": "创业板指",
+      "last_date": "2026-11-27",
+      "latest_indicators": {
+        "close": 2443.964,
+        "ma5": 2275.3138,
+        "ma10": 2280.5883,
+        "ma20": 2384.6769,
+        "ma30": 2462.9033,
+        "ma60": 2844.2492,
+        "ma120": 3303.6923,
+        "ma250": 3352.7271,
+        "dif": -128.5717,
+        "dea": -147.3227,
+        "macd_hist": 37.502,
+        "rsi6": 64.8947,
+        "rsi12": 51.1167,
+        "rsi24": 42.9713,
+        "k": 41.2677,
+        "d": 23.1121,
+        "j": 77.5788,
+        "boll_upper": 2629.9862,
+        "boll_mid": 2384.6769,
+        "boll_lower": 2139.3675,
+        "boll_width": 20.5738,
+        "atr": 105.9911,
+        "atr_pct": 4.3369
+      },
+      "active_signals": [
+        "below_ma60",
+        "below_ma120",
+        "bear_align",
+        "ma20_slope_down"
+      ],
+      "recent_signals": [
+        {
+          "date": "2026-10-30",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-02",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-03",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-05",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-06",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-09",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-10",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-11",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "gap_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-13",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "signals": [
+            "ma5_death_ma10",
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_bottom_div",
+            "bearish_3",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_bottom_div",
+            "boll_break_low",
+            "bearish_3",
+            "gap_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-18",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-19",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-20",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_death",
+            "macd_death_below_zero",
+            "macd_bottom_div",
+            "boll_break_low",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "macd_bottom_div",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "signals": [
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        }
+      ]
+    },
+    "000688": {
+      "short": "科创50",
+      "last_date": "2026-11-27",
+      "latest_indicators": {
+        "close": 1346.254,
+        "ma5": 1236.073,
+        "ma10": 1236.5097,
+        "ma20": 1246.526,
+        "ma30": 1261.2147,
+        "ma60": 1410.4609,
+        "ma120": 1609.7208,
+        "ma250": 1528.5856,
+        "dif": -30.2989,
+        "dea": -42.1196,
+        "macd_hist": 23.6413,
+        "rsi6": 68.3599,
+        "rsi12": 58.1443,
+        "rsi24": 49.8957,
+        "k": 46.2296,
+        "d": 34.1431,
+        "j": 70.4024,
+        "boll_upper": 1340.7205,
+        "boll_mid": 1246.526,
+        "boll_lower": 1152.3316,
+        "boll_width": 15.1131,
+        "atr": 66.9717,
+        "atr_pct": 4.9747
+      },
+      "active_signals": [
+        "below_ma60",
+        "below_ma120",
+        "bear_align",
+        "ma20_slope_down"
+      ],
+      "recent_signals": [
+        {
+          "date": "2026-10-30",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "rsi_oversold",
+            "boll_break_low",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-02",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-03",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-05",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-06",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down",
+            "gap_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-09",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-10",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-11",
+          "signals": [
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "signals": [
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-13",
+          "signals": [
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "signals": [
+            "ma5_death_ma10",
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-18",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-19",
+          "signals": [
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-20",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "gap_down",
+            "long_upper_shadow"
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "signals": [
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "gap_down"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "signals": [
+            "below_ma60",
+            "below_ma120",
+            "bear_align",
+            "ma20_slope_down"
+          ]
+        }
+      ]
+    }
+  },
+  "signal_info": {
+    "ma5_death_ma10": {
+      "name": "MA5下穿MA10",
+      "explain": "短期均线走弱，是最早出现的转弱迹象之一，单独出现不代表趋势反转。",
+      "class": "short"
+    },
+    "ma20_death_ma60": {
+      "name": "MA20下穿MA60",
+      "explain": "中期均线转弱，比短期交叉更值得关注，需结合市场宽度确认。",
+      "class": "mid"
+    },
+    "below_ma20": {
+      "name": "跌破MA20",
+      "explain": "近期一个月左右的成本区失守，短期走势可能转弱，但中期趋势未必反转。",
+      "class": "short"
+    },
+    "below_ma60": {
+      "name": "跌破MA60",
+      "explain": "约一个季度的成本区失守，中期趋势可能受破坏，需观察能否快速站回。",
+      "class": "mid"
+    },
+    "below_ma120": {
+      "name": "跌破MA120",
+      "explain": "约半年的成本区失守，属于较严重的中期转弱信号。",
+      "class": "mid"
+    },
+    "bear_align": {
+      "name": "均线空头排列",
+      "explain": "MA5<MA10<MA20<MA60，各周期持仓成本依次抬高，趋势走弱较明确。",
+      "class": "mid"
+    },
+    "ma20_slope_down": {
+      "name": "MA20斜率向下",
+      "explain": "MA20低于5日前水平，说明中期成本重心正在下移。",
+      "class": "mid"
+    },
+    "macd_death": {
+      "name": "MACD死叉",
+      "explain": "DIF下穿DEA，上涨动能减弱；零轴下方的死叉通常比零轴上方更弱。",
+      "class": "mid"
+    },
+    "macd_death_below_zero": {
+      "name": "零轴下方MACD死叉",
+      "explain": "弱势区域再出现死叉，说明下跌动能可能延续，但也可能接近超卖。",
+      "class": "mid"
+    },
+    "macd_top_div": {
+      "name": "MACD顶背离",
+      "explain": "价格创新高但DIF未创新高，上涨动能衰减；不等于已经见顶。",
+      "class": "mid"
+    },
+    "macd_bottom_div": {
+      "name": "MACD底背离",
+      "explain": "价格创新低但DIF未创新低，下跌动能衰减；不等于已经见底。",
+      "class": "mid"
+    },
+    "rsi_oversold": {
+      "name": "RSI6超卖",
+      "explain": "短期下跌速度较快，但超卖不代表一定反弹，强势下跌中可以长期超卖。",
+      "class": "short"
+    },
+    "kdj_high_death": {
+      "name": "KDJ高位死叉",
+      "explain": "K、D在高位(>80)死叉，短期回调压力上升，假信号较多。",
+      "class": "short"
+    },
+    "boll_break_low": {
+      "name": "跌破布林带下轨",
+      "explain": "价格跌破20日均值-2倍标准差，属于统计上的极端波动，常伴随恐慌。",
+      "class": "short"
+    },
+    "atr_spike": {
+      "name": "ATR异常放大",
+      "explain": "真实波幅超过近20日均值的1.5倍，市场波动显著加剧。",
+      "class": "short"
+    },
+    "big_bearish": {
+      "name": "放量/波动放大阴线",
+      "explain": "跌幅显著超过近期常态波动且收盘靠近最低，说明当日抛压较强。",
+      "class": "short"
+    },
+    "bearish_3": {
+      "name": "连续三根阴线",
+      "explain": "连续三日收跌，说明卖压具有持续性；需结合位置判断。",
+      "class": "short"
+    },
+    "gap_down": {
+      "name": "向下跳空",
+      "explain": "开盘明显低于前日收盘，通常反映突发利空或情绪急剧转弱。",
+      "class": "short"
+    },
+    "long_upper_shadow": {
+      "name": "长上影线",
+      "explain": "盘中冲高后回落，上方抛压较重；在高位更有参考价值。",
+      "class": "short"
+    }
+  }
+}

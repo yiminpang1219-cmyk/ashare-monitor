@@ -1,0 +1,18 @@
+[
+  {
+    "started_at": "2026-11-28T20:33:02+08:00",
+    "finished_at": "2026-11-28T20:33:08+08:00",
+    "mode": "full",
+    "status": "error",
+    "trading_date": "2026-11-27",
+    "index_count": 6
+  },
+  {
+    "started_at": "2026-11-28T20:33:24+08:00",
+    "finished_at": "2026-11-28T20:33:31+08:00",
+    "mode": "full",
+    "status": "ok",
+    "trading_date": "2026-11-27",
+    "index_count": 6
+  }
+]

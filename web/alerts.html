@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>市场总览 · A股风险监测</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--border:#e3e6ea;--text:#1c2430;--muted:#667085;
+--up:#c62828;--down:#2e7d32;--warn:#b26a00;--l1:#2e7d32;--l2:#b26a00;--l3:#e06c00;--l4:#c62828}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.65}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 18px 60px}
+h1{font-size:23px;margin:0 0 4px}h2{font-size:17px;margin:28px 0 12px}
+.sub{color:var(--muted);margin-bottom:18px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin-bottom:15px}
+.hero{display:flex;flex-wrap:wrap;gap:22px;align-items:center}
+.score{font-size:52px;font-weight:700;line-height:1}
+.level{font-size:22px;font-weight:700}
+.lv1{color:var(--l1)}.lv2{color:var(--l2)}.lv3{color:var(--l3)}.lv4{color:var(--l4)}
+.badge{display:inline-block;padding:3px 10px;border-radius:12px;font-size:12px;background:#eef1f5;color:#44506a;margin-right:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.item{border:1px solid var(--border);border-radius:8px;padding:12px 14px;background:#fcfcfd}
+.item .t{font-weight:600;margin-bottom:4px}
+.bar{height:8px;background:#edf0f4;border-radius:5px;overflow:hidden;margin:8px 0}
+.bar > i{display:block;height:100%;background:#5b73c4}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:right;padding:9px 8px;border-bottom:1px solid var(--border);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--muted);font-weight:500;font-size:12px;background:#fafbfc}
+.up{color:var(--up);font-weight:600}.down{color:var(--down);font-weight:600}.flat{color:var(--muted)}
+.scroll{overflow-x:auto}
+.muted{color:var(--muted);font-size:13px}
+pre{white-space:pre-wrap;word-wrap:break-word;font-family:inherit;margin:0;line-height:1.85}
+.sc{border-left:4px solid var(--warn);background:#fff8ec;padding:10px 14px;border-radius:6px;margin:8px 0}
+.sc.b{border-color:#c62828;background:#fdeeee}
+.tag{display:inline-block;padding:2px 7px;border-radius:8px;background:#eef1f5;font-size:11px;color:#44506a;margin-right:6px}
+.nav a{color:#1d4ed8;text-decoration:none;margin-right:16px}
+.foot{color:var(--muted);font-size:12px;margin-top:26px;line-height:1.8}
+@media(max-width:640px){.wrap{padding:18px 12px 40px}h1{font-size:19px}.score{font-size:42px}}
+</style>
+</head>
+<body><div class="wrap">
+<div class="nav"><a href="index.html">基础数据</a><a href="alerts.html">市场总览</a><a href="stocks.html">个股态势</a><a href="escape_top_bottom_report.html">逃顶/底部验证</a><a href="alert_calibration.html">预警校准</a><a href="backtest_report.html">大跌回测</a></div>
+<h1>市场总览 · 风险预警</h1>
+<div class="sub">大盘 + 板块综合监测，数据仅来自公开行情接口；所有结论为规则判断，不构成投资建议。</div>
+<div id="warn"></div>
+<div class="card"><div class="hero">
+  <div><div class="score" id="score">—</div><div class="muted">综合风险评分（0—100）</div></div>
+  <div><div class="level" id="level">—</div><div class="muted" id="leveldesc"></div></div>
+  <div id="deltas" class="muted"></div>
+</div></div>
+<div class="card">
+  <h2 style="margin-top:0">五类分项得分</h2><div class="grid" id="cats"></div>
+  <p class="muted" id="dataNote"></p>
+</div>
+<h2>六大指数最新状态</h2>
+<div class="card scroll"><table><thead><tr><th>指数</th><th>收盘</th><th>当日</th><th>MA20</th><th>MA60</th><th>RSI6</th></tr></thead><tbody id="facts"></tbody></table></div>
+<h2>板块预警情景</h2><div class="card" id="scenarios"></div>
+<h2>今日市场诊断（自动生成）</h2><div class="card"><pre id="diagnosis">加载中…</pre></div>
+<h2>评分追溯</h2><div class="card" id="trace"></div>
+<h2>最近预警历史</h2><div class="card scroll"><table><thead><tr><th>数据日期</th><th>评分</th><th>等级</th></tr></thead><tbody id="history"></tbody></table></div>
+<div class="foot">本页由 alerts_snapshot.js 驱动，数据更新时间见诊断报告首行。四级阈值为工程设计值，尚未完成长期回测，不宣称预测准确率。<br>免责声明：以上基于公开行情数据的量化统计与规则判断，仅供参考，不构成投资建议。市场有风险，投资需谨慎；过往表现不预示未来收益。</div>
+</div>
+<script src="alerts_snapshot.js"></script>
+<script>
+(function(){
+  var d=window.__ASHARE_DATA__;
+  if(!d){document.getElementById('warn').innerHTML='<div class="card" style="border-left:4px solid #c62828">预警数据未生成。请先运行 <b>python run_alerts.py</b>。</div>';return;}
+  var a=d.alert,o=a.overall;
+  var cl='lv'+({'一级':1,'二级':2,'三级':3,'四级':4}[o.level]||1);
+  document.getElementById('score').textContent=o.score;
+  document.getElementById('score').className='score '+cl;
+  document.getElementById('level').textContent=o.level+' · '+o.name;
+  document.getElementById('level').className='level '+cl;
+  document.getElementById('leveldesc').textContent=o.description;
+  document.getElementById('deltas').innerHTML=[
+    a.delta_1d===null?'昨日对比：首次记录':('较昨日 '+fmtDelta(a.delta_1d)+' 分'),
+    a.delta_5d===null?'':('较5日前 '+fmtDelta(a.delta_5d)+' 分')
+  ].filter(Boolean).join('<br>');
+  var cats=a.categories||{};
+  document.getElementById('cats').innerHTML=Object.keys(cats).map(function(k){
+    var c=cats[k],v=Number(c.score||0),mx=Number(c.weight||100);
+    return '<div class="item"><div class="t">'+esc(c.name)+' '+v.toFixed(1)+' / '+mx+'</div>'+
+      '<div class="bar"><i style="width:'+Math.max(0,Math.min(100,v/mx*100))+'%"></i></div>'+
+      '<div class="muted">'+(c.items||[]).filter(function(x){return x.score>0}).length+' 项触发</div></div>';
+  }).join('');
+  document.getElementById('dataNote').textContent='数据说明：'+a.data_note+
+    (a.board_data_status&&!a.board_data_status.fresh?('；板块数据为 '+a.board_data_status.date+' 的最近有效快照，非实时'):'')+
+    '；生成时间 '+a.generated_at;
+  document.getElementById('facts').innerHTML=(a.facts||[]).map(function(f){
+    var chg=f.pct_change===null?'—':cls(f.pct_change);
+    var m20=f.ma20&&f.close<f.ma20?'<span class="down">下方</span>':'<span class="up">上方</span>';
+    var m60=f.ma60&&f.close<f.ma60?'<span class="down">下方</span>':'<span class="up">上方</span>';
+    return '<tr><td>'+esc(f.name)+'</td><td>'+num(f.close)+'</td><td>'+chg+'</td><td>'+m20+'</td><td>'+m60+'</td><td>'+num(f.rsi6)+'</td></tr>';
+  }).join('');
+  var sc=a.board_scenarios||[];
+  document.getElementById('scenarios').innerHTML=sc.length?sc.map(function(s){
+    return '<div class="sc'+(s.level==='警戒'?' b':'')+'"><span class="tag">情景'+s.scenario+'</span><b>'+esc(s.title)+'</b> <span class="muted">（'+esc(s.level)+'）</span>'+
+      '<div class="muted">'+esc(s.evidence)+'</div><div>'+esc(s.interpretation)+'</div></div>';
+  }).join(''):'<div class="muted">当前未触发预设的板块风险情景（A科技先弱 / B权重托指数 / C多板块同步走弱 / D防御占优）。</div>';
+  document.getElementById('diagnosis').textContent=d.diagnosis||'';
+  document.getElementById('trace').innerHTML=Object.keys(cats).map(function(k){
+    var c=cats[k];
+    return '<div style="margin-bottom:12px"><b>'+esc(c.name)+'</b> <span class="muted">'+c.score+' / '+c.weight+'</span>'+
+      '<ul>'+(c.items||[]).map(function(x){return '<li>'+esc(x.name)+'：'+esc(x.reason)+' <span class="muted">('+x.score+'/'+x.max+')</span></li>'}).join('')+'</ul></div>';
+  }).join('');
+  document.getElementById('history').innerHTML=(d.history||[]).slice().reverse().map(function(h){
+    return '<tr><td>'+esc(h.date)+'</td><td>'+esc(h.score)+'</td><td>'+esc(h.level+' '+h.name)+'</td></tr>';
+  }).join('');
+  function esc(x){return String(x===null||x===undefined?'—':x).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+  function num(x){return x===null||x===undefined?'—':Number(x).toFixed(2)}
+  function cls(x){return '<span class="'+(x>0?'up':x<0?'down':'flat')+'">'+(x>0?'+':'')+Number(x).toFixed(2)+'%</span>'}
+  function fmtDelta(x){return (x>0?'+':'')+x}
+})();
+</script></body></html>

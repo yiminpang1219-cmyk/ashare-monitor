@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A股市场数据系统 · 基础数据验证</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --border: #e3e6ea;
+    --text: #1c2430;
+    --muted: #667085;
+    --accent: #1d4ed8;
+    --up: #c62828;
+    --down: #2e7d32;
+    --warn: #b26a00;
+    --warn-bg: #fff7e6;
+    --ok-bg: #edf7ee;
+    --err-bg: #fdecec;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+         font-size: 14px; line-height: 1.6; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 60px; }
+  h1 { font-size: 22px; margin: 0 0 4px; font-weight: 650; }
+  h2 { font-size: 16px; margin: 30px 0 12px; font-weight: 650; }
+  .sub { color: var(--muted); margin-bottom: 20px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+          padding: 18px 20px; margin-bottom: 16px; }
+  .banner { border-left: 4px solid var(--warn); background: var(--warn-bg);
+            padding: 12px 16px; border-radius: 6px; margin-bottom: 18px; color: #6b4600; }
+  .banner.error { border-color: #c62828; background: var(--err-bg); color: #8c1d1d; }
+  .meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; }
+  .meta-item span { display: block; color: var(--muted); font-size: 12px; }
+  .meta-item strong { font-size: 15px; font-weight: 600; }
+  .badge { display: inline-block; padding: 2px 9px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+  .badge.ok { background: var(--ok-bg); color: #1b6b2a; }
+  .badge.err { background: var(--err-bg); color: #a51c1c; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: right; padding: 10px 8px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--muted); font-weight: 500; font-size: 12px; background: #fafbfc; }
+  tr:last-child td { border-bottom: none; }
+  .up { color: var(--up); font-weight: 600; }
+  .down { color: var(--down); font-weight: 600; }
+  .flat { color: var(--muted); }
+  .name { font-weight: 600; }
+  .code { color: var(--muted); font-size: 11px; margin-left: 5px; }
+  .scroll { overflow-x: auto; }
+  ul { margin: 6px 0 0; padding-left: 20px; }
+  li { margin: 4px 0; color: var(--muted); }
+  .src-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+  .src-item { border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; }
+  .src-item .t { font-weight: 600; margin-bottom: 4px; }
+  .src-item .d { color: var(--muted); font-size: 12px; word-break: break-all; }
+  .foot { color: var(--muted); font-size: 12px; margin-top: 26px; line-height: 1.8; }
+  @media (max-width: 640px) { .wrap { padding: 18px 12px 40px; } h1 { font-size: 19px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>A股市场数据系统 · 基础数据验证</h1>
+  <div class="sub">第二步：六大指数历史行情入库、自动更新与数据质量检查</div>
+
+  <div id="banner"></div>
+
+  <div class="card">
+    <div class="meta-grid" id="meta"></div>
+  </div>
+
+  <h2>六大指数最新交易日数据</h2>
+  <div class="card scroll">
+    <table>
+      <thead><tr>
+        <th>指数</th><th>收盘</th><th>当日</th><th>近5日</th><th>近10日</th><th>近20日</th>
+        <th>成交量（股）</th><th>成交额</th><th>历史来源</th><th>根数</th><th>交叉验证</th>
+      </tr></thead>
+      <tbody id="indices"></tbody>
+    </table>
+  </div>
+
+  <h2>数据源状态</h2>
+  <div class="src-grid" id="sources"></div>
+
+  <h2>数据质量说明</h2>
+  <div class="card" id="quality"></div>
+
+  <div class="foot">
+    本页为本地数据验证界面，仅展示从公开数据源实际抓取并经过校验的行情与计算结果，不构成投资建议。<br>
+    历史数据来自新浪财经 / 腾讯财经（本机东方财富历史接口不可达，系统已自动降级）；实时快照来自东方财富、腾讯、新浪三源交叉验证。<br>
+    指数不做任何复权处理。缺失字段一律留空，未使用估算值或模拟数据填充。
+  </div>
+</div>
+
+<script src="snapshot.js"></script>
+<script>
+(function () {
+  var d = window.__ASHARE_DATA__;
+  if (!d) {
+    document.getElementById('banner').innerHTML =
+      '<div class="banner error">未找到 snapshot.js，请先运行 python run_update.py 生成数据。</div>';
+    return;
+  }
+  var esc = function (s) {
+    return String(s == null ? '—' : s).replace(/[&<>"]/g, function (c) {
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];
+    });
+  };
+  var fmt = function (v, digits) {
+    if (v === null || v === undefined || v === '') return '—';
+    return Number(v).toLocaleString('zh-CN', {minimumFractionDigits: digits, maximumFractionDigits: digits});
+  };
+  var pct = function (v) {
+    if (v === null || v === undefined) return '<span class="flat">—</span>';
+    var cls = v > 0 ? 'up' : (v < 0 ? 'down' : 'flat');
+    return '<span class="' + cls + '">' + (v > 0 ? '+' : '') + Number(v).toFixed(2) + '%</span>';
+  };
+  var ok = function (flag) {
+    return '<span class="badge ' + (flag ? 'ok' : 'err') + '">' + (flag ? '通过' : '异常') + '</span>';
+  };
+
+  var isErr = d.data_status !== 'ok';
+  document.getElementById('banner').innerHTML =
+    '<div class="banner' + (isErr ? ' error' : '') + '">' + esc(d.note) + '</div>';
+
+  document.getElementById('meta').innerHTML = [
+    ['数据状态', ok(!isErr)],
+    ['数据截止交易日', '<strong>' + esc(d.trading_date) + '</strong>'],
+    ['快照生成时间', '<strong>' + esc(d.generated_at) + '</strong>'],
+    ['运行模式', '<strong>' + (d.mode === 'full' ? '收盘全量' : '盘中轻量') + '</strong>'],
+    ['覆盖指数数', '<strong>' + d.indices.length + '</strong>']
+  ].map(function (x) { return '<div class="meta-item"><span>' + x[0] + '</span>' + x[1] + '</div>'; }).join('');
+
+  document.getElementById('indices').innerHTML = d.indices.map(function (i) {
+    var l = i.last || {};
+    var r = i.returns_pct || {};
+    var cv = i.cross_validation || {};
+    var amount = l.amount === null || l.amount === undefined ? '—' : fmt(l.amount / 1e8, 2) + ' 亿';
+    return '<tr>' +
+      '<td><span class="name">' + esc(i.short) + '</span><span class="code">' + esc(i.code) + '</span></td>' +
+      '<td>' + fmt(l.close, 2) + '</td>' +
+      '<td>' + pct(l.pct_change) + '</td>' +
+      '<td>' + pct(r.d5) + '</td><td>' + pct(r.d10) + '</td><td>' + pct(r.d20) + '</td>' +
+      '<td>' + (l.volume ? fmt(l.volume / 1e8, 2) + ' 亿' : '—') + '</td>' +
+      '<td>' + amount + '</td>' +
+      '<td>' + esc(i.history_source) + '</td>' +
+      '<td>' + esc(i.rows) + '</td>' +
+      '<td>' + ok(cv.ok) + '</td>' +
+      '</tr>';
+  }).join('');
+
+  var srcHtml = '';
+  var quote = (d.quote_consistency || {});
+  for (var code in quote) {
+    var q = quote[code];
+    srcHtml += '<div class="src-item"><div class="t">' + esc(code) + ' 三源价格一致性</div>' +
+      '<div class="d">可用来源 ' + q.sources_count + ' 个 · 最大价差 ' +
+      (q.spread_pct === null ? '—' : q.spread_pct.toFixed(4) + '%') +
+      '<br>' + Object.keys(q.prices).map(function (k) { return k + ': ' + q.prices[k]; }).join(' · ') + '</div></div>';
+  }
+  document.getElementById('sources').innerHTML = srcHtml;
+
+  var warnHtml = '<ul>';
+  var count = 0;
+  d.indices.forEach(function (i) {
+    (i.quality_warnings || []).forEach(function (w) {
+      count++;
+      warnHtml += '<li>' + esc(i.short) + '：' + esc(w) + '</li>';
+    });
+    (i.quality_errors || []).forEach(function (w) {
+      count++;
+      warnHtml += '<li style="color:#a51c1c">' + esc(i.short) + '：' + esc(w) + '</li>';
+    });
+  });
+  warnHtml += count === 0 ? '<li>未发现数据质量问题。</li>' : '';
+  warnHtml += '</ul>';
+  warnHtml += '<p style="color:var(--muted);margin:12px 0 0">' +
+    '极端单日涨跌仅标记待复核，不自动判错；本系统不将模型推测写成确定事实。' +
+    '成交额在当前数据源中不可得，因此留空，量价类指标需待东方财富历史接口恢复后补齐。</p>';
+  document.getElementById('quality').innerHTML = warnHtml;
+})();
+</script>
+</body>
+</html>
