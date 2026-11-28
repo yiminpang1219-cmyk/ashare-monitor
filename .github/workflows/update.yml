@@ -28,7 +28,7 @@ jobs:
         shell: bash
         run: |
           HOUR=$(date -u +%H)
-          if [ "$HOUR" = "08" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$HOUR" = "08" ]; then
             python run_update.py
             python compute_indicators.py
             python run_alerts.py
