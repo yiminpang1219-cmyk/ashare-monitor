@@ -38,5 +38,13 @@
     "status": "ok",
     "trading_date": "2026-11-27",
     "index_count": 6
+  },
+  {
+    "started_at": "2026-11-28T16:23:45+00:00",
+    "finished_at": "2026-11-28T16:24:00+00:00",
+    "mode": "full",
+    "status": "ok",
+    "trading_date": "2026-11-27",
+    "index_count": 6
   }
 ]
