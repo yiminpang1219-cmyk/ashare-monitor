@@ -3,8 +3,10 @@ name: A股数据更新
 on:
   schedule:
     # GitHub Actions 使用 UTC。北京时间 = UTC+8。
+    # 盘中轻量刷新：交易日 09:30-15:00，每 30 分钟（UTC 01:30-07:00）
     - cron: '0,30 1,2,3,4,5,6 * * 1-5'
     - cron: '0 7 * * 1-5'
+    # 收盘全量更新：北京时间 16:30（UTC 08:30）
     - cron: '30 8 * * 1-5'
   workflow_dispatch:
 
@@ -37,9 +39,14 @@ jobs:
           # 每个脚本失败只记录、不中断整条链路（数据脚本本身会保留上次有效数据）
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$HOUR" = "08" ]; then
             python run_update.py            || echo "::warning::run_update 返回非0，继续后续步骤"
+            python run_collect_amount.py    || echo "::warning::run_collect_amount 返回非0，继续"
             python compute_indicators.py    || echo "::warning::compute_indicators 返回非0，继续"
             python run_alerts.py            || echo "::warning::run_alerts 返回非0，继续"
             python run_stocks.py            || echo "::warning::run_stocks 返回非0，继续"
+            python run_cycle.py             || echo "::warning::run_cycle 返回非0，继续"
+            python run_cycle_backtest.py    || echo "::warning::run_cycle_backtest 返回非0，继续"
+            python run_scenario.py          || echo "::warning::run_scenario 返回非0，继续"
+            python run_sector_leadership.py || echo "::warning::run_sector_leadership 返回非0，继续"
             python escape_top_bottom.py     || echo "::warning::escape_top_bottom 返回非0，继续"
             python calibrate_alerts.py      || echo "::warning::calibrate_alerts 返回非0，继续"
             python build_site.py            || echo "::warning::build_site 返回非0，继续"
