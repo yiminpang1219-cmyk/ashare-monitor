@@ -27,6 +27,7 @@
   <nav class="nav" id="nav">
     <div class="nav-inner">
       <a class="nav-item active" data-view="overview" href="#overview">市场总览</a>
+      <a class="nav-item" data-view="cycle" href="#cycle">市场周期</a>
       <a class="nav-item" data-view="indices" href="#indices">指数技术</a>
       <a class="nav-item" data-view="breadth" href="#breadth">市场宽度</a>
       <a class="nav-item" data-view="sectors" href="#sectors">板块轮动</a>
@@ -43,6 +44,47 @@
       <div class="page-head">
         <div><h1>市场总览</h1><p class="subtitle">每天两分钟，看懂当前市场环境</p></div>
         <div class="asof" id="overview-asof"></div>
+      </div>
+
+      <div class="signal-status" id="signalStatus"></div>
+
+      <!-- ===== 新增：市场阶段诊断卡片（最醒目位置） ===== -->
+      <div class="cycle-card" id="cycleCard">
+        <div class="cycle-head">
+          <div>
+            <div class="cycle-label">市场阶段诊断 · 基于技术状态判定，非涨跌预测</div>
+            <div class="cycle-stage" id="cycleStage">加载中…</div>
+            <div class="cycle-summary" id="cycleSummary"></div>
+          </div>
+          <div class="cycle-scores">
+            <div class="cycle-score-item">
+              <div class="cs-label">顶部风险评分</div>
+              <div class="cs-value" id="cycleTopScore">—</div>
+              <div class="cs-level" id="cycleTopLevel"></div>
+            </div>
+            <div class="cycle-score-item">
+              <div class="cs-label">底部机会评分</div>
+              <div class="cs-value" id="cycleBottomScore">—</div>
+              <div class="cs-level" id="cycleBottomLevel"></div>
+            </div>
+          </div>
+        </div>
+        <div class="cycle-grid">
+          <div class="cycle-block">
+            <h3>主要依据</h3>
+            <ul id="cycleEvidence" class="cycle-list"></ul>
+          </div>
+          <div class="cycle-block">
+            <h3>当前判断</h3>
+            <p id="cycleJudgement" class="cycle-text"></p>
+          </div>
+          <div class="cycle-block">
+            <h3>接下来重点观察</h3>
+            <ul id="cycleWatch" class="cycle-list"></ul>
+          </div>
+        </div>
+        <div class="cycle-focus" id="cycleFocus"></div>
+        <div class="cycle-foot" id="cycleFoot"></div>
       </div>
 
       <!-- 风险等级 Hero -->
@@ -206,6 +248,73 @@
       <div class="card">
         <div class="card-head"><h2>历史记录明细</h2></div>
         <div class="table-scroll"><table class="data-table" id="alertTable"></table></div>
+      </div>
+    </section>
+
+    <!-- ============ 新增视图：市场周期与拐点 ============ -->
+    <section class="view" id="view-cycle">
+      <div class="page-head">
+        <div><h1>市场周期与拐点</h1><p class="subtitle">六阶段识别 · 顶部与底部双评分 · 拐点信号通俗解释</p></div>
+        <div class="asof" id="cycle-asof"></div>
+      </div>
+
+      <div class="cycle-card" id="cycleDetailCard">
+        <div class="cycle-head">
+          <div>
+            <div class="cycle-label">当前市场阶段</div>
+            <div class="cycle-stage" id="cycleDetailStage">加载中…</div>
+            <div class="cycle-summary" id="cycleDetailSummary"></div>
+          </div>
+          <div class="cycle-scores">
+            <div class="cycle-score-item"><div class="cs-label">顶部风险评分</div><div class="cs-value" id="cycleDetailTop">—</div><div class="cs-level" id="cycleDetailTopLevel"></div></div>
+            <div class="cycle-score-item"><div class="cs-label">底部机会评分</div><div class="cs-value" id="cycleDetailBottom">—</div><div class="cs-level" id="cycleDetailBottomLevel"></div></div>
+          </div>
+        </div>
+        <div class="cycle-foot" id="cycleDetailNote"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2>六阶段判定分布</h2><span class="hint">六大指数当前所处阶段</span></div>
+        <div id="cycleStageBars" class="cycle-stage-bars"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2>各指数明细</h2><span class="hint">顶部与底部分数独立计算</span></div>
+        <div class="table-scroll"><table class="data-table" id="cycleIndexTable"></table></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2>信号通俗解释</h2><span class="hint">每个信号的含义、风险与观察点</span></div>
+        <div id="cycleExplain" class="explain-list"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2>未来1–5 / 5–10 / 10–20日情景推演</h2><span class="hint">条件式推演，不是涨跌预测</span></div>
+        <div class="hint" style="margin-bottom:12px">按指数查看：每个窗口列出风险升级条件、风险解除信号与支撑/阻力位。历史统计仅在样本充足时显示。</div>
+        <div class="scenario-tabs" id="scenarioTabs"></div>
+        <div id="scenarioBody"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2>历史相似行情</h2><span class="hint">当前技术状态 → 历史相似案例 → 后续表现</span></div>
+        <div class="hint" style="margin-bottom:12px">用60日区间位置与RSI6匹配样本外历史案例。相似是技术状态近似，不是精确历史重现；样本不足时明确标注。</div>
+        <div class="table-scroll"><table class="data-table" id="similarTable"></table></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2>板块领先性（横截面代理）</h2><span class="hint">重要限制见下方说明</span></div>
+        <div id="sectorLeadBody"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2>分阶段回测报告</h2><span class="hint">顶部/下跌/底部/确认分别评估 · 样本内外分开</span></div>
+        <div class="hint" style="margin-bottom:12px">历史上涨比例是过去样本统计，不是未来概率预测。样本不足10例的行不展示统计结论。</div>
+        <div class="table-scroll"><table class="data-table" id="stageBacktestTable"></table></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2>数据可信度说明</h2></div>
+        <div id="cycleCredibility" class="cycle-text"></div>
       </div>
     </section>
 

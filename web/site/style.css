@@ -258,3 +258,67 @@ a{color:var(--accent);text-decoration:none}
   .status-pill{font-size:11px;padding:5px 9px}
   .brand-sub{display:none}
 }
+
+/* ===== 市场周期与拐点模块（第二阶段新增） ===== */
+.cycle-card{background:linear-gradient(135deg,#f8fafc 0%,#eef3f9 100%);border:1px solid #d7e0ec;border-radius:14px;padding:20px 22px;margin-bottom:18px;box-shadow:0 2px 10px rgba(20,40,80,.05)}
+.cycle-head{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-start}
+.cycle-label{font-size:12px;color:#6b7c93;letter-spacing:.5px;margin-bottom:6px}
+.cycle-stage{font-size:26px;font-weight:700;color:#1a2b45;line-height:1.25}
+.cycle-summary{font-size:13px;color:#52657d;margin-top:8px;max-width:620px;line-height:1.6}
+.cycle-scores{display:flex;gap:14px}
+.cycle-score-item{background:#fff;border:1px solid #dde5ef;border-radius:10px;padding:12px 16px;min-width:118px;text-align:center}
+.cs-label{font-size:11px;color:#7a8aa0}
+.cs-value{font-size:28px;font-weight:700;color:#1a2b45;margin:4px 0;line-height:1}
+.cs-level{font-size:11px;display:inline-block;padding:2px 8px;border-radius:10px;background:#eef2f7;color:#54657b}
+.cycle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px;border-top:1px solid #dde5ef;padding-top:16px}
+.cycle-block h3{font-size:13px;color:#2b3d55;margin:0 0 8px}
+.cycle-list{margin:0;padding-left:18px;font-size:12.5px;color:#52657d;line-height:1.8}
+.cycle-text{font-size:12.5px;color:#52657d;line-height:1.75;margin:0}
+.cycle-focus{margin-top:16px;background:#fff8e6;border:1px solid #f0dfae;border-radius:10px;padding:12px 16px;font-size:12.5px;color:#7a6224;line-height:1.7}
+.cycle-focus .cf-title{font-weight:700;color:#8a6d20;margin-bottom:4px}
+.cycle-foot{margin-top:14px;font-size:11px;color:#8a97a8;line-height:1.6;border-top:1px dashed #dde5ef;padding-top:10px}
+.cycle-stage-bars{display:flex;flex-direction:column;gap:8px}
+.cycle-stage-bar{display:flex;align-items:center;gap:10px;font-size:12px}
+.cycle-stage-bar .csb-name{width:150px;color:#3a4c64}
+.cycle-stage-bar .csb-track{flex:1;background:#eef1f5;border-radius:6px;height:14px;overflow:hidden}
+.cycle-stage-bar .csb-fill{height:100%;background:#4a78b0;border-radius:6px}
+.cycle-stage-bar .csb-num{width:28px;text-align:right;color:#52657d}
+.explain-list{display:flex;flex-direction:column;gap:12px}
+.explain-item{border:1px solid #e3e9f1;border-radius:10px;padding:12px 14px;background:#fbfcfe}
+.explain-item .ex-head{font-weight:700;color:#1a2b45;font-size:13px;margin-bottom:6px}
+.explain-row{display:flex;gap:8px;font-size:12.5px;line-height:1.65;color:#52657d;margin:3px 0}
+.explain-row .ex-k{color:#7a8aa0;min-width:76px;flex-shrink:0}
+.explain-row .ex-risk{color:#b26a00}
+@media (max-width:820px){
+  .cycle-grid{grid-template-columns:1fr}
+  .cycle-scores{width:100%}
+  .cycle-score-item{flex:1}
+}
+
+/* ===== 第二阶段第二批次新增 ===== */
+.today-focus{background:#eef5ff;border:1px solid #cddcf5;border-radius:10px;padding:12px 16px;margin-top:16px}
+.tf-title{font-weight:700;color:#244a80;font-size:13px;margin-bottom:6px}
+.tf-list{margin:0;padding-left:20px;font-size:12.5px;color:#3a5375;line-height:1.85}
+.scenario-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.scenario-tab{padding:6px 12px;border:1px solid #d7e0ec;border-radius:16px;background:#fff;font-size:12px;color:#52657d;cursor:pointer}
+.scenario-tab.active{background:#2f5d96;color:#fff;border-color:#2f5d96}
+.scenario-block{border:1px solid #e3e9f1;border-radius:10px;padding:14px;margin-bottom:12px;background:#fbfcfe}
+.scenario-block h3{font-size:14px;color:#1a2b45;margin:0 0 8px}
+.scenario-row{font-size:12.5px;line-height:1.7;color:#52657d;margin:5px 0}
+.scenario-row .sr-k{color:#7a8aa0;display:inline-block;min-width:74px}
+.window-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:8px}
+.window-item{background:#fff;border:1px solid #e3e9f1;border-radius:8px;padding:10px 12px}
+.window-item h4{font-size:12.5px;color:#2b3d55;margin:0 0 6px}
+.window-item p{font-size:11.5px;color:#60718a;line-height:1.6;margin:3px 0}
+.window-item .wi-up{color:#b26a00}
+.window-item .wi-relief{color:#1a7a4a}
+.sr-levels{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:12px;color:#52657d}
+.sr-levels b{color:#2b3d55}
+@media (max-width:820px){.window-grid{grid-template-columns:1fr}}
+
+/* 盘中/收盘确认信号状态条 */
+.signal-status{background:#f0f5fb;border:1px solid #d6e2f0;border-left:3px solid #4a78b0;border-radius:8px;padding:10px 14px;margin-bottom:14px;font-size:12px;color:#4a5d75;line-height:1.7}
+.signal-status .ss-title{font-weight:700;color:#2b3d55;margin-bottom:2px}
+.signal-status .ss-tag{display:inline-block;padding:1px 7px;border-radius:10px;font-size:11px;margin-right:6px}
+.signal-status .ss-intraday{background:#fff2d6;color:#9a6b00}
+.signal-status .ss-confirmed{background:#e3f4ea;color:#1a7a4a}

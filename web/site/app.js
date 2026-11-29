@@ -282,6 +282,299 @@
         '<span class="bm-val ' + cls(v) + '">' + pct(v) + '</span></div>'; }).join('');
   }
 
+  /* ---------- 盘中/收盘确认信号状态（任务书第九条第4点） ---------- */
+  function renderSignalStatus() {
+    var el = $('signalStatus'); if (!el) return;
+    var ss = (D.meta || {}).signal_status;
+    if (!ss) { el.style.display = 'none'; return; }
+    var q = ss.quote || {}, c = ss.confirmed || {};
+    el.innerHTML = '<div class="ss-title">信号属性说明 · 盘中临时与收盘确认分开</div>' +
+      '<div><span class="ss-tag ss-intraday">盘中临时</span>' + esc(q.note || '') + '</div>' +
+      '<div style="margin-top:3px"><span class="ss-tag ss-confirmed">收盘确认</span>' + esc(c.note || '') + '</div>' +
+      '<div style="margin-top:4px;color:#7a6224">' + esc(ss.rule || '') + '</div>';
+  }
+
+  /* ---------- 市场周期与拐点（第二阶段新增） ---------- */
+  function cycleData() { return D.cycle || null; }
+
+  function stagePill(stage, sub) {
+    var s = (stage || '').replace('S', '');
+    return '<span class="tag tag-auto">阶段' + esc(s) + (sub ? ' · ' + esc(sub) : '') + '</span>';
+  }
+
+  function renderCycleCard() {
+    var c = cycleData(); if (!c || !c.market) return;
+    var m = c.market;
+    if (m.status !== 'ok') {
+      $('cycleStage').textContent = '信号不足，暂无法判断';
+      $('cycleSummary').textContent = m.message || '';
+      return;
+    }
+    $('cycleStage').textContent = m.stage_name || '—';
+    $('cycleSummary').textContent = (m.stage_summary || '') + '  ' + (m.note || '');
+    $('cycleTopScore').textContent = m.top_score;
+    $('cycleTopLevel').textContent = m.top_level || '';
+    $('cycleBottomScore').textContent = m.bottom_score;
+    $('cycleBottomLevel').textContent = m.bottom_level || '';
+    // 分数颜色：顶部越高越红，底部越高越绿（涨跌含义不同，用中性色）
+    $('cycleTopScore').style.color = m.top_score >= 50 ? COLORS.up : m.top_score >= 25 ? '#d98a00' : COLORS.down;
+    $('cycleBottomScore').style.color = COLORS.accent;
+    $('cycleEvidence').innerHTML = (m.evidence_lines || []).map(function (x) {
+      return '<li>' + esc(x) + '</li>'; }).join('') || '<li>暂无可追溯依据</li>';
+    // 当前判断：用阶段+子状态自然表述
+    var subs = (m.bottom_subs || []).join('、');
+    var types = (m.top_types || []).map(function (t) {
+      return t.indexOf('A_') === 0 ? '超买型顶部' : t.indexOf('B_') === 0 ? '反弹失败型顶部' : '其他动能衰减';
+    }).join('、');
+    var judge = '市场可能正在从当前技术状态演化；' +
+      (subs ? '部分指数处于' + subs + '阶段。' : '') +
+      (types ? '顶部类型：' + types + '。' : '') +
+      '底部机会评分不等于立即买入，趋势确认通常发生在最低点之后。';
+    $('cycleJudgement').textContent = judge;
+    $('cycleWatch').innerHTML = (m.watch_next || []).map(function (x) {
+      return '<li>' + esc(x) + '</li>'; }).join('');
+
+    // 今天我最应该关注什么：优先用新加入的当日焦点（情景/板块），否则退回观察清单
+    var focus = [];
+    var sc = (D.scenario || {}).indices || {};
+    var lead = D.sector_lead || {};
+    // 1) 从情景里取当前最相关的风险升级条件（取首个指数即可，避免罗列）
+    var firstSc = null;
+    for (var k in sc) { if (sc[k] && sc[k].scenario && !sc[k].scenario.insufficient) { firstSc = sc[k].scenario; break; } }
+    if (firstSc && firstSc.scenarios && firstSc.scenarios[0]) {
+      focus.push(firstSc.scenarios[0]['if']);
+    }
+    // 2) 板块横截面的关键变化（上涨占比、领先止跌）
+    if (lead.breadth) {
+      focus.push('板块上涨 ' + lead.breadth.up + '/' + lead.breadth.total +
+                 '（' + lead.breadth.up_ratio + '%），' +
+                 (lead.breadth.up_ratio >= 60 ? '普涨' : lead.breadth.up_ratio <= 40 ? '普跌' : '分化'));
+    }
+    if (lead.rebound_leaders && lead.rebound_leaders.length) {
+      focus.push('率先止跌板块：' + lead.rebound_leaders.slice(0, 3).map(function (x) { return x.name; }).join('、'));
+    }
+    // 3) 补足观察清单
+    for (var j = 0; j < (m.watch_next || []).length && focus.length < 5; j++) {
+      var w = m.watch_next[j];
+      if (focus.indexOf(w) < 0) focus.push(w);
+    }
+    $('cycleFocus').innerHTML = '<div class="cf-title">今天我最应该关注什么（每日提炼，最多5条）</div>' +
+      (focus.length ? focus.slice(0, 5).map(function (x, i) { return (i + 1) + '. ' + esc(x); }).join('<br>')
+                    : '当前无特别突出的变化，按既定观察清单跟踪即可。');
+    var cred = m.credibility || {};
+    $('cycleFoot').textContent = '数据日期 ' + esc(m.date || '—') +
+      ' · 可信度：' + esc(cred.level || '未标注') +
+      ' · ' + (cred.amount_available ? '成交额已接入' : '成交额缺失，量价项未计入') +
+      ' · 判定为技术状态组合，非涨跌预测。';
+  }
+
+  function renderCycleDetail() {
+    var c = cycleData(); if (!c) return;
+    var m = c.market || {};
+    $('cycle-asof').innerHTML = '数据截止 <b>' + esc(m.date || '—') + '</b>';
+    $('cycleDetailStage').textContent = m.stage_name || '信号不足，暂无法判断';
+    $('cycleDetailSummary').textContent = m.stage_summary || (m.message || '');
+    $('cycleDetailTop').textContent = m.top_score != null ? m.top_score : '—';
+    $('cycleDetailTopLevel').textContent = m.top_level || '';
+    $('cycleDetailBottom').textContent = m.bottom_score != null ? m.bottom_score : '—';
+    $('cycleDetailBottomLevel').textContent = m.bottom_level || '';
+    $('cycleDetailNote').textContent = m.note || '';
+
+    // 阶段分布横条
+    var dist = m.stage_distribution || {}, total = 0;
+    Object.keys(dist).forEach(function (k) { total += dist[k]; });
+    var names = { S1:'上涨趋势', S2:'顶部风险累积', S3:'下跌趋势形成', S4:'下跌加速恐慌', S5:'底部观察反弹', S6:'底部确认修复' };
+    $('cycleStageBars').innerHTML = Object.keys(dist).sort().map(function (k) {
+      var w = total ? (dist[k] / total * 100) : 0;
+      return '<div class="cycle-stage-bar"><span class="csb-name">' + esc(names[k] || k) + '</span>' +
+        '<span class="csb-track"><span class="csb-fill" style="width:' + w + '%"></span></span>' +
+        '<span class="csb-num">' + dist[k] + '</span></div>'; }).join('');
+
+    // 各指数明细表
+    var rows = '';
+    Object.keys(c.indices || {}).forEach(function (code) {
+      var x = c.indices[code], ev = x.evidence || {};
+      var f = ev.key_facts || {};
+      rows += '<tr><td>' + esc(x.name) + '<br><span class="hint">' + code + '</span></td>' +
+        '<td>' + esc(ev.stage_name || '—') + '</td>' +
+        '<td>' + esc(ev.top_score != null ? ev.top_score : '—') + '</td>' +
+        '<td>' + esc(ev.bottom_score != null ? ev.bottom_score : '—') + '</td>' +
+        '<td>' + (f.below_ma20_days ? '连续' + f.below_ma20_days + '日破MA20' : '—') +
+        (f.macd_top_div_recent5 ? '<br>顶背离' : '') +
+        (f.macd_bottom_div_recent10 ? '<br>底背离' : '') + '</td>' +
+        '<td>' + (f.rsi6 != null ? 'RSI6 ' + f.rsi6 : '—') + '</td></tr>';
+    });
+    $('cycleIndexTable').innerHTML = '<thead><tr><th>指数</th><th>阶段</th><th>顶部分</th><th>底部分</th><th>关键事实</th><th>动能</th></tr></thead><tbody>' + rows + '</tbody>';
+
+    // 信号通俗解释：挑当前触发的关键信号
+    var explains = [];
+    Object.keys(c.indices || {}).forEach(function (code) {
+      var ev = c.indices[code].evidence || {}, f = ev.key_facts || {};
+      if (f.macd_top_div_recent5) explains.push({
+        name: 'MACD顶背离（' + c.indices[code].name + '）',
+        what: '指数价格创阶段新高，但MACD的DIF没有同步创新高。',
+        mean: '上涨动能可能减弱，市场可能进入顶部风险累积阶段。',
+        risk: '中等', watch: '是否跌破MA20，成交量是否放大，上涨家数是否下降。' });
+      if (f.macd_bottom_div_recent10) explains.push({
+        name: 'MACD底背离（' + c.indices[code].name + '）',
+        what: '指数价格创阶段新低，但DIF没有同步创新低。',
+        mean: '下跌动能可能衰减，但底背离本身不等于见底。',
+        risk: '中等', watch: '是否出现低位金叉、能否站回MA5/MA10、宽度是否改善。' });
+      if (f.macd_golden) explains.push({
+        name: 'MACD金叉（' + c.indices[code].name + '）',
+        what: 'DIF上穿DEA。',
+        mean: '短期动能改善，但金叉不等于买点，下跌途中也会反复金叉。',
+        risk: '偏低', watch: '是否站上MA20、MA20是否转上、回踩是否守住。' });
+    });
+    if (!explains.length) explains.push({
+      name: '当前无突出拐点信号', what: '六大指数未触发顶/底背离或金叉。',
+      mean: '市场处于延续状态，缺乏拐点证据。', risk: '低',
+      watch: '关注是否出现顶背离或底背离、MA20斜率变化。' });
+    $('cycleExplain').innerHTML = explains.slice(0, 8).map(function (e) {
+      return '<div class="explain-item"><div class="ex-head">' + esc(e.name) + '</div>' +
+        '<div class="explain-row"><span class="ex-k">发生了什么：</span><span>' + esc(e.what) + '</span></div>' +
+        '<div class="explain-row"><span class="ex-k">意味着什么：</span><span>' + esc(e.mean) + '</span></div>' +
+        '<div class="explain-row"><span class="ex-k">目前风险：</span><span class="ex-risk">' + esc(e.risk) + '</span></div>' +
+        '<div class="explain-row"><span class="ex-k">接下来观察：</span><span>' + esc(e.watch) + '</span></div></div>';
+    }).join('');
+
+    var cr = (c.indices && Object.keys(c.indices).length ? Object.values(c.indices)[0].credibility : {}) || {};
+    $('cycleCredibility').textContent = (cr.note || '') +
+      (cr.amount_available ? ' 当前成交额数据已接入。' : ' 当前成交额数据缺失，量价确认类信号未计入，判断可信度降低。') +
+      ' 信号不足时本系统明确显示"暂无法判断"，不强行给出结论。';
+  }
+
+  /* ---------- 第二批次：情景 / 相似案例 / 板块领先 / 分阶段回测 ---------- */
+  var scenarioState = { code: null };
+
+  function renderScenario() {
+    var sc = (D.scenario || {}).indices || {};
+    var codes = Object.keys(sc);
+    if (!codes.length) { $('scenarioBody').innerHTML = '<div class="hint">暂无情景数据</div>'; return; }
+    if (!scenarioState.code || !sc[scenarioState.code]) scenarioState.code = codes[0];
+    $('scenarioTabs').innerHTML = codes.map(function (code) {
+      return '<button class="scenario-tab' + (code === scenarioState.code ? ' active' : '') +
+        '" data-code="' + code + '">' + esc(sc[code].name) + '</button>'; }).join('');
+    Array.prototype.forEach.call($('scenarioTabs').querySelectorAll('.scenario-tab'), function (b) {
+      b.addEventListener('click', function () { scenarioState.code = b.dataset.code; renderScenario(); });
+    });
+    var item = sc[scenarioState.code], s = item.scenario || {};
+    if (s.insufficient) {
+      $('scenarioBody').innerHTML = '<div class="hint">信号不足，暂无法判断：' + esc(s.reason || '') + '</div>';
+      return;
+    }
+    var html = '<div class="hint" style="margin-bottom:10px">当前阶段：<b>' + esc(s.stage) +
+      '</b> · 收盘 ' + esc(s.close) + ' · 推演日期 ' + esc(s.date || '') + '</div>';
+    (s.scenarios || []).forEach(function (sc2) {
+      html += '<div class="scenario-block"><h3>' + esc(sc2.name) + '</h3>' +
+        '<div class="scenario-row"><span class="sr-k">如果：</span>' + esc(sc2['if']) + '</div>' +
+        '<div class="scenario-row"><span class="sr-k">那么：</span>' + esc(sc2.then) + '</div>' +
+        '<div class="scenario-row"><span class="sr-k">重点看：</span>' +
+        (sc2.watch || []).map(esc).join('；') + '</div></div>';
+    });
+    html += '<div class="window-grid">';
+    Object.keys(s.windows || {}).forEach(function (k) {
+      var w = s.windows[k];
+      html += '<div class="window-item"><h4>' + esc(w.label) + '</h4>' +
+        '<p>' + esc(w.focus) + '</p>' +
+        '<p class="wi-up">风险升级：' + esc(w.risk_upgrade) + '</p>' +
+        '<p class="wi-relief">风险解除：' + esc(w.risk_relief) + '</p></div>';
+    });
+    html += '</div>';
+    var sr = s.support_resistance || {};
+    html += '<div class="sr-levels"><span><b>支撑：</b>' +
+      ((sr.support || []).map(function (x) { return x.name + ' ' + x.value; }).join(' / ') || '无') + '</span>' +
+      '<span><b>阻力：</b>' +
+      ((sr.resistance || []).map(function (x) { return x.name + ' ' + x.value; }).join(' / ') || '无') + '</span></div>';
+    var hs = s.hist_stat || {};
+    html += '<div class="hint" style="margin-top:10px">历史统计：' +
+      (hs.insufficient ? '样本不足，不展示统计结论' :
+        '样本 ' + hs.sample + ' 例 · 后续5日均值 ' + hs.r5_avg + '% · 10日 ' + hs.r10_avg +
+        '% · 20日 ' + hs.r20_avg + '% · MAE ' + hs.mae20_avg + '%（' + esc(hs.scope) + '）') +
+      '</div><div class="hint" style="margin-top:6px">' + esc(s.disclaimer || '') + '</div>';
+    $('scenarioBody').innerHTML = html;
+  }
+
+  function renderSimilar() {
+    var q = (D.similar || {}).queries || {};
+    var codes = Object.keys(q);
+    if (!codes.length) { $('similarTable').innerHTML = '<tbody><tr><td>暂无相似案例数据</td></tr></tbody>'; return; }
+    var html = '<thead><tr><th>指数</th><th>当前状态</th><th>相似日期</th><th>区间位置</th><th>RSI6</th><th>后5日</th><th>后10日</th><th>后20日</th></tr></thead><tbody>';
+    codes.forEach(function (code) {
+      var x = q[code], cur = x.current || {};
+      var first = true;
+      (x.cases || []).slice(0, 4).forEach(function (c) {
+        html += '<tr><td>' + (first ? esc(x.name) + '<br><span class="hint">' + esc(cur.date || '') + '</span>' : '') + '</td>' +
+          '<td>' + (first ? 'pos60 ' + esc(cur.pos60) + ' / RSI6 ' + esc(cur.rsi6) : '') + '</td>' +
+          '<td>' + esc(c.date) + '</td><td>' + esc(c.pos60) + '</td><td>' + esc(c.rsi6) + '</td>' +
+          '<td>' + esc(c.r5 != null ? c.r5 + '%' : '—') + '</td>' +
+          '<td>' + esc(c.r10 != null ? c.r10 + '%' : '—') + '</td>' +
+          '<td>' + esc(c.r20 != null ? c.r20 + '%' : '—') + '</td></tr>';
+        first = false;
+      });
+      if (x.insufficient) {
+        html += '<tr><td>' + esc(x.name) + '</td><td colspan="7">样本不足，不展示相似案例</td></tr>';
+      }
+    });
+    $('similarTable').innerHTML = html + '</tbody>';
+  }
+
+  function renderSectorLead() {
+    var s = D.sector_lead || {};
+    if (s.insufficient) { $('sectorLeadBody').innerHTML = '<div class="hint">' + esc(s.reason) + '</div>'; return; }
+    var b = s.breadth || {};
+    var html = '<div class="hint" style="margin-bottom:10px">数据日期 ' + esc(s.date || '') +
+      ' · 市场阶段 ' + esc(s.market_stage || '—') + ' · 上涨板块 ' + esc(b.up) + '/' + esc(b.total) +
+      '（' + esc(b.up_ratio) + '%）</div>';
+    if (s.stage_read) {
+      html += '<div class="scenario-block"><h3>阶段判读（横截面代理）</h3>';
+      Object.keys(s.stage_read).forEach(function (k) {
+        if (k === 'note') return;
+        html += '<div class="scenario-row"><span class="sr-k">' + esc(k) + '：</span>' +
+          esc(Array.isArray(s.stage_read[k]) ? s.stage_read[k].join('、') : s.stage_read[k]) + '</div>';
+      });
+      html += '</div>';
+    }
+    function rankTable(title, arr) {
+      if (!arr || !arr.length) return '';
+      var h = '<div class="card-head" style="padding:8px 0"><h3 style="font-size:13px">' + title + '</h3></div>' +
+        '<div class="table-scroll"><table class="data-table"><thead><tr><th>板块</th><th>5日涨幅</th><th>20日涨幅</th><th>60日涨幅</th><th>资金5日(亿)</th></tr></thead><tbody>';
+      arr.slice(0, 6).forEach(function (x) {
+        h += '<tr><td>' + esc(x.name) + '</td><td>' + esc(x.d5 != null ? x.d5 + '%' : '—') + '</td>' +
+          '<td>' + esc(x.d20 != null ? x.d20 + '%' : '—') + '</td>' +
+          '<td>' + esc(x.d60 != null ? x.d60 + '%' : '—') + '</td>' +
+          '<td>' + esc(x.flow_5d_yi != null ? x.flow_5d_yi : (x.flow_5d != null ? (x.flow_5d / 1e8).toFixed(2) : '—')) + '</td></tr>';
+      });
+      return h + '</tbody></table></div>';
+    }
+    html += rankTable('板块领先止跌排行榜', s.rebound_leaders);
+    html += rankTable('板块趋势修复排行榜', s.repair_leaders);
+    html += '<div class="hint" style="margin-top:10px;color:#b26a00"><b>重要限制：</b>' + esc(s.method_note) + '</div>';
+    $('sectorLeadBody').innerHTML = html;
+  }
+
+  function renderStageBacktest() {
+    var bt = D.cycle_backtest || {}, pats = bt.patterns || {}, idx = bt.indices || {};
+    var codes = Object.keys(idx);
+    if (!codes.length) { $('stageBacktestTable').innerHTML = '<tbody><tr><td>暂无回测数据</td></tr></tbody>'; return; }
+    var html = '<thead><tr><th>信号</th><th>指数</th><th>样本(外/内)</th><th>后5日均值/胜率</th><th>后20日均值</th><th>MAE</th><th>提前/滞后极值</th></tr></thead><tbody>';
+    Object.keys(pats).forEach(function (p) {
+      codes.forEach(function (code) {
+        var o = (idx[code].patterns || {})[p] || {}, os = o.oos || {}, ins = o.is || {};
+        var insuff = os.insufficient;
+        html += '<tr><td>' + esc(p) + '<br><span class="hint">' + esc(pats[p].desc) + '</span></td>' +
+          '<td>' + esc(idx[code].name) + '</td>' +
+          '<td>' + (os.count || 0) + ' / ' + (ins.count || 0) + '</td>' +
+          '<td>' + (insuff ? '<span class="hint">样本不足</span>' :
+            esc(os.r5_avg) + '% / ' + esc(os.r5_win) + '%') + '</td>' +
+          '<td>' + (insuff ? '—' : esc(os.r20_avg) + '%') + '</td>' +
+          '<td>' + (insuff ? '—' : esc(os.mae20_avg) + '%') + '</td>' +
+          '<td>' + (insuff ? '—' : esc(os.ahead_of_extreme) + ' / ' + esc(os.after_extreme)) + '</td></tr>';
+      });
+    });
+    $('stageBacktestTable').innerHTML = html + '</tbody>';
+  }
+
   function renderIndexTabs() {
     $('indexTabs').innerHTML = Object.keys(D.indices).map(function (code) {
       return '<button class="tab' + (code === state.index ? ' active' : '') + '" data-code="' + code + '">' +
@@ -524,6 +817,13 @@
   /* ---------- 启动 ---------- */
   renderHeader();
   renderOverview();
+  renderSignalStatus();
+  renderCycleCard();
+  renderCycleDetail();
+  renderScenario();
+  renderSimilar();
+  renderSectorLead();
+  renderStageBacktest();
   renderIndexTabs();
   renderBreadth();
   renderSectors();

@@ -1,0 +1,3094 @@
+{
+  "generated_at": "2026-11-29T16:34:39+08:00",
+  "market": {
+    "status": "ok",
+    "date": "2026-11-27",
+    "stage": "S5",
+    "stage_name": "底部观察与反弹尝试",
+    "stage_summary": "出现超卖或动能衰减，但尚未完成有效反转确认。",
+    "stage_distribution": {
+      "S5": 4,
+      "S4": 2
+    },
+    "top_score": 24.8,
+    "bottom_score": 52.7,
+    "top_level": "低风险",
+    "bottom_level": "反弹尝试区",
+    "top_types": [],
+    "bottom_subs": [
+      "初步反弹"
+    ],
+    "evidence_lines": [
+      "000001：MACD底背离、站上MA20",
+      "000300：MACD底背离、站上MA20",
+      "000905：连续12日收于MA20下方、MACD底背离",
+      "000852：连续12日收于MA20下方、MACD底背离",
+      "399006：MACD底背离、站上MA20",
+      "000688：站上MA20"
+    ],
+    "watch_next": [
+      "MACD/KDJ低位金叉后能否站上MA5/MA10",
+      "是否出现底背离",
+      "宽度是否改善"
+    ],
+    "credibility": {},
+    "note": "阶段判定基于技术状态的条件组合，不代表涨跌预测；顶部风险累积不等于马上下跌，底部机会评分不等于买入信号。"
+  },
+  "indices": {
+    "000001": {
+      "name": "上证指数",
+      "evidence": {
+        "date": "2026-11-27",
+        "stage": "S5",
+        "stage_name": "底部观察与反弹尝试",
+        "stage_summary": "出现超卖或动能衰减，但尚未完成有效反转确认。",
+        "top_type": null,
+        "bottom_sub": "初步反弹",
+        "top_score": 23.3,
+        "bottom_score": 45.0,
+        "top_items": [
+          {
+            "name": "价格位置",
+            "score": 0,
+            "max": 20,
+            "reason": "近60日区间位置 25.5/100"
+          },
+          {
+            "name": "MACD顶背离",
+            "score": 0,
+            "max": 15,
+            "reason": "近5日无顶背离"
+          },
+          {
+            "name": "RSI超买/转弱",
+            "score": 0,
+            "max": 15,
+            "reason": "RSI6=60.7"
+          },
+          {
+            "name": "均线斜率变化",
+            "score": 15,
+            "max": 15,
+            "reason": "MA20五日斜率=-0.87%"
+          },
+          {
+            "name": "量价背离",
+            "score": 0,
+            "max": 0,
+            "reason": "成交额缺失，本项不计入（降低可信度）"
+          },
+          {
+            "name": "趋势结构走弱",
+            "score": 6,
+            "max": 10,
+            "reason": "连续0日收于MA20下方；空头排列=是"
+          },
+          {
+            "name": "高位K线警示",
+            "score": 0,
+            "max": 10,
+            "reason": "无明显高位K线警示"
+          },
+          {
+            "name": "反弹失败迹象",
+            "score": 0,
+            "max": 5,
+            "reason": "暂无反弹失败迹象"
+          }
+        ],
+        "bottom_items": [
+          {
+            "name": "阶段回撤幅度",
+            "score": 6,
+            "max": 15,
+            "reason": "距近120日高点 -13.4%"
+          },
+          {
+            "name": "60/120日区间位置",
+            "score": 10,
+            "max": 15,
+            "reason": "近120日区间位置 18.9/100"
+          },
+          {
+            "name": "RSI超卖与回升",
+            "score": 0,
+            "max": 15,
+            "reason": "RSI6=60.7"
+          },
+          {
+            "name": "MACD底背离",
+            "score": 12,
+            "max": 15,
+            "reason": "近10日出现价格创新低而DIF未同步创新低"
+          },
+          {
+            "name": "下跌动能衰减",
+            "score": 5,
+            "max": 15,
+            "reason": "ATR=回落；长下影=无"
+          },
+          {
+            "name": "初步反弹信号",
+            "score": 7,
+            "max": 10,
+            "reason": "MACD金叉=否；KDJ金叉=是；站上MA5/10=是（金叉不等于买点，权重已压低）"
+          },
+          {
+            "name": "市场宽度改善",
+            "score": 0,
+            "max": 0,
+            "reason": "宽度数据未接入，本项不计入（降低可信度）"
+          },
+          {
+            "name": "趋势修复信号",
+            "score": 5,
+            "max": 15,
+            "reason": "站上MA20=是；MA20转向=非向上；RSI12≥50=否"
+          }
+        ],
+        "key_facts": {
+          "close": 3606.487,
+          "pos60": 25.5,
+          "pos120": 18.9,
+          "dd120": -13.37,
+          "ma20_slope_5d": -0.867,
+          "ma60_slope_5d": -0.835,
+          "below_ma20_days": 0,
+          "rsi6": 60.7,
+          "rsi12": 49.7,
+          "macd_top_div_recent5": false,
+          "macd_bottom_div_recent10": true,
+          "macd_golden": false,
+          "kdj_golden": true,
+          "above_ma5_ma10": true,
+          "above_ma20": true,
+          "bear_align": true,
+          "ret5": 2.06,
+          "ret20": 0.21,
+          "long_lower_shadow": false,
+          "atr_pct": 1.65
+        }
+      },
+      "credibility": {
+        "level": "偏低",
+        "note": "成交额数据缺失时，量价确认类信号不计入；市场宽度或板块数据缺失时，相应维度不计入并降低可信度。",
+        "amount_available": false,
+        "breadth_available": false
+      },
+      "stage_series_tail": [
+        {
+          "date": "2026-08-28",
+          "stage": "S6",
+          "top": 0.0,
+          "bottom": 24.0
+        },
+        {
+          "date": "2026-08-31",
+          "stage": "S6",
+          "top": 11.1,
+          "bottom": 24.0
+        },
+        {
+          "date": "2026-09-01",
+          "stage": "S6",
+          "top": 0.0,
+          "bottom": 24.0
+        },
+        {
+          "date": "2026-09-02",
+          "stage": "S6",
+          "top": 0.0,
+          "bottom": 20.0
+        },
+        {
+          "date": "2026-09-03",
+          "stage": "S6",
+          "top": 0.0,
+          "bottom": 20.0
+        },
+        {
+          "date": "2026-09-04",
+          "stage": "S3",
+          "top": 6.7,
+          "bottom": 11.0
+        },
+        {
+          "date": "2026-09-07",
+          "stage": "S3",
+          "top": 11.1,
+          "bottom": 20.0
+        },
+        {
+          "date": "2026-09-08",
+          "stage": "S6",
+          "top": 11.1,
+          "bottom": 20.0
+        },
+        {
+          "date": "2026-09-09",
+          "stage": "S6",
+          "top": 11.1,
+          "bottom": 29.0
+        },
+        {
+          "date": "2026-09-10",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 9.0
+        },
+        {
+          "date": "2026-09-11",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 31.0
+        },
+        {
+          "date": "2026-09-14",
+          "stage": "S3",
+          "top": 26.7,
+          "bottom": 31.0
+        },
+        {
+          "date": "2026-09-15",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 31.0
+        },
+        {
+          "date": "2026-09-16",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 22.0
+        },
+        {
+          "date": "2026-09-17",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 22.0
+        },
+        {
+          "date": "2026-09-18",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 17.0
+        },
+        {
+          "date": "2026-09-21",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 18.0
+        },
+        {
+          "date": "2026-09-22",
+          "stage": "S6",
+          "top": 11.1,
+          "bottom": 32.0
+        },
+        {
+          "date": "2026-09-23",
+          "stage": "S6",
+          "top": 11.1,
+          "bottom": 29.0
+        },
+        {
+          "date": "2026-09-24",
+          "stage": "S3",
+          "top": 11.1,
+          "bottom": 27.0
+        },
+        {
+          "date": "2026-09-28",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 48.0
+        },
+        {
+          "date": "2026-09-29",
+          "stage": "S3",
+          "top": 26.7,
+          "bottom": 48.0
+        },
+        {
+          "date": "2026-09-30",
+          "stage": "S3",
+          "top": 26.7,
+          "bottom": 33.0
+        },
+        {
+          "date": "2026-10-08",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 48.0
+        },
+        {
+          "date": "2026-10-09",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-10-12",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 48.0
+        },
+        {
+          "date": "2026-10-13",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 48.0
+        },
+        {
+          "date": "2026-10-14",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-10-15",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 58.0
+        },
+        {
+          "date": "2026-10-16",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 58.0
+        },
+        {
+          "date": "2026-10-19",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 39.0
+        },
+        {
+          "date": "2026-10-20",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 36.0
+        },
+        {
+          "date": "2026-10-21",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 36.0
+        },
+        {
+          "date": "2026-10-22",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 41.0
+        },
+        {
+          "date": "2026-10-23",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-10-26",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 32.0
+        },
+        {
+          "date": "2026-10-27",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 36.0
+        },
+        {
+          "date": "2026-10-28",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 37.0
+        },
+        {
+          "date": "2026-10-29",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 26.0
+        },
+        {
+          "date": "2026-10-30",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 41.0
+        },
+        {
+          "date": "2026-11-02",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 26.0
+        },
+        {
+          "date": "2026-11-03",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 37.0
+        },
+        {
+          "date": "2026-11-04",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 36.0
+        },
+        {
+          "date": "2026-11-05",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 30.0
+        },
+        {
+          "date": "2026-11-06",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 32.0
+        },
+        {
+          "date": "2026-11-09",
+          "stage": "S3",
+          "top": 21.1,
+          "bottom": 30.0
+        },
+        {
+          "date": "2026-11-10",
+          "stage": "S3",
+          "top": 21.1,
+          "bottom": 26.0
+        },
+        {
+          "date": "2026-11-11",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-11-12",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 26.0
+        },
+        {
+          "date": "2026-11-13",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 26.0
+        },
+        {
+          "date": "2026-11-16",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 26.0
+        },
+        {
+          "date": "2026-11-17",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 48.0
+        },
+        {
+          "date": "2026-11-18",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-11-19",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-11-20",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 63.0
+        },
+        {
+          "date": "2026-11-23",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 48.0
+        },
+        {
+          "date": "2026-11-24",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 48.0
+        },
+        {
+          "date": "2026-11-25",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 58.0
+        },
+        {
+          "date": "2026-11-26",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 63.0
+        },
+        {
+          "date": "2026-11-27",
+          "stage": "S5",
+          "top": 23.3,
+          "bottom": 45.0
+        }
+      ]
+    },
+    "000300": {
+      "name": "沪深300",
+      "evidence": {
+        "date": "2026-11-27",
+        "stage": "S5",
+        "stage_name": "底部观察与反弹尝试",
+        "stage_summary": "出现超卖或动能衰减，但尚未完成有效反转确认。",
+        "top_type": null,
+        "bottom_sub": "初步反弹",
+        "top_score": 23.3,
+        "bottom_score": 59.0,
+        "top_items": [
+          {
+            "name": "价格位置",
+            "score": 0,
+            "max": 20,
+            "reason": "近60日区间位置 22.7/100"
+          },
+          {
+            "name": "MACD顶背离",
+            "score": 0,
+            "max": 15,
+            "reason": "近5日无顶背离"
+          },
+          {
+            "name": "RSI超买/转弱",
+            "score": 0,
+            "max": 15,
+            "reason": "RSI6=68.5"
+          },
+          {
+            "name": "均线斜率变化",
+            "score": 15,
+            "max": 15,
+            "reason": "MA20五日斜率=-0.60%"
+          },
+          {
+            "name": "量价背离",
+            "score": 0,
+            "max": 0,
+            "reason": "成交额缺失，本项不计入（降低可信度）"
+          },
+          {
+            "name": "趋势结构走弱",
+            "score": 6,
+            "max": 10,
+            "reason": "连续0日收于MA20下方；空头排列=是"
+          },
+          {
+            "name": "高位K线警示",
+            "score": 0,
+            "max": 10,
+            "reason": "无明显高位K线警示"
+          },
+          {
+            "name": "反弹失败迹象",
+            "score": 0,
+            "max": 5,
+            "reason": "暂无反弹失败迹象"
+          }
+        ],
+        "bottom_items": [
+          {
+            "name": "阶段回撤幅度",
+            "score": 11,
+            "max": 15,
+            "reason": "距近120日高点 -19.7%"
+          },
+          {
+            "name": "60/120日区间位置",
+            "score": 15,
+            "max": 15,
+            "reason": "近120日区间位置 14.2/100"
+          },
+          {
+            "name": "RSI超卖与回升",
+            "score": 0,
+            "max": 15,
+            "reason": "RSI6=68.5"
+          },
+          {
+            "name": "MACD底背离",
+            "score": 12,
+            "max": 15,
+            "reason": "近10日出现价格创新低而DIF未同步创新低"
+          },
+          {
+            "name": "下跌动能衰减",
+            "score": 5,
+            "max": 15,
+            "reason": "ATR=回落；长下影=无"
+          },
+          {
+            "name": "初步反弹信号",
+            "score": 7,
+            "max": 10,
+            "reason": "MACD金叉=否；KDJ金叉=是；站上MA5/10=是（金叉不等于买点，权重已压低）"
+          },
+          {
+            "name": "市场宽度改善",
+            "score": 0,
+            "max": 0,
+            "reason": "宽度数据未接入，本项不计入（降低可信度）"
+          },
+          {
+            "name": "趋势修复信号",
+            "score": 9,
+            "max": 15,
+            "reason": "站上MA20=是；MA20转向=非向上；RSI12≥50=是"
+          }
+        ],
+        "key_facts": {
+          "close": 4063.064,
+          "pos60": 22.7,
+          "pos120": 14.2,
+          "dd120": -19.7,
+          "ma20_slope_5d": -0.595,
+          "ma60_slope_5d": -1.231,
+          "below_ma20_days": 0,
+          "rsi6": 68.5,
+          "rsi12": 54.4,
+          "macd_top_div_recent5": false,
+          "macd_bottom_div_recent10": true,
+          "macd_golden": false,
+          "kdj_golden": true,
+          "above_ma5_ma10": true,
+          "above_ma20": true,
+          "bear_align": true,
+          "ret5": 2.74,
+          "ret20": 1.95,
+          "long_lower_shadow": false,
+          "atr_pct": 1.74
+        }
+      },
+      "credibility": {
+        "level": "偏低",
+        "note": "成交额数据缺失时，量价确认类信号不计入；市场宽度或板块数据缺失时，相应维度不计入并降低可信度。",
+        "amount_available": false,
+        "breadth_available": false
+      },
+      "stage_series_tail": [
+        {
+          "date": "2026-08-28",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 22.0
+        },
+        {
+          "date": "2026-08-31",
+          "stage": "S3",
+          "top": 22.2,
+          "bottom": 21.0
+        },
+        {
+          "date": "2026-09-01",
+          "stage": "S3",
+          "top": 15.6,
+          "bottom": 22.0
+        },
+        {
+          "date": "2026-09-02",
+          "stage": "S3",
+          "top": 21.1,
+          "bottom": 39.0
+        },
+        {
+          "date": "2026-09-03",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 33.0
+        },
+        {
+          "date": "2026-09-04",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 33.0
+        },
+        {
+          "date": "2026-09-07",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 38.0
+        },
+        {
+          "date": "2026-09-08",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 39.0
+        },
+        {
+          "date": "2026-09-09",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 38.0
+        },
+        {
+          "date": "2026-09-10",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 33.0
+        },
+        {
+          "date": "2026-09-11",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-09-14",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 48.0
+        },
+        {
+          "date": "2026-09-15",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-09-16",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 32.0
+        },
+        {
+          "date": "2026-09-17",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 36.0
+        },
+        {
+          "date": "2026-09-18",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 29.0
+        },
+        {
+          "date": "2026-09-21",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 28.0
+        },
+        {
+          "date": "2026-09-22",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 25.0
+        },
+        {
+          "date": "2026-09-23",
+          "stage": "S3",
+          "top": 21.1,
+          "bottom": 30.0
+        },
+        {
+          "date": "2026-09-24",
+          "stage": "S3",
+          "top": 26.7,
+          "bottom": 38.0
+        },
+        {
+          "date": "2026-09-28",
+          "stage": "S3",
+          "top": 26.7,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-09-29",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 48.0
+        },
+        {
+          "date": "2026-09-30",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-10-08",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 48.0
+        },
+        {
+          "date": "2026-10-09",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-10-12",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 58.0
+        },
+        {
+          "date": "2026-10-13",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 58.0
+        },
+        {
+          "date": "2026-10-14",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 58.0
+        },
+        {
+          "date": "2026-10-15",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 63.0
+        },
+        {
+          "date": "2026-10-16",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 54.0
+        },
+        {
+          "date": "2026-10-19",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 46.0
+        },
+        {
+          "date": "2026-10-20",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 51.0
+        },
+        {
+          "date": "2026-10-21",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 46.0
+        },
+        {
+          "date": "2026-10-22",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 46.0
+        },
+        {
+          "date": "2026-10-23",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 40.0
+        },
+        {
+          "date": "2026-10-26",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 37.0
+        },
+        {
+          "date": "2026-10-27",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 41.0
+        },
+        {
+          "date": "2026-10-28",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 42.0
+        },
+        {
+          "date": "2026-10-29",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 41.0
+        },
+        {
+          "date": "2026-10-30",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 41.0
+        },
+        {
+          "date": "2026-11-02",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 31.0
+        },
+        {
+          "date": "2026-11-03",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 45.0
+        },
+        {
+          "date": "2026-11-04",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 38.0
+        },
+        {
+          "date": "2026-11-05",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-11-06",
+          "stage": "S3",
+          "top": 21.1,
+          "bottom": 37.0
+        },
+        {
+          "date": "2026-11-09",
+          "stage": "S3",
+          "top": 21.1,
+          "bottom": 31.0
+        },
+        {
+          "date": "2026-11-10",
+          "stage": "S3",
+          "top": 21.1,
+          "bottom": 31.0
+        },
+        {
+          "date": "2026-11-11",
+          "stage": "S3",
+          "top": 26.7,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-11-12",
+          "stage": "S3",
+          "top": 26.7,
+          "bottom": 31.0
+        },
+        {
+          "date": "2026-11-13",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 31.0
+        },
+        {
+          "date": "2026-11-16",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 58.0
+        },
+        {
+          "date": "2026-11-17",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 58.0
+        },
+        {
+          "date": "2026-11-18",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 48.0
+        },
+        {
+          "date": "2026-11-19",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 49.0
+        },
+        {
+          "date": "2026-11-20",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-11-23",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-11-24",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 43.0
+        },
+        {
+          "date": "2026-11-25",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 58.0
+        },
+        {
+          "date": "2026-11-26",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 63.0
+        },
+        {
+          "date": "2026-11-27",
+          "stage": "S5",
+          "top": 23.3,
+          "bottom": 59.0
+        }
+      ]
+    },
+    "000905": {
+      "name": "中证500",
+      "evidence": {
+        "date": "2026-11-27",
+        "stage": "S4",
+        "stage_name": "下跌加速与恐慌释放",
+        "stage_summary": "出现加速下跌或恐慌抛售；超卖本身不等于底部。",
+        "top_type": null,
+        "bottom_sub": null,
+        "top_score": 27.8,
+        "bottom_score": 54.0,
+        "top_items": [
+          {
+            "name": "价格位置",
+            "score": 0,
+            "max": 20,
+            "reason": "近60日区间位置 21.6/100"
+          },
+          {
+            "name": "MACD顶背离",
+            "score": 0,
+            "max": 15,
+            "reason": "近5日无顶背离"
+          },
+          {
+            "name": "RSI超买/转弱",
+            "score": 0,
+            "max": 15,
+            "reason": "RSI6=58.0"
+          },
+          {
+            "name": "均线斜率变化",
+            "score": 15,
+            "max": 15,
+            "reason": "MA20五日斜率=-1.76%"
+          },
+          {
+            "name": "量价背离",
+            "score": 0,
+            "max": 0,
+            "reason": "成交额缺失，本项不计入（降低可信度）"
+          },
+          {
+            "name": "趋势结构走弱",
+            "score": 10,
+            "max": 10,
+            "reason": "连续12日收于MA20下方；空头排列=是"
+          },
+          {
+            "name": "高位K线警示",
+            "score": 0,
+            "max": 10,
+            "reason": "无明显高位K线警示"
+          },
+          {
+            "name": "反弹失败迹象",
+            "score": 0,
+            "max": 5,
+            "reason": "暂无反弹失败迹象"
+          }
+        ],
+        "bottom_items": [
+          {
+            "name": "阶段回撤幅度",
+            "score": 15,
+            "max": 15,
+            "reason": "距近120日高点 -30.1%"
+          },
+          {
+            "name": "60/120日区间位置",
+            "score": 15,
+            "max": 15,
+            "reason": "近120日区间位置 14.2/100"
+          },
+          {
+            "name": "RSI超卖与回升",
+            "score": 0,
+            "max": 15,
+            "reason": "RSI6=58.0"
+          },
+          {
+            "name": "MACD底背离",
+            "score": 12,
+            "max": 15,
+            "reason": "近10日出现价格创新低而DIF未同步创新低"
+          },
+          {
+            "name": "下跌动能衰减",
+            "score": 5,
+            "max": 15,
+            "reason": "ATR=回落；长下影=无"
+          },
+          {
+            "name": "初步反弹信号",
+            "score": 7,
+            "max": 10,
+            "reason": "MACD金叉=否；KDJ金叉=是；站上MA5/10=是（金叉不等于买点，权重已压低）"
+          },
+          {
+            "name": "市场宽度改善",
+            "score": 0,
+            "max": 0,
+            "reason": "宽度数据未接入，本项不计入（降低可信度）"
+          },
+          {
+            "name": "趋势修复信号",
+            "score": 0,
+            "max": 15,
+            "reason": "站上MA20=否；MA20转向=非向上；RSI12≥50=否"
+          }
+        ],
+        "key_facts": {
+          "close": 6313.63,
+          "pos60": 21.6,
+          "pos120": 14.2,
+          "dd120": -30.09,
+          "ma20_slope_5d": -1.759,
+          "ma60_slope_5d": -2.027,
+          "below_ma20_days": 12,
+          "rsi6": 58.0,
+          "rsi12": 47.9,
+          "macd_top_div_recent5": false,
+          "macd_bottom_div_recent10": true,
+          "macd_golden": false,
+          "kdj_golden": true,
+          "above_ma5_ma10": true,
+          "above_ma20": false,
+          "bear_align": true,
+          "ret5": 5.12,
+          "ret20": 0.76,
+          "long_lower_shadow": false,
+          "atr_pct": 3.29
+        }
+      },
+      "credibility": {
+        "level": "偏低",
+        "note": "成交额数据缺失时，量价确认类信号不计入；市场宽度或板块数据缺失时，相应维度不计入并降低可信度。",
+        "amount_available": false,
+        "breadth_available": false
+      },
+      "stage_series_tail": [
+        {
+          "date": "2026-08-28",
+          "stage": "S1",
+          "top": 0.0,
+          "bottom": 30.0
+        },
+        {
+          "date": "2026-08-31",
+          "stage": "S6",
+          "top": 6.7,
+          "bottom": 30.0
+        },
+        {
+          "date": "2026-09-01",
+          "stage": "S3",
+          "top": 0.0,
+          "bottom": 17.0
+        },
+        {
+          "date": "2026-09-02",
+          "stage": "S3",
+          "top": 0.0,
+          "bottom": 27.0
+        },
+        {
+          "date": "2026-09-03",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 27.0
+        },
+        {
+          "date": "2026-09-04",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 44.0
+        },
+        {
+          "date": "2026-09-07",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 33.0
+        },
+        {
+          "date": "2026-09-08",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 33.0
+        },
+        {
+          "date": "2026-09-09",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 33.0
+        },
+        {
+          "date": "2026-09-10",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 33.0
+        },
+        {
+          "date": "2026-09-11",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-09-14",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 48.0
+        },
+        {
+          "date": "2026-09-15",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-09-16",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 40.0
+        },
+        {
+          "date": "2026-09-17",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 38.0
+        },
+        {
+          "date": "2026-09-18",
+          "stage": "S5",
+          "top": 23.3,
+          "bottom": 37.0
+        },
+        {
+          "date": "2026-09-21",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 29.0
+        },
+        {
+          "date": "2026-09-22",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 29.0
+        },
+        {
+          "date": "2026-09-23",
+          "stage": "S1",
+          "top": 11.1,
+          "bottom": 40.0
+        },
+        {
+          "date": "2026-09-24",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 26.0
+        },
+        {
+          "date": "2026-09-28",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-09-29",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-09-30",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-10-08",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-10-09",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 63.0
+        },
+        {
+          "date": "2026-10-12",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 58.0
+        },
+        {
+          "date": "2026-10-13",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 58.0
+        },
+        {
+          "date": "2026-10-14",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 58.0
+        },
+        {
+          "date": "2026-10-15",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-16",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-19",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 46.0
+        },
+        {
+          "date": "2026-10-20",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 44.0
+        },
+        {
+          "date": "2026-10-21",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 41.0
+        },
+        {
+          "date": "2026-10-22",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 50.0
+        },
+        {
+          "date": "2026-10-23",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 40.0
+        },
+        {
+          "date": "2026-10-26",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 41.0
+        },
+        {
+          "date": "2026-10-27",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 45.0
+        },
+        {
+          "date": "2026-10-28",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-10-29",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 45.0
+        },
+        {
+          "date": "2026-10-30",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 45.0
+        },
+        {
+          "date": "2026-11-02",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-11-03",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 41.0
+        },
+        {
+          "date": "2026-11-04",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 42.0
+        },
+        {
+          "date": "2026-11-05",
+          "stage": "S5",
+          "top": 23.3,
+          "bottom": 42.0
+        },
+        {
+          "date": "2026-11-06",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 39.0
+        },
+        {
+          "date": "2026-11-09",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 39.0
+        },
+        {
+          "date": "2026-11-10",
+          "stage": "S3",
+          "top": 21.1,
+          "bottom": 39.0
+        },
+        {
+          "date": "2026-11-11",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 39.0
+        },
+        {
+          "date": "2026-11-12",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-11-13",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-11-16",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 45.0
+        },
+        {
+          "date": "2026-11-17",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 45.0
+        },
+        {
+          "date": "2026-11-18",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 50.0
+        },
+        {
+          "date": "2026-11-19",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-20",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-11-23",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-11-24",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-11-25",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-26",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-27",
+          "stage": "S4",
+          "top": 27.8,
+          "bottom": 54.0
+        }
+      ]
+    },
+    "000852": {
+      "name": "中证1000",
+      "evidence": {
+        "date": "2026-11-27",
+        "stage": "S4",
+        "stage_name": "下跌加速与恐慌释放",
+        "stage_summary": "出现加速下跌或恐慌抛售；超卖本身不等于底部。",
+        "top_type": null,
+        "bottom_sub": null,
+        "top_score": 27.8,
+        "bottom_score": 54.0,
+        "top_items": [
+          {
+            "name": "价格位置",
+            "score": 0,
+            "max": 20,
+            "reason": "近60日区间位置 20.1/100"
+          },
+          {
+            "name": "MACD顶背离",
+            "score": 0,
+            "max": 15,
+            "reason": "近5日无顶背离"
+          },
+          {
+            "name": "RSI超买/转弱",
+            "score": 0,
+            "max": 15,
+            "reason": "RSI6=54.0"
+          },
+          {
+            "name": "均线斜率变化",
+            "score": 15,
+            "max": 15,
+            "reason": "MA20五日斜率=-2.76%"
+          },
+          {
+            "name": "量价背离",
+            "score": 0,
+            "max": 0,
+            "reason": "成交额缺失，本项不计入（降低可信度）"
+          },
+          {
+            "name": "趋势结构走弱",
+            "score": 10,
+            "max": 10,
+            "reason": "连续12日收于MA20下方；空头排列=是"
+          },
+          {
+            "name": "高位K线警示",
+            "score": 0,
+            "max": 10,
+            "reason": "无明显高位K线警示"
+          },
+          {
+            "name": "反弹失败迹象",
+            "score": 0,
+            "max": 5,
+            "reason": "暂无反弹失败迹象"
+          }
+        ],
+        "bottom_items": [
+          {
+            "name": "阶段回撤幅度",
+            "score": 15,
+            "max": 15,
+            "reason": "距近120日高点 -32.6%"
+          },
+          {
+            "name": "60/120日区间位置",
+            "score": 15,
+            "max": 15,
+            "reason": "近120日区间位置 13.5/100"
+          },
+          {
+            "name": "RSI超卖与回升",
+            "score": 0,
+            "max": 15,
+            "reason": "RSI6=54.0"
+          },
+          {
+            "name": "MACD底背离",
+            "score": 12,
+            "max": 15,
+            "reason": "近10日出现价格创新低而DIF未同步创新低"
+          },
+          {
+            "name": "下跌动能衰减",
+            "score": 5,
+            "max": 15,
+            "reason": "ATR=回落；长下影=无"
+          },
+          {
+            "name": "初步反弹信号",
+            "score": 7,
+            "max": 10,
+            "reason": "MACD金叉=否；KDJ金叉=是；站上MA5/10=是（金叉不等于买点，权重已压低）"
+          },
+          {
+            "name": "市场宽度改善",
+            "score": 0,
+            "max": 0,
+            "reason": "宽度数据未接入，本项不计入（降低可信度）"
+          },
+          {
+            "name": "趋势修复信号",
+            "score": 0,
+            "max": 15,
+            "reason": "站上MA20=否；MA20转向=非向上；RSI12≥50=否"
+          }
+        ],
+        "key_facts": {
+          "close": 5982.906,
+          "pos60": 20.1,
+          "pos120": 13.5,
+          "dd120": -32.6,
+          "ma20_slope_5d": -2.764,
+          "ma60_slope_5d": -2.191,
+          "below_ma20_days": 12,
+          "rsi6": 54.0,
+          "rsi12": 44.6,
+          "macd_top_div_recent5": false,
+          "macd_bottom_div_recent10": true,
+          "macd_golden": false,
+          "kdj_golden": true,
+          "above_ma5_ma10": true,
+          "above_ma20": false,
+          "bear_align": true,
+          "ret5": 5.92,
+          "ret20": -2.89,
+          "long_lower_shadow": false,
+          "atr_pct": 3.82
+        }
+      },
+      "credibility": {
+        "level": "偏低",
+        "note": "成交额数据缺失时，量价确认类信号不计入；市场宽度或板块数据缺失时，相应维度不计入并降低可信度。",
+        "amount_available": false,
+        "breadth_available": false
+      },
+      "stage_series_tail": [
+        {
+          "date": "2026-08-28",
+          "stage": "S6",
+          "top": 0.0,
+          "bottom": 33.0
+        },
+        {
+          "date": "2026-08-31",
+          "stage": "S6",
+          "top": 0.0,
+          "bottom": 30.0
+        },
+        {
+          "date": "2026-09-01",
+          "stage": "S6",
+          "top": 0.0,
+          "bottom": 30.0
+        },
+        {
+          "date": "2026-09-02",
+          "stage": "S5",
+          "top": 0.0,
+          "bottom": 27.0
+        },
+        {
+          "date": "2026-09-03",
+          "stage": "S5",
+          "top": 0.0,
+          "bottom": 27.0
+        },
+        {
+          "date": "2026-09-04",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 27.0
+        },
+        {
+          "date": "2026-09-07",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 25.0
+        },
+        {
+          "date": "2026-09-08",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 27.0
+        },
+        {
+          "date": "2026-09-09",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 23.0
+        },
+        {
+          "date": "2026-09-10",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 21.0
+        },
+        {
+          "date": "2026-09-11",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-09-14",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 38.0
+        },
+        {
+          "date": "2026-09-15",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 38.0
+        },
+        {
+          "date": "2026-09-16",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 39.0
+        },
+        {
+          "date": "2026-09-17",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 33.0
+        },
+        {
+          "date": "2026-09-18",
+          "stage": "S5",
+          "top": 23.3,
+          "bottom": 44.0
+        },
+        {
+          "date": "2026-09-21",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 41.0
+        },
+        {
+          "date": "2026-09-22",
+          "stage": "S6",
+          "top": 11.1,
+          "bottom": 47.0
+        },
+        {
+          "date": "2026-09-23",
+          "stage": "S6",
+          "top": 11.1,
+          "bottom": 42.0
+        },
+        {
+          "date": "2026-09-24",
+          "stage": "S5",
+          "top": 11.1,
+          "bottom": 39.0
+        },
+        {
+          "date": "2026-09-28",
+          "stage": "S5",
+          "top": 11.1,
+          "bottom": 54.0
+        },
+        {
+          "date": "2026-09-29",
+          "stage": "S3",
+          "top": 26.7,
+          "bottom": 48.0
+        },
+        {
+          "date": "2026-09-30",
+          "stage": "S3",
+          "top": 26.7,
+          "bottom": 43.0
+        },
+        {
+          "date": "2026-10-08",
+          "stage": "S4",
+          "top": 26.7,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-10-09",
+          "stage": "S3",
+          "top": 26.7,
+          "bottom": 58.0
+        },
+        {
+          "date": "2026-10-12",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 58.0
+        },
+        {
+          "date": "2026-10-13",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 58.0
+        },
+        {
+          "date": "2026-10-14",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 58.0
+        },
+        {
+          "date": "2026-10-15",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-16",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-19",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 50.0
+        },
+        {
+          "date": "2026-10-20",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 44.0
+        },
+        {
+          "date": "2026-10-21",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 41.0
+        },
+        {
+          "date": "2026-10-22",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 50.0
+        },
+        {
+          "date": "2026-10-23",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 40.0
+        },
+        {
+          "date": "2026-10-26",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 41.0
+        },
+        {
+          "date": "2026-10-27",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 45.0
+        },
+        {
+          "date": "2026-10-28",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-10-29",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 45.0
+        },
+        {
+          "date": "2026-10-30",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 45.0
+        },
+        {
+          "date": "2026-11-02",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-11-03",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 41.0
+        },
+        {
+          "date": "2026-11-04",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 42.0
+        },
+        {
+          "date": "2026-11-05",
+          "stage": "S5",
+          "top": 23.3,
+          "bottom": 42.0
+        },
+        {
+          "date": "2026-11-06",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 39.0
+        },
+        {
+          "date": "2026-11-09",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 39.0
+        },
+        {
+          "date": "2026-11-10",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 39.0
+        },
+        {
+          "date": "2026-11-11",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-11-12",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-11-13",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-11-16",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 45.0
+        },
+        {
+          "date": "2026-11-17",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-18",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-19",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-20",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-11-23",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-24",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-25",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-26",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-27",
+          "stage": "S4",
+          "top": 27.8,
+          "bottom": 54.0
+        }
+      ]
+    },
+    "399006": {
+      "name": "创业板指",
+      "evidence": {
+        "date": "2026-11-27",
+        "stage": "S5",
+        "stage_name": "底部观察与反弹尝试",
+        "stage_summary": "出现超卖或动能衰减，但尚未完成有效反转确认。",
+        "top_type": null,
+        "bottom_sub": "初步反弹",
+        "top_score": 23.3,
+        "bottom_score": 63.0,
+        "top_items": [
+          {
+            "name": "价格位置",
+            "score": 0,
+            "max": 20,
+            "reason": "近60日区间位置 20.7/100"
+          },
+          {
+            "name": "MACD顶背离",
+            "score": 0,
+            "max": 15,
+            "reason": "近5日无顶背离"
+          },
+          {
+            "name": "RSI超买/转弱",
+            "score": 0,
+            "max": 15,
+            "reason": "RSI6=64.9"
+          },
+          {
+            "name": "均线斜率变化",
+            "score": 15,
+            "max": 15,
+            "reason": "MA20五日斜率=-2.80%"
+          },
+          {
+            "name": "量价背离",
+            "score": 0,
+            "max": 0,
+            "reason": "成交额缺失，本项不计入（降低可信度）"
+          },
+          {
+            "name": "趋势结构走弱",
+            "score": 6,
+            "max": 10,
+            "reason": "连续0日收于MA20下方；空头排列=是"
+          },
+          {
+            "name": "高位K线警示",
+            "score": 0,
+            "max": 10,
+            "reason": "无明显高位K线警示"
+          },
+          {
+            "name": "反弹失败迹象",
+            "score": 0,
+            "max": 5,
+            "reason": "暂无反弹失败迹象"
+          }
+        ],
+        "bottom_items": [
+          {
+            "name": "阶段回撤幅度",
+            "score": 15,
+            "max": 15,
+            "reason": "距近120日高点 -44.1%"
+          },
+          {
+            "name": "60/120日区间位置",
+            "score": 15,
+            "max": 15,
+            "reason": "近120日区间位置 11.9/100"
+          },
+          {
+            "name": "RSI超卖与回升",
+            "score": 0,
+            "max": 15,
+            "reason": "RSI6=64.9"
+          },
+          {
+            "name": "MACD底背离",
+            "score": 12,
+            "max": 15,
+            "reason": "近10日出现价格创新低而DIF未同步创新低"
+          },
+          {
+            "name": "下跌动能衰减",
+            "score": 5,
+            "max": 15,
+            "reason": "ATR=回落；长下影=无"
+          },
+          {
+            "name": "初步反弹信号",
+            "score": 7,
+            "max": 10,
+            "reason": "MACD金叉=否；KDJ金叉=是；站上MA5/10=是（金叉不等于买点，权重已压低）"
+          },
+          {
+            "name": "市场宽度改善",
+            "score": 0,
+            "max": 0,
+            "reason": "宽度数据未接入，本项不计入（降低可信度）"
+          },
+          {
+            "name": "趋势修复信号",
+            "score": 9,
+            "max": 15,
+            "reason": "站上MA20=是；MA20转向=非向上；RSI12≥50=是"
+          }
+        ],
+        "key_facts": {
+          "close": 2443.964,
+          "pos60": 20.7,
+          "pos120": 11.9,
+          "dd120": -44.1,
+          "ma20_slope_5d": -2.804,
+          "ma60_slope_5d": -3.334,
+          "below_ma20_days": 0,
+          "rsi6": 64.9,
+          "rsi12": 51.1,
+          "macd_top_div_recent5": false,
+          "macd_bottom_div_recent10": true,
+          "macd_golden": false,
+          "kdj_golden": true,
+          "above_ma5_ma10": true,
+          "above_ma20": true,
+          "bear_align": true,
+          "ret5": 10.48,
+          "ret20": 1.26,
+          "long_lower_shadow": false,
+          "atr_pct": 4.34
+        }
+      },
+      "credibility": {
+        "level": "偏低",
+        "note": "成交额数据缺失时，量价确认类信号不计入；市场宽度或板块数据缺失时，相应维度不计入并降低可信度。",
+        "amount_available": false,
+        "breadth_available": false
+      },
+      "stage_series_tail": [
+        {
+          "date": "2026-08-28",
+          "stage": "S4",
+          "top": 27.8,
+          "bottom": 33.0
+        },
+        {
+          "date": "2026-08-31",
+          "stage": "S4",
+          "top": 17.8,
+          "bottom": 33.0
+        },
+        {
+          "date": "2026-09-01",
+          "stage": "S4",
+          "top": 23.3,
+          "bottom": 44.0
+        },
+        {
+          "date": "2026-09-02",
+          "stage": "S4",
+          "top": 27.8,
+          "bottom": 59.0
+        },
+        {
+          "date": "2026-09-03",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-09-04",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-09-07",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 45.0
+        },
+        {
+          "date": "2026-09-08",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 44.0
+        },
+        {
+          "date": "2026-09-09",
+          "stage": "S4",
+          "top": 27.8,
+          "bottom": 44.0
+        },
+        {
+          "date": "2026-09-10",
+          "stage": "S4",
+          "top": 27.8,
+          "bottom": 38.0
+        },
+        {
+          "date": "2026-09-11",
+          "stage": "S3",
+          "top": 21.1,
+          "bottom": 48.0
+        },
+        {
+          "date": "2026-09-14",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 43.0
+        },
+        {
+          "date": "2026-09-15",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-09-16",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 52.0
+        },
+        {
+          "date": "2026-09-17",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 52.0
+        },
+        {
+          "date": "2026-09-18",
+          "stage": "S5",
+          "top": 23.3,
+          "bottom": 47.0
+        },
+        {
+          "date": "2026-09-21",
+          "stage": "S5",
+          "top": 23.3,
+          "bottom": 51.0
+        },
+        {
+          "date": "2026-09-22",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 51.0
+        },
+        {
+          "date": "2026-09-23",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 47.0
+        },
+        {
+          "date": "2026-09-24",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 43.0
+        },
+        {
+          "date": "2026-09-28",
+          "stage": "S4",
+          "top": 16.7,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-09-29",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-09-30",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 52.0
+        },
+        {
+          "date": "2026-10-08",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-10-09",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 67.0
+        },
+        {
+          "date": "2026-10-12",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-13",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-14",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-15",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-16",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-19",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 67.0
+        },
+        {
+          "date": "2026-10-20",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-21",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 50.0
+        },
+        {
+          "date": "2026-10-22",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 50.0
+        },
+        {
+          "date": "2026-10-23",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 44.0
+        },
+        {
+          "date": "2026-10-26",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 50.0
+        },
+        {
+          "date": "2026-10-27",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 45.0
+        },
+        {
+          "date": "2026-10-28",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 41.0
+        },
+        {
+          "date": "2026-10-29",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-10-30",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-02",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-03",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-04",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 54.0
+        },
+        {
+          "date": "2026-11-05",
+          "stage": "S4",
+          "top": 27.8,
+          "bottom": 54.0
+        },
+        {
+          "date": "2026-11-06",
+          "stage": "S4",
+          "top": 27.8,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-11-09",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 47.0
+        },
+        {
+          "date": "2026-11-10",
+          "stage": "S3",
+          "top": 21.1,
+          "bottom": 47.0
+        },
+        {
+          "date": "2026-11-11",
+          "stage": "S3",
+          "top": 21.1,
+          "bottom": 51.0
+        },
+        {
+          "date": "2026-11-12",
+          "stage": "S3",
+          "top": 26.7,
+          "bottom": 39.0
+        },
+        {
+          "date": "2026-11-13",
+          "stage": "S3",
+          "top": 26.7,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-11-16",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-17",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-18",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 52.0
+        },
+        {
+          "date": "2026-11-19",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-20",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-23",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 56.0
+        },
+        {
+          "date": "2026-11-24",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 53.0
+        },
+        {
+          "date": "2026-11-25",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-26",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-11-27",
+          "stage": "S5",
+          "top": 23.3,
+          "bottom": 63.0
+        }
+      ]
+    },
+    "000688": {
+      "name": "科创50",
+      "evidence": {
+        "date": "2026-11-27",
+        "stage": "S5",
+        "stage_name": "底部观察与反弹尝试",
+        "stage_summary": "出现超卖或动能衰减，但尚未完成有效反转确认。",
+        "top_type": null,
+        "bottom_sub": "初步反弹",
+        "top_score": 23.3,
+        "bottom_score": 41.0,
+        "top_items": [
+          {
+            "name": "价格位置",
+            "score": 0,
+            "max": 20,
+            "reason": "近60日区间位置 36.6/100"
+          },
+          {
+            "name": "MACD顶背离",
+            "score": 0,
+            "max": 15,
+            "reason": "近5日无顶背离"
+          },
+          {
+            "name": "RSI超买/转弱",
+            "score": 0,
+            "max": 15,
+            "reason": "RSI6=68.4"
+          },
+          {
+            "name": "均线斜率变化",
+            "score": 15,
+            "max": 15,
+            "reason": "MA20五日斜率=-0.24%"
+          },
+          {
+            "name": "量价背离",
+            "score": 0,
+            "max": 0,
+            "reason": "成交额缺失，本项不计入（降低可信度）"
+          },
+          {
+            "name": "趋势结构走弱",
+            "score": 6,
+            "max": 10,
+            "reason": "连续0日收于MA20下方；空头排列=是"
+          },
+          {
+            "name": "高位K线警示",
+            "score": 0,
+            "max": 10,
+            "reason": "无明显高位K线警示"
+          },
+          {
+            "name": "反弹失败迹象",
+            "score": 0,
+            "max": 5,
+            "reason": "暂无反弹失败迹象"
+          }
+        ],
+        "bottom_items": [
+          {
+            "name": "阶段回撤幅度",
+            "score": 15,
+            "max": 15,
+            "reason": "距近120日高点 -39.0%"
+          },
+          {
+            "name": "60/120日区间位置",
+            "score": 10,
+            "max": 15,
+            "reason": "近120日区间位置 18.5/100"
+          },
+          {
+            "name": "RSI超卖与回升",
+            "score": 0,
+            "max": 15,
+            "reason": "RSI6=68.4"
+          },
+          {
+            "name": "MACD底背离",
+            "score": 0,
+            "max": 15,
+            "reason": "近10日无底背离"
+          },
+          {
+            "name": "下跌动能衰减",
+            "score": 0,
+            "max": 15,
+            "reason": "ATR=未明显回落；长下影=无"
+          },
+          {
+            "name": "初步反弹信号",
+            "score": 7,
+            "max": 10,
+            "reason": "MACD金叉=否；KDJ金叉=是；站上MA5/10=是（金叉不等于买点，权重已压低）"
+          },
+          {
+            "name": "市场宽度改善",
+            "score": 0,
+            "max": 0,
+            "reason": "宽度数据未接入，本项不计入（降低可信度）"
+          },
+          {
+            "name": "趋势修复信号",
+            "score": 9,
+            "max": 15,
+            "reason": "站上MA20=是；MA20转向=非向上；RSI12≥50=是"
+          }
+        ],
+        "key_facts": {
+          "close": 1346.254,
+          "pos60": 36.6,
+          "pos120": 18.5,
+          "dd120": -39.02,
+          "ma20_slope_5d": -0.237,
+          "ma60_slope_5d": -2.315,
+          "below_ma20_days": 0,
+          "rsi6": 68.4,
+          "rsi12": 58.1,
+          "macd_top_div_recent5": false,
+          "macd_bottom_div_recent10": false,
+          "macd_golden": false,
+          "kdj_golden": true,
+          "above_ma5_ma10": true,
+          "above_ma20": true,
+          "bear_align": true,
+          "ret5": 9.35,
+          "ret20": 15.97,
+          "long_lower_shadow": false,
+          "atr_pct": 4.97
+        }
+      },
+      "credibility": {
+        "level": "偏低",
+        "note": "成交额数据缺失时，量价确认类信号不计入；市场宽度或板块数据缺失时，相应维度不计入并降低可信度。",
+        "amount_available": false,
+        "breadth_available": false
+      },
+      "stage_series_tail": [
+        {
+          "date": "2026-08-28",
+          "stage": "S3",
+          "top": 23.3,
+          "bottom": 16.0
+        },
+        {
+          "date": "2026-08-31",
+          "stage": "S4",
+          "top": 17.8,
+          "bottom": 26.0
+        },
+        {
+          "date": "2026-09-01",
+          "stage": "S3",
+          "top": 4.4,
+          "bottom": 31.0
+        },
+        {
+          "date": "2026-09-02",
+          "stage": "S3",
+          "top": 10.0,
+          "bottom": 31.0
+        },
+        {
+          "date": "2026-09-03",
+          "stage": "S3",
+          "top": 21.1,
+          "bottom": 31.0
+        },
+        {
+          "date": "2026-09-04",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 47.0
+        },
+        {
+          "date": "2026-09-07",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 43.0
+        },
+        {
+          "date": "2026-09-08",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 43.0
+        },
+        {
+          "date": "2026-09-09",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 43.0
+        },
+        {
+          "date": "2026-09-10",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 37.0
+        },
+        {
+          "date": "2026-09-11",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 52.0
+        },
+        {
+          "date": "2026-09-14",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 52.0
+        },
+        {
+          "date": "2026-09-15",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 46.0
+        },
+        {
+          "date": "2026-09-16",
+          "stage": "S5",
+          "top": 23.3,
+          "bottom": 49.0
+        },
+        {
+          "date": "2026-09-17",
+          "stage": "S5",
+          "top": 23.3,
+          "bottom": 41.0
+        },
+        {
+          "date": "2026-09-18",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 50.0
+        },
+        {
+          "date": "2026-09-21",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 46.0
+        },
+        {
+          "date": "2026-09-22",
+          "stage": "S5",
+          "top": 11.1,
+          "bottom": 52.0
+        },
+        {
+          "date": "2026-09-23",
+          "stage": "S5",
+          "top": 11.1,
+          "bottom": 52.0
+        },
+        {
+          "date": "2026-09-24",
+          "stage": "S5",
+          "top": 11.1,
+          "bottom": 48.0
+        },
+        {
+          "date": "2026-09-28",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 25.0
+        },
+        {
+          "date": "2026-09-29",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 30.0
+        },
+        {
+          "date": "2026-09-30",
+          "stage": "S4",
+          "top": 26.7,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-10-08",
+          "stage": "S4",
+          "top": 26.7,
+          "bottom": 57.0
+        },
+        {
+          "date": "2026-10-09",
+          "stage": "S4",
+          "top": 26.7,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-12",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-13",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-14",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-15",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-16",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-19",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-20",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 62.0
+        },
+        {
+          "date": "2026-10-21",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 65.0
+        },
+        {
+          "date": "2026-10-22",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 50.0
+        },
+        {
+          "date": "2026-10-23",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 44.0
+        },
+        {
+          "date": "2026-10-26",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 45.0
+        },
+        {
+          "date": "2026-10-27",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 50.0
+        },
+        {
+          "date": "2026-10-28",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 43.0
+        },
+        {
+          "date": "2026-10-29",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 45.0
+        },
+        {
+          "date": "2026-10-30",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 50.0
+        },
+        {
+          "date": "2026-11-02",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 50.0
+        },
+        {
+          "date": "2026-11-03",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 45.0
+        },
+        {
+          "date": "2026-11-04",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 42.0
+        },
+        {
+          "date": "2026-11-05",
+          "stage": "S4",
+          "top": 27.8,
+          "bottom": 42.0
+        },
+        {
+          "date": "2026-11-06",
+          "stage": "S4",
+          "top": 27.8,
+          "bottom": 39.0
+        },
+        {
+          "date": "2026-11-09",
+          "stage": "S3",
+          "top": 21.1,
+          "bottom": 39.0
+        },
+        {
+          "date": "2026-11-10",
+          "stage": "S3",
+          "top": 21.1,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-11-11",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 44.0
+        },
+        {
+          "date": "2026-11-12",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 39.0
+        },
+        {
+          "date": "2026-11-13",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 40.0
+        },
+        {
+          "date": "2026-11-16",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-11-17",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-11-18",
+          "stage": "S3",
+          "top": 26.7,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-11-19",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 39.0
+        },
+        {
+          "date": "2026-11-20",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 41.0
+        },
+        {
+          "date": "2026-11-23",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 40.0
+        },
+        {
+          "date": "2026-11-24",
+          "stage": "S5",
+          "top": 16.7,
+          "bottom": 40.0
+        },
+        {
+          "date": "2026-11-25",
+          "stage": "S3",
+          "top": 16.7,
+          "bottom": 35.0
+        },
+        {
+          "date": "2026-11-26",
+          "stage": "S4",
+          "top": 23.3,
+          "bottom": 30.0
+        },
+        {
+          "date": "2026-11-27",
+          "stage": "S5",
+          "top": 23.3,
+          "bottom": 41.0
+        }
+      ]
+    }
+  },
+  "method": {
+    "stages": {
+      "S1": {
+        "name": "上涨趋势",
+        "order": 1,
+        "summary": "市场处于上涨趋势，趋势尚未出现明显破坏。"
+      },
+      "S2": {
+        "name": "顶部风险累积",
+        "order": 2,
+        "summary": "高位出现动能衰减迹象，但尚未形成下跌趋势；不等于马上会跌。"
+      },
+      "S3": {
+        "name": "下跌趋势形成",
+        "order": 3,
+        "summary": "趋势已经转弱或下跌趋势形成，需区分短期调整与中期破坏。"
+      },
+      "S4": {
+        "name": "下跌加速与恐慌释放",
+        "order": 4,
+        "summary": "出现加速下跌或恐慌抛售；超卖本身不等于底部。"
+      },
+      "S5": {
+        "name": "底部观察与反弹尝试",
+        "order": 5,
+        "summary": "出现超卖或动能衰减，但尚未完成有效反转确认。"
+      },
+      "S6": {
+        "name": "底部确认与趋势修复",
+        "order": 6,
+        "summary": "趋势修复信号出现并逐步验证；确认通常发生在最低点之后。"
+      }
+    },
+    "confirmation": "close_confirmed",
+    "confirmation_note": "本报告的阶段与评分只用收盘数据计算，盘中刷新不会重算；盘中价格临时波动不构成新信号。",
+    "note": "六阶段为技术状态判定，非涨跌预测；顶部风险分与底部机会分独立计算；成交额缺失时量价项不计入并降低可信度；超卖不等于底部，金叉不等于买点。"
+  }
+}

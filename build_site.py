@@ -69,6 +69,24 @@ def build():
             "chart_days": CHART_DAYS,
             "disclaimer": ("本网站基于公开行情数据的量化统计与规则判断，仅供个人市场监测参考，"
                            "不构成投资建议，不自动交易。市场有风险，投资需谨慎；过往表现不预示未来收益。"),
+            # 盘中与收盘确认信号分离（任务书第九条第4点）
+            "signal_status": {
+                "quote": {
+                    "label": "行情快照",
+                    "may_be_intraday": True,
+                    "note": ("行情快照在盘中每15–30分钟刷新，盘中价格是临时的、收盘前可能变化；"
+                             "快照页面的'数据截止'日期是交易日，不代表当时是收盘价。"),
+                },
+                "confirmed": {
+                    "label": "收盘确认信号",
+                    "may_be_intraday": False,
+                    "note": ("技术指标、六阶段周期、顶部/底部评分、预警历史、回测、相似案例、"
+                             "板块领先性，全部只在收盘后全量计算一次，使用收盘确认数据；"
+                             "盘中刷新不会重算这些信号，因此它们不会因盘中波动而闪烁。"),
+                },
+                "rule": ("盘中只看行情快照与已确认的收盘信号，不把盘中临时价格当作新信号；"
+                         "新信号以收盘后全量更新为准。"),
+            },
         },
         "indices": {},
         "overview": {},
@@ -139,6 +157,28 @@ def build():
 
     # ---- 个股 ----
     site["stocks"] = storage.read_json(META_DIR / "stocks.json", {})
+
+    # ---- 市场周期与拐点（第二阶段新增） ----
+    cycle = storage.read_json(META_DIR / "cycle.json", {})
+    site["cycle"] = {
+        "generated_at": cycle.get("generated_at"),
+        "market": cycle.get("market", {}),
+        "indices": cycle.get("indices", {}),
+        "method": cycle.get("method", {}),
+    }
+
+    # ---- 第二阶段第二批次：情景 / 回测 / 相似案例 / 板块领先 ----
+    cbt = storage.read_json(META_DIR / "cycle_backtest.json", {})
+    site["cycle_backtest"] = {
+        "generated_at": cbt.get("generated_at"),
+        "method": cbt.get("method", {}),
+        "patterns": cbt.get("patterns", {}),
+        "indices": cbt.get("indices", {}),
+        "market_sample_counts": cbt.get("market_sample_counts", {}),
+    }
+    site["scenario"] = storage.read_json(META_DIR / "scenario.json", {})
+    site["similar"] = storage.read_json(META_DIR / "similar_cases.json", {})
+    site["sector_lead"] = storage.read_json(META_DIR / "sector_leadership.json", {})
 
     # ---- 数据源健康 ----
     health = storage.read_json(META_DIR / "source_health.json", {})
