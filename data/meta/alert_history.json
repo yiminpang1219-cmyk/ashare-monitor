@@ -1,6 +1,6 @@
 [
   {
-    "generated_at": "2026-11-28T16:24:03+00:00",
+    "generated_at": "2026-11-29T08:56:19+00:00",
     "data_date": "2026-11-27",
     "overall": {
       "score": 35,
@@ -226,7 +226,7 @@
     "board_data_status": {
       "fresh": true,
       "source": "tencent_sw_board",
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     "generated_by": "run_alerts.py"
   }

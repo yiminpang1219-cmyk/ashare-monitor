@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "boards": [
     {
       "code": "pt01801120",
@@ -501,7 +501,7 @@
   "status": {
     "fresh": true,
     "source": "tencent_sw_board",
-    "date": "2026-11-28"
+    "date": "2026-11-29"
   },
-  "generated_at": "2026-11-28T16:24:03+00:00"
+  "generated_at": "2026-11-29T08:56:19+00:00"
 }
