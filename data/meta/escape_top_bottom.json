@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:56:26+00:00",
+  "generated_at": "2026-11-30T08:37:28+00:00",
   "method": {
     "event": "滚动最高点回撤达阈值后60个交易日内最低点；阈值：上证-8%/沪深300、中证500 -10%/中证1000 -12%/创业板、科创50 -15%",
     "signal": "仅用截至当日数据；共振跨指数按当日可得指数计算；无未来函数",
@@ -2854,24 +2854,24 @@
       },
       "baseline": {
         "全样本": {
-          "days": 461,
-          "avg_r10": 0.25,
-          "win_r10": 57.2
+          "days": 462,
+          "avg_r10": 0.26,
+          "win_r10": 57.3
         },
         "仅底部区域": {
           "days": 68,
-          "avg_r10": 0.32,
-          "win_r10": 55.9
+          "avg_r10": 0.34,
+          "win_r10": 56.7
         }
       },
       "current": {
-        "date": "2026-11-27",
-        "close": 3606.49,
-        "pos60": 28.0,
-        "top_score": 50,
+        "date": "2026-11-30",
+        "close": 3674.49,
+        "pos60": 40.6,
+        "top_score": 42,
         "below_ma20_days": 0,
-        "rsi6": 60.7,
-        "macd_hist": -1.14,
+        "rsi6": 70.6,
+        "macd_hist": 19.07,
         "buy_signals_last_5d": []
       }
     },
@@ -5620,24 +5620,24 @@
       },
       "baseline": {
         "全样本": {
-          "days": 461,
-          "avg_r10": 0.14,
-          "win_r10": 51.7
+          "days": 462,
+          "avg_r10": 0.15,
+          "win_r10": 51.8
         },
         "仅底部区域": {
           "days": 103,
-          "avg_r10": -0.58,
-          "win_r10": 43.0
+          "avg_r10": -0.54,
+          "win_r10": 43.6
         }
       },
       "current": {
-        "date": "2026-11-27",
-        "close": 4063.06,
-        "pos60": 24.2,
-        "top_score": 50,
+        "date": "2026-11-30",
+        "close": 4114.32,
+        "pos60": 31.0,
+        "top_score": 30,
         "below_ma20_days": 0,
-        "rsi6": 68.5,
-        "macd_hist": 20.76,
+        "rsi6": 74.4,
+        "macd_hist": 40.14,
         "buy_signals_last_5d": [
           "B6_底部区+站回MA20"
         ]
@@ -5832,7 +5832,7 @@
           "trough_i": 1546,
           "peak_date": "2016-04-14",
           "trough_date": "2016-05-18",
-          "peak_close": 6401.86,
+          "peak_close": 6401.85,
           "trough_close": 5631.19,
           "drawdown_pct": -12.04,
           "days_peak_to_trough": 23,
@@ -6000,7 +6000,7 @@
           "trough_i": 3649,
           "peak_date": "2024-11-11",
           "trough_date": "2025-01-10",
-          "peak_close": 6330.62,
+          "peak_close": 6330.61,
           "trough_close": 5369.28,
           "drawdown_pct": -15.19,
           "days_peak_to_trough": 43,
@@ -6025,7 +6025,7 @@
           "peak_date": "2026-02-27",
           "trough_date": "2026-03-23",
           "peak_close": 8658.45,
-          "trough_close": 7440.75,
+          "trough_close": 7440.74,
           "drawdown_pct": -14.06,
           "days_peak_to_trough": 16,
           "pos60_at_peak": 99.3,
@@ -6037,7 +6037,7 @@
           "peak_date": "2026-05-13",
           "trough_date": "2026-07-30",
           "peak_close": 8918.24,
-          "trough_close": 7309.58,
+          "trough_close": 7309.57,
           "drawdown_pct": -18.04,
           "days_peak_to_trough": 55,
           "pos60_at_peak": 99.5,
@@ -9099,24 +9099,24 @@
       },
       "baseline": {
         "全样本": {
-          "days": 461,
+          "days": 462,
           "avg_r10": 0.38,
-          "win_r10": 57.0
+          "win_r10": 57.1
         },
         "仅底部区域": {
           "days": 80,
-          "avg_r10": -0.63,
-          "win_r10": 48.6
+          "avg_r10": -0.56,
+          "win_r10": 49.3
         }
       },
       "current": {
-        "date": "2026-11-27",
-        "close": 6313.63,
-        "pos60": 23.3,
-        "top_score": 68,
-        "below_ma20_days": 12,
-        "rsi6": 58.0,
-        "macd_hist": -1.59,
+        "date": "2026-11-30",
+        "close": 6572.73,
+        "pos60": 35.7,
+        "top_score": 42,
+        "below_ma20_days": 0,
+        "rsi6": 68.4,
+        "macd_hist": 72.07,
         "buy_signals_last_5d": []
       }
     },
@@ -9285,8 +9285,8 @@
           "trough_i": 1546,
           "peak_date": "2016-04-15",
           "trough_date": "2016-05-18",
-          "peak_close": 8841.1,
-          "trough_close": 7711.96,
+          "peak_close": 8841.09,
+          "trough_close": 7711.95,
           "drawdown_pct": -12.77,
           "days_peak_to_trough": 22,
           "pos60_at_peak": 98.6,
@@ -9298,7 +9298,7 @@
           "peak_date": "2016-11-22",
           "trough_date": "2017-01-16",
           "peak_close": 9244.21,
-          "trough_close": 7931.96,
+          "trough_close": 7931.95,
           "drawdown_pct": -14.2,
           "days_peak_to_trough": 38,
           "pos60_at_peak": 100.0,
@@ -9453,7 +9453,7 @@
           "trough_i": 3585,
           "peak_date": "2024-10-08",
           "trough_date": "2024-10-11",
-          "peak_close": 6201.99,
+          "peak_close": 6201.98,
           "trough_close": 5416.76,
           "drawdown_pct": -12.66,
           "days_peak_to_trough": 3,
@@ -12383,24 +12383,24 @@
       },
       "baseline": {
         "全样本": {
-          "days": 461,
+          "days": 462,
           "avg_r10": 0.21,
-          "win_r10": 57.4
+          "win_r10": 57.5
         },
         "仅底部区域": {
           "days": 69,
-          "avg_r10": 0.15,
-          "win_r10": 57.6
+          "avg_r10": 0.18,
+          "win_r10": 58.3
         }
       },
       "current": {
-        "date": "2026-11-27",
-        "close": 5982.91,
-        "pos60": 22.0,
-        "top_score": 68,
-        "below_ma20_days": 12,
-        "rsi6": 54.0,
-        "macd_hist": -41.97,
+        "date": "2026-11-30",
+        "close": 6265.01,
+        "pos60": 33.8,
+        "top_score": 42,
+        "below_ma20_days": 0,
+        "rsi6": 65.0,
+        "macd_hist": 42.29,
         "buy_signals_last_5d": []
       }
     },
@@ -12510,8 +12510,8 @@
           "peak_date": "2015-11-25",
           "trough_date": "2016-02-29",
           "peak_close": 2897.57,
-          "trough_close": 1880.15,
-          "drawdown_pct": -35.11,
+          "trough_close": 1880.66,
+          "drawdown_pct": -35.1,
           "days_peak_to_trough": 62,
           "pos60_at_peak": 99.2,
           "rsi6_at_peak": 72.2
@@ -12939,7 +12939,7 @@
                 "drawdown_at_alert": -39.04,
                 "best_alert_date": "2024-09-05",
                 "best_lead_days": 16,
-                "best_drawdown_at_alert": -38.65,
+                "best_drawdown_at_alert": -38.64,
                 "escape_alert": null,
                 "escape_lead": null,
                 "final_drawdown": -21.02
@@ -13978,7 +13978,7 @@
                 "best_drawdown_at_alert": -2.81,
                 "escape_alert": "2015-11-24",
                 "escape_lead": 1,
-                "final_drawdown": -35.11
+                "final_drawdown": -35.1
               },
               {
                 "peak_date": "2017-10-13",
@@ -14186,7 +14186,7 @@
                 "best_drawdown_at_alert": -3.21,
                 "escape_alert": null,
                 "escape_lead": null,
-                "final_drawdown": -35.11
+                "final_drawdown": -35.1
               },
               {
                 "peak_date": "2017-10-13",
@@ -14408,7 +14408,7 @@
                 "best_drawdown_at_alert": -3.21,
                 "escape_alert": null,
                 "escape_lead": null,
-                "final_drawdown": -35.11
+                "final_drawdown": -35.1
               },
               {
                 "peak_date": "2017-10-13",
@@ -14504,10 +14504,10 @@
             "count": 4,
             "sample": "2025-01-01~2030-12-31",
             "r5": {
-              "n": 3,
-              "avg": 0.04,
-              "median": -0.28,
-              "win_pct": 33.3,
+              "n": 4,
+              "avg": 2.9,
+              "median": 1.18,
+              "win_pct": 50.0,
               "worst": -2.24
             },
             "r10": {
@@ -14752,10 +14752,10 @@
             "count": 6,
             "sample": "2025-01-01~2030-12-31",
             "r5": {
-              "n": 5,
-              "avg": -1.12,
-              "median": -0.28,
-              "win_pct": 40.0,
+              "n": 6,
+              "avg": 0.98,
+              "median": 0.88,
+              "win_pct": 50.0,
               "worst": -7.78
             },
             "r10": {
@@ -15135,7 +15135,7 @@
             },
             "r10": {
               "n": 28,
-              "avg": -0.94,
+              "avg": -0.93,
               "median": 1.02,
               "win_pct": 57.1,
               "worst": -26.24
@@ -15253,27 +15253,25 @@
       },
       "baseline": {
         "全样本": {
-          "days": 461,
-          "avg_r10": 0.47,
-          "win_r10": 56.3
+          "days": 462,
+          "avg_r10": 0.49,
+          "win_r10": 56.4
         },
         "仅底部区域": {
           "days": 96,
-          "avg_r10": -2.41,
-          "win_r10": 36.0
+          "avg_r10": -2.27,
+          "win_r10": 36.8
         }
       },
       "current": {
-        "date": "2026-11-27",
-        "close": 2443.96,
-        "pos60": 21.1,
-        "top_score": 50,
+        "date": "2026-11-30",
+        "close": 2542.18,
+        "pos60": 29.4,
+        "top_score": 30,
         "below_ma20_days": 0,
-        "rsi6": 64.9,
-        "macd_hist": 37.5,
+        "rsi6": 71.6,
+        "macd_hist": 72.6,
         "buy_signals_last_5d": [
-          "B1_底部区+MACD金叉",
-          "B4_底部区+金叉且站上MA5",
           "B6_底部区+站回MA20",
           "B11_底部区+MACD金叉持续3日"
         ]
@@ -15324,11 +15322,11 @@
           "trough_i": 428,
           "peak_date": "2021-07-08",
           "trough_date": "2021-10-12",
-          "peak_close": 1610.77,
+          "peak_close": 1610.78,
           "trough_close": 1319.39,
           "drawdown_pct": -18.09,
           "days_peak_to_trough": 61,
-          "pos60_at_peak": 98.4,
+          "pos60_at_peak": 99.2,
           "rsi6_at_peak": 67.1
         },
         {
@@ -15340,7 +15338,7 @@
           "trough_close": 868.07,
           "drawdown_pct": -41.35,
           "days_peak_to_trough": 103,
-          "pos60_at_peak": 61.1,
+          "pos60_at_peak": 61.2,
           "rsi6_at_peak": 78.4
         },
         {
@@ -15352,7 +15350,7 @@
           "trough_close": 892.74,
           "drawdown_pct": -23.9,
           "days_peak_to_trough": 37,
-          "pos60_at_peak": 98.5,
+          "pos60_at_peak": 99.9,
           "rsi6_at_peak": 79.0
         },
         {
@@ -15364,7 +15362,7 @@
           "trough_close": 860.39,
           "drawdown_pct": -26.14,
           "days_peak_to_trough": 105,
-          "pos60_at_peak": 96.7,
+          "pos60_at_peak": 98.3,
           "rsi6_at_peak": 70.8
         },
         {
@@ -15376,7 +15374,7 @@
           "trough_close": 673.41,
           "drawdown_pct": -25.54,
           "days_peak_to_trough": 57,
-          "pos60_at_peak": 59.4,
+          "pos60_at_peak": 60.0,
           "rsi6_at_peak": 71.5
         },
         {
@@ -15388,7 +15386,7 @@
           "trough_close": 643.04,
           "drawdown_pct": -22.09,
           "days_peak_to_trough": 127,
-          "pos60_at_peak": 84.9,
+          "pos60_at_peak": 85.3,
           "rsi6_at_peak": 67.7
         },
         {
@@ -15400,7 +15398,7 @@
           "trough_close": 924.17,
           "drawdown_pct": -17.98,
           "days_peak_to_trough": 27,
-          "pos60_at_peak": 98.6,
+          "pos60_at_peak": 99.0,
           "rsi6_at_peak": 83.6
         },
         {
@@ -15903,10 +15901,10 @@
             "avg_lead_days": 19,
             "median_lead_days": 20.0,
             "avg_drawdown_at_alert": -8.32,
-            "alert_events": 66,
+            "alert_events": 64,
             "true_alerts": 3,
-            "false_alerts": 63,
-            "precision": 0.045,
+            "false_alerts": 61,
+            "precision": 0.047,
             "hits": [
               {
                 "peak_date": "2021-01-25",
@@ -15925,9 +15923,9 @@
                 "alert_date": "2021-06-16",
                 "lead_days": 16,
                 "drawdown_at_alert": -12.68,
-                "best_alert_date": "2021-06-16",
-                "best_lead_days": 16,
-                "best_drawdown_at_alert": -12.68,
+                "best_alert_date": "2021-06-17",
+                "best_lead_days": 15,
+                "best_drawdown_at_alert": -8.52,
                 "escape_alert": null,
                 "escape_lead": null,
                 "final_drawdown": -18.09
@@ -16127,7 +16125,7 @@
               "2020-09-25",
               "2020-10-27",
               "2020-11-12",
-              "2020-12-10",
+              "2020-12-09",
               "2020-12-18",
               "2020-12-24"
             ]
@@ -16560,10 +16558,10 @@
             "avg_lead_days": 12.8,
             "median_lead_days": 14.0,
             "avg_drawdown_at_alert": -9.84,
-            "alert_events": 14,
+            "alert_events": 15,
             "true_alerts": 5,
-            "false_alerts": 9,
-            "precision": 0.357,
+            "false_alerts": 10,
+            "precision": 0.333,
             "hits": [
               {
                 "peak_date": "2020-07-13",
@@ -16582,9 +16580,9 @@
                 "alert_date": "2021-06-17",
                 "lead_days": 15,
                 "drawdown_at_alert": -8.52,
-                "best_alert_date": "2021-06-21",
-                "best_lead_days": 13,
-                "best_drawdown_at_alert": -5.13,
+                "best_alert_date": "2021-06-23",
+                "best_lead_days": 11,
+                "best_drawdown_at_alert": -4.75,
                 "escape_alert": null,
                 "escape_lead": null,
                 "final_drawdown": -18.09
@@ -16630,7 +16628,8 @@
               "2021-07-12",
               "2022-08-11",
               "2023-04-20",
-              "2024-11-11"
+              "2024-11-11",
+              "2024-11-13"
             ]
           }
         },
@@ -16647,11 +16646,11 @@
             "escape_hit": 3,
             "escape_rate": 0.6,
             "escape_dates": [
-              "2025-02-21",
+              "2025-02-24",
               "2025-09-30",
               "2026-01-12"
             ],
-            "avg_escape_lead_days": 5,
+            "avg_escape_lead_days": 4.7,
             "avg_lead_days": 8.2,
             "median_lead_days": 8.0,
             "avg_drawdown_at_alert": -7.05,
@@ -16665,11 +16664,11 @@
                 "alert_date": "2025-02-21",
                 "lead_days": 3,
                 "drawdown_at_alert": -2.84,
-                "best_alert_date": "2025-02-21",
-                "best_lead_days": 3,
-                "best_drawdown_at_alert": -2.84,
-                "escape_alert": "2025-02-21",
-                "escape_lead": 3,
+                "best_alert_date": "2025-02-24",
+                "best_lead_days": 2,
+                "best_drawdown_at_alert": -2.38,
+                "escape_alert": "2025-02-24",
+                "escape_lead": 2,
                 "final_drawdown": -17.98
               },
               {
@@ -16745,10 +16744,10 @@
             "avg_lead_days": 11.6,
             "median_lead_days": 13,
             "avg_drawdown_at_alert": -9.86,
-            "alert_events": 19,
-            "true_alerts": 13,
+            "alert_events": 20,
+            "true_alerts": 14,
             "false_alerts": 6,
-            "precision": 0.684,
+            "precision": 0.7,
             "hits": [
               {
                 "peak_date": "2020-01-22",
@@ -16904,9 +16903,9 @@
               "2022-08-09"
             ],
             "avg_escape_lead_days": 2,
-            "avg_lead_days": 12.5,
+            "avg_lead_days": 12.8,
             "median_lead_days": 13.5,
-            "avg_drawdown_at_alert": -9.65,
+            "avg_drawdown_at_alert": -10.19,
             "alert_events": 9,
             "true_alerts": 4,
             "false_alerts": 5,
@@ -16950,9 +16949,9 @@
               },
               {
                 "peak_date": "2023-04-20",
-                "alert_date": "2023-03-23",
-                "lead_days": 19,
-                "drawdown_at_alert": -9.1,
+                "alert_date": "2023-03-22",
+                "lead_days": 20,
+                "drawdown_at_alert": -11.24,
                 "best_alert_date": "2023-03-24",
                 "best_lead_days": 18,
                 "best_drawdown_at_alert": -8.92,
@@ -16993,7 +16992,7 @@
             },
             "r10": {
               "n": 3,
-              "avg": -6.16,
+              "avg": -6.15,
               "median": -7.34,
               "win_pct": 0.0,
               "worst": -9.89
@@ -17043,7 +17042,7 @@
               "avg": 2.82,
               "median": -1.65,
               "win_pct": 45.5,
-              "worst": -17.81
+              "worst": -17.8
             }
           },
           "timing_is": {
@@ -17110,7 +17109,7 @@
               "avg": -1.11,
               "median": -1.98,
               "win_pct": 30.8,
-              "worst": -8.77
+              "worst": -8.76
             },
             "r20": {
               "n": 13,
@@ -17151,7 +17150,7 @@
               "avg": -2.18,
               "median": -1.36,
               "win_pct": 40.0,
-              "worst": -13.72
+              "worst": -13.73
             },
             "r10": {
               "n": 5,
@@ -17177,34 +17176,34 @@
           },
           "oos": {
             "signal": "B3_底部区+KDJ低位金叉",
-            "count": 26,
+            "count": 28,
             "sample": "2014-01-01~2024-12-31",
             "r5": {
-              "n": 26,
-              "avg": -0.33,
-              "median": 0.02,
-              "win_pct": 50.0,
+              "n": 28,
+              "avg": -0.37,
+              "median": -0.38,
+              "win_pct": 46.4,
               "worst": -11.98
             },
             "r10": {
-              "n": 26,
-              "avg": 2.37,
-              "median": 0.08,
-              "win_pct": 53.8,
+              "n": 28,
+              "avg": 1.89,
+              "median": -0.32,
+              "win_pct": 50.0,
               "worst": -10.19
             },
             "r20": {
-              "n": 26,
-              "avg": 5.31,
+              "n": 28,
+              "avg": 4.86,
               "median": -0.21,
               "win_pct": 50.0,
               "worst": -10.7
             },
             "r40": {
-              "n": 26,
-              "avg": 5.37,
-              "median": 0.23,
-              "win_pct": 53.8,
+              "n": 28,
+              "avg": 6.6,
+              "median": 1.47,
+              "win_pct": 57.1,
               "worst": -20.54
             }
           },
@@ -17291,7 +17290,7 @@
               "avg": 2.78,
               "median": 0.88,
               "win_pct": 50.0,
-              "worst": -17.81
+              "worst": -17.8
             }
           },
           "timing_is": {
@@ -17363,35 +17362,35 @@
           },
           "oos": {
             "signal": "B6_底部区+站回MA20",
-            "count": 11,
+            "count": 12,
             "sample": "2014-01-01~2024-12-31",
             "r5": {
-              "n": 11,
-              "avg": 5.0,
-              "median": 0.68,
-              "win_pct": 63.6,
+              "n": 12,
+              "avg": 4.33,
+              "median": 0.53,
+              "win_pct": 58.3,
               "worst": -3.79
             },
             "r10": {
-              "n": 11,
-              "avg": 2.57,
-              "median": 0.68,
-              "win_pct": 63.6,
+              "n": 12,
+              "avg": 1.82,
+              "median": 0.65,
+              "win_pct": 58.3,
               "worst": -8.24
             },
             "r20": {
-              "n": 11,
-              "avg": 6.27,
-              "median": 3.99,
-              "win_pct": 63.6,
-              "worst": -7.07
+              "n": 12,
+              "avg": 4.85,
+              "median": 2.34,
+              "win_pct": 58.3,
+              "worst": -10.8
             },
             "r40": {
-              "n": 11,
-              "avg": 5.71,
-              "median": 5.32,
-              "win_pct": 63.6,
-              "worst": -23.48
+              "n": 12,
+              "avg": 2.73,
+              "median": 4.36,
+              "win_pct": 58.3,
+              "worst": -30.04
             }
           },
           "timing_is": {
@@ -17577,7 +17576,7 @@
             },
             "r10": {
               "n": 3,
-              "avg": -6.16,
+              "avg": -6.15,
               "median": -7.34,
               "win_pct": 0.0,
               "worst": -9.89
@@ -17680,35 +17679,35 @@
           },
           "oos": {
             "signal": "B10_底部区+连续2日站上MA20",
-            "count": 19,
+            "count": 20,
             "sample": "2014-01-01~2024-12-31",
             "r5": {
-              "n": 19,
-              "avg": 3.86,
-              "median": 1.73,
-              "win_pct": 57.9,
-              "worst": -8.18
+              "n": 20,
+              "avg": 3.25,
+              "median": 0.99,
+              "win_pct": 55.0,
+              "worst": -8.23
             },
             "r10": {
-              "n": 19,
-              "avg": 4.04,
-              "median": 3.18,
-              "win_pct": 73.7,
-              "worst": -8.52
+              "n": 20,
+              "avg": 3.25,
+              "median": 3.02,
+              "win_pct": 70.0,
+              "worst": -11.75
             },
             "r20": {
-              "n": 19,
-              "avg": 7.57,
-              "median": 5.6,
-              "win_pct": 73.7,
-              "worst": -9.57
+              "n": 20,
+              "avg": 6.55,
+              "median": 5.08,
+              "win_pct": 70.0,
+              "worst": -12.84
             },
             "r40": {
-              "n": 19,
-              "avg": 8.95,
-              "median": 4.66,
-              "win_pct": 68.4,
-              "worst": -23.01
+              "n": 20,
+              "avg": 7.15,
+              "median": 4.2,
+              "win_pct": 65.0,
+              "worst": -27.11
             }
           },
           "timing_is": {
@@ -17761,34 +17760,34 @@
           },
           "oos": {
             "signal": "B11_底部区+MACD金叉持续3日",
-            "count": 11,
+            "count": 12,
             "sample": "2014-01-01~2024-12-31",
             "r5": {
-              "n": 11,
-              "avg": -0.08,
-              "median": -0.85,
-              "win_pct": 36.4,
+              "n": 12,
+              "avg": -0.15,
+              "median": -0.9,
+              "win_pct": 33.3,
               "worst": -6.34
             },
             "r10": {
-              "n": 11,
-              "avg": -2.23,
-              "median": -3.96,
-              "win_pct": 36.4,
+              "n": 12,
+              "avg": -2.1,
+              "median": -2.5,
+              "win_pct": 33.3,
               "worst": -10.21
             },
             "r20": {
-              "n": 11,
-              "avg": -1.07,
-              "median": -0.91,
-              "win_pct": 45.5,
+              "n": 12,
+              "avg": -1.74,
+              "median": -1.94,
+              "win_pct": 41.7,
               "worst": -17.66
             },
             "r40": {
-              "n": 11,
-              "avg": -1.3,
-              "median": -4.28,
-              "win_pct": 36.4,
+              "n": 12,
+              "avg": -2.09,
+              "median": -4.43,
+              "win_pct": 33.3,
               "worst": -19.11
             }
           },
@@ -17809,24 +17808,24 @@
       },
       "baseline": {
         "全样本": {
-          "days": 461,
-          "avg_r10": 0.86,
-          "win_r10": 51.7
+          "days": 462,
+          "avg_r10": 0.9,
+          "win_r10": 51.8
         },
         "仅底部区域": {
           "days": 113,
-          "avg_r10": 0.08,
-          "win_r10": 52.9
+          "avg_r10": 0.24,
+          "win_r10": 53.3
         }
       },
       "current": {
-        "date": "2026-11-27",
-        "close": 1346.25,
-        "pos60": 36.9,
-        "top_score": 50,
+        "date": "2026-11-30",
+        "close": 1422.0,
+        "pos60": 50.3,
+        "top_score": 10,
         "below_ma20_days": 0,
-        "rsi6": 68.4,
-        "macd_hist": 23.64,
+        "rsi6": 75.3,
+        "macd_hist": 44.7,
         "buy_signals_last_5d": [
           "B6_底部区+站回MA20"
         ]
