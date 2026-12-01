@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:29:09+00:00",
+  "generated_at": "2026-12-01T11:00:57+00:00",
   "mode": "intraday",
   "overall_status": "ok",
   "checks": {
@@ -393,7 +393,7 @@
       "last_date": "2026-12-01"
     }
   },
-  "ssl_compat_used": false,
+  "ssl_compat_used": true,
   "notes": [
     "数据截止 2026-12-01，页面显示的不是实时行情。"
   ]
