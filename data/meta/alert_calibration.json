@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:19:15+00:00",
+  "generated_at": "2026-12-02T08:11:57+00:00",
   "purpose": "把逃顶预警窗口校准到约一周（5—10 个交易日），并保留 20 日对照",
   "windows": [
     5,
@@ -6182,7 +6182,7 @@
                   "peak_date": "2019-04-19",
                   "alert_date": "2019-04-16",
                   "lead_days": 3,
-                  "price_ratio": 0.9915,
+                  "price_ratio": 0.9916,
                   "effective": true,
                   "final_drawdown": -13.49
                 },
