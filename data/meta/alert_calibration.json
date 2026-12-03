@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:11:57+00:00",
+  "generated_at": "2026-12-03T08:16:55+00:00",
   "purpose": "把逃顶预警窗口校准到约一周（5—10 个交易日），并保留 20 日对照",
   "windows": [
     5,
@@ -6182,7 +6182,7 @@
                   "peak_date": "2019-04-19",
                   "alert_date": "2019-04-16",
                   "lead_days": 3,
-                  "price_ratio": 0.9916,
+                  "price_ratio": 0.9915,
                   "effective": true,
                   "final_drawdown": -13.49
                 },
@@ -18156,7 +18156,7 @@
                   "lead_days": 1,
                   "price_ratio": 0.9719,
                   "effective": true,
-                  "final_drawdown": -35.1
+                  "final_drawdown": -35.11
                 },
                 {
                   "peak_date": "2017-10-13",
@@ -18254,7 +18254,7 @@
                   "lead_days": 10,
                   "price_ratio": 0.9679,
                   "effective": false,
-                  "final_drawdown": -35.1
+                  "final_drawdown": -35.11
                 },
                 {
                   "peak_date": "2017-10-13",
@@ -18360,7 +18360,7 @@
                   "lead_days": 12,
                   "price_ratio": 0.9403,
                   "effective": false,
-                  "final_drawdown": -35.1
+                  "final_drawdown": -35.11
                 },
                 {
                   "peak_date": "2017-10-13",
@@ -18673,7 +18673,7 @@
                   "lead_days": 10,
                   "price_ratio": 0.9679,
                   "effective": false,
-                  "final_drawdown": -35.1
+                  "final_drawdown": -35.11
                 },
                 {
                   "peak_date": "2017-10-13",
@@ -18763,7 +18763,7 @@
                   "lead_days": 12,
                   "price_ratio": 0.9403,
                   "effective": false,
-                  "final_drawdown": -35.1
+                  "final_drawdown": -35.11
                 },
                 {
                   "peak_date": "2017-10-13",
@@ -19007,7 +19007,7 @@
                   "lead_days": 0,
                   "price_ratio": 1.0,
                   "effective": true,
-                  "final_drawdown": -35.1
+                  "final_drawdown": -35.11
                 },
                 {
                   "peak_date": "2017-10-13",
@@ -19077,7 +19077,7 @@
                   "lead_days": 10,
                   "price_ratio": 0.9679,
                   "effective": false,
-                  "final_drawdown": -35.1
+                  "final_drawdown": -35.11
                 },
                 {
                   "peak_date": "2017-10-13",
@@ -19154,7 +19154,7 @@
                   "lead_days": 13,
                   "price_ratio": 0.9185,
                   "effective": false,
-                  "final_drawdown": -35.1
+                  "final_drawdown": -35.11
                 },
                 {
                   "peak_date": "2017-10-13",
@@ -20229,8 +20229,8 @@
               "2020-09-25",
               "2020-10-27",
               "2020-11-12",
-              "2020-12-09",
-              "2020-12-17",
+              "2020-12-10",
+              "2020-12-18",
               "2021-02-01",
               "2021-02-23",
               "2021-03-03",
@@ -20274,7 +20274,7 @@
               "2023-04-24",
               "2023-05-05",
               "2023-05-25",
-              "2023-06-06",
+              "2023-06-08",
               "2023-06-27",
               "2023-07-05",
               "2023-07-13",
@@ -20514,7 +20514,7 @@
               "2021-03-02",
               "2021-03-10",
               "2021-03-19",
-              "2021-05-10",
+              "2021-05-11",
               "2021-09-01",
               "2021-09-22",
               "2021-10-11",
@@ -20534,13 +20534,13 @@
               "2023-05-25",
               "2023-06-27",
               "2023-08-10",
-              "2023-08-23",
+              "2023-08-25",
               "2023-09-18",
               "2023-12-18",
               "2024-01-05",
-              "2024-01-17",
-              "2024-01-25",
-              "2024-02-02",
+              "2024-01-18",
+              "2024-01-26",
+              "2024-02-05",
               "2024-04-17",
               "2024-06-27",
               "2024-08-09",
@@ -21701,11 +21701,10 @@
           },
           "oos_alert_stats": {
             "alerts": 12,
-            "true_alerts": 8,
-            "false_alerts": 4,
-            "precision": 0.667,
+            "true_alerts": 9,
+            "false_alerts": 3,
+            "precision": 0.75,
             "false_dates": [
-              "2020-07-14",
               "2021-05-25",
               "2024-09-30",
               "2024-11-11"
@@ -21915,9 +21914,9 @@
               "recall": 0.444,
               "effective": 1,
               "effective_rate": 0.111,
-              "avg_lead": 12.8,
+              "avg_lead": 12.5,
               "median_lead": 13.5,
-              "avg_price_ratio": 0.8981,
+              "avg_price_ratio": 0.9034,
               "detail": [
                 {
                   "peak_date": "2020-07-13",
@@ -21945,9 +21944,9 @@
                 },
                 {
                   "peak_date": "2023-04-20",
-                  "alert_date": "2023-03-22",
-                  "lead_days": 20,
-                  "price_ratio": 0.8876,
+                  "alert_date": "2023-03-23",
+                  "lead_days": 19,
+                  "price_ratio": 0.909,
                   "effective": false,
                   "final_drawdown": -26.14
                 }

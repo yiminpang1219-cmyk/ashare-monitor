@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T10:56:16+00:00",
-  "mode": "intraday",
+  "generated_at": "2026-12-03T08:16:22+00:00",
+  "mode": "full",
   "overall_status": "ok",
   "checks": {
     "quote_sources": {
@@ -17,58 +17,131 @@
         "detail": "返回 6 个指数"
       }
     },
-    "history_sources": {},
+    "history_sources": {
+      "000001": [
+        {
+          "source": "eastmoney_history",
+          "status": "ok",
+          "rows": 4108,
+          "elapsed_sec": 2.8,
+          "meta": {
+            "name": "上证指数",
+            "dktotal": 8777
+          }
+        }
+      ],
+      "000300": [
+        {
+          "source": "eastmoney_history",
+          "status": "ok",
+          "rows": 4108,
+          "elapsed_sec": 1.94,
+          "meta": {
+            "name": "沪深300",
+            "dktotal": 5323
+          }
+        }
+      ],
+      "000905": [
+        {
+          "source": "eastmoney_history",
+          "status": "ok",
+          "rows": 4108,
+          "elapsed_sec": 2.0,
+          "meta": {
+            "name": "中证500",
+            "dktotal": 5323
+          }
+        }
+      ],
+      "000852": [
+        {
+          "source": "eastmoney_history",
+          "status": "ok",
+          "rows": 4108,
+          "elapsed_sec": 4.45,
+          "meta": {
+            "name": "中证1000",
+            "dktotal": 5323
+          }
+        }
+      ],
+      "399006": [
+        {
+          "source": "eastmoney_history",
+          "status": "ok",
+          "rows": 4009,
+          "elapsed_sec": 2.69,
+          "meta": {
+            "name": "创业板指",
+            "dktotal": 4009
+          }
+        }
+      ],
+      "000688": [
+        {
+          "source": "eastmoney_history",
+          "status": "ok",
+          "rows": 1678,
+          "elapsed_sec": 2.21,
+          "meta": {
+            "name": "科创50",
+            "dktotal": 1678
+          }
+        }
+      ]
+    },
     "quote_consistency": {
       "000001": {
         "prices": {
-          "eastmoney_quote": 3667.76,
-          "tencent_quote": 3667.76,
-          "sina_quote": 3667.7551
+          "eastmoney_quote": 3664.02,
+          "tencent_quote": 3664.02,
+          "sina_quote": 3664.0214
         },
-        "spread_pct": 0.0001,
+        "spread_pct": 0.0,
         "sources_count": 3
       },
       "000300": {
         "prices": {
-          "eastmoney_quote": 4076.09,
-          "tencent_quote": 4076.09,
-          "sina_quote": 4076.0921
+          "eastmoney_quote": 4059.93,
+          "tencent_quote": 4059.93,
+          "sina_quote": 4059.9323
         },
         "spread_pct": 0.0001,
         "sources_count": 3
       },
       "000905": {
         "prices": {
-          "eastmoney_quote": 6572.84,
-          "tencent_quote": 6572.84,
-          "sina_quote": 6572.8393
+          "eastmoney_quote": 6594.31,
+          "tencent_quote": 6594.31,
+          "sina_quote": 6594.3071
         },
         "spread_pct": 0.0,
         "sources_count": 3
       },
       "000852": {
         "prices": {
-          "eastmoney_quote": 6281.69,
-          "tencent_quote": 6281.69,
-          "sina_quote": 6281.685
+          "eastmoney_quote": 6315.79,
+          "tencent_quote": 6315.79,
+          "sina_quote": 6315.7909
         },
-        "spread_pct": 0.0001,
+        "spread_pct": 0.0,
         "sources_count": 3
       },
       "399006": {
         "prices": {
-          "eastmoney_quote": 2484.3,
-          "tencent_quote": 2484.3,
-          "sina_quote": 2484.3
+          "eastmoney_quote": 2464.51,
+          "tencent_quote": 2464.51,
+          "sina_quote": 2464.51
         },
         "spread_pct": 0.0,
         "sources_count": 3
       },
       "000688": {
         "prices": {
-          "eastmoney_quote": 1397.74,
-          "tencent_quote": 1397.74,
-          "sina_quote": 1397.7426
+          "eastmoney_quote": 1383.2,
+          "tencent_quote": 1383.2,
+          "sina_quote": 1383.2032
         },
         "spread_pct": 0.0002,
         "sources_count": 3
@@ -77,11 +150,17 @@
   },
   "indices": {
     "000001": {
-      "history_source": "sina_history+tencent_amount",
+      "history_source": "eastmoney_history",
       "history_attempts": [
         {
-          "source": "intraday",
-          "status": "reuse_local_history"
+          "source": "eastmoney_history",
+          "status": "ok",
+          "rows": 4108,
+          "elapsed_sec": 2.8,
+          "meta": {
+            "name": "上证指数",
+            "dktotal": 8777
+          }
         }
       ],
       "quality": {
@@ -89,51 +168,57 @@
         "errors": [],
         "warnings": [],
         "stats": {
-          "rows": 4107,
+          "rows": 4108,
           "first_date": "2010-01-04",
-          "last_date": "2026-12-02",
+          "last_date": "2026-12-03",
           "amount_coverage": 1.0,
-          "pct_checked": 1106,
+          "pct_checked": 4107,
           "extreme_days": 0
         }
       },
       "cross_validation": {
         "ok": true,
-        "base_date": "2026-12-02",
-        "base_close": 3667.755,
+        "base_date": "2026-12-03",
+        "base_close": 3664.02,
         "checks": [
           {
             "source": "eastmoney_quote",
             "status": "match",
-            "price": 3667.76,
-            "diff_pct": 0.0001,
-            "timestamp": 1796199117
+            "price": 3664.02,
+            "diff_pct": 0.0,
+            "timestamp": 1796285517
           },
           {
             "source": "tencent_quote",
             "status": "match",
-            "price": 3667.76,
-            "diff_pct": 0.0001,
-            "timestamp": "2026-12-02 16:14:27"
+            "price": 3664.02,
+            "diff_pct": 0.0,
+            "timestamp": "2026-12-03 16:14:27"
           },
           {
             "source": "sina_quote",
             "status": "match",
-            "price": 3667.7551,
+            "price": 3664.0214,
             "diff_pct": 0.0,
             "timestamp": null
           }
         ],
         "note": "至少两个独立来源与历史收盘价一致"
       },
-      "last_date": "2026-12-02"
+      "last_date": "2026-12-03"
     },
     "000300": {
-      "history_source": "sina_history+tencent_amount",
+      "history_source": "eastmoney_history",
       "history_attempts": [
         {
-          "source": "intraday",
-          "status": "reuse_local_history"
+          "source": "eastmoney_history",
+          "status": "ok",
+          "rows": 4108,
+          "elapsed_sec": 1.94,
+          "meta": {
+            "name": "沪深300",
+            "dktotal": 5323
+          }
         }
       ],
       "quality": {
@@ -141,51 +226,57 @@
         "errors": [],
         "warnings": [],
         "stats": {
-          "rows": 4107,
+          "rows": 4108,
           "first_date": "2010-01-04",
-          "last_date": "2026-12-02",
+          "last_date": "2026-12-03",
           "amount_coverage": 1.0,
-          "pct_checked": 1106,
+          "pct_checked": 4107,
           "extreme_days": 0
         }
       },
       "cross_validation": {
         "ok": true,
-        "base_date": "2026-12-02",
-        "base_close": 4076.092,
+        "base_date": "2026-12-03",
+        "base_close": 4059.93,
         "checks": [
           {
             "source": "eastmoney_quote",
             "status": "match",
-            "price": 4076.09,
-            "diff_pct": -0.0,
-            "timestamp": 1796199099
+            "price": 4059.93,
+            "diff_pct": 0.0,
+            "timestamp": 1796285499
           },
           {
             "source": "tencent_quote",
             "status": "match",
-            "price": 4076.09,
-            "diff_pct": -0.0,
-            "timestamp": "2026-12-02 16:14:09"
+            "price": 4059.93,
+            "diff_pct": 0.0,
+            "timestamp": "2026-12-03 16:14:09"
           },
           {
             "source": "sina_quote",
             "status": "match",
-            "price": 4076.0921,
-            "diff_pct": 0.0,
+            "price": 4059.9323,
+            "diff_pct": 0.0001,
             "timestamp": null
           }
         ],
         "note": "至少两个独立来源与历史收盘价一致"
       },
-      "last_date": "2026-12-02"
+      "last_date": "2026-12-03"
     },
     "000905": {
-      "history_source": "sina_history+tencent_amount",
+      "history_source": "eastmoney_history",
       "history_attempts": [
         {
-          "source": "intraday",
-          "status": "reuse_local_history"
+          "source": "eastmoney_history",
+          "status": "ok",
+          "rows": 4108,
+          "elapsed_sec": 2.0,
+          "meta": {
+            "name": "中证500",
+            "dktotal": 5323
+          }
         }
       ],
       "quality": {
@@ -193,51 +284,57 @@
         "errors": [],
         "warnings": [],
         "stats": {
-          "rows": 4107,
+          "rows": 4108,
           "first_date": "2010-01-04",
-          "last_date": "2026-12-02",
+          "last_date": "2026-12-03",
           "amount_coverage": 1.0,
-          "pct_checked": 1106,
+          "pct_checked": 4107,
           "extreme_days": 0
         }
       },
       "cross_validation": {
         "ok": true,
-        "base_date": "2026-12-02",
-        "base_close": 6572.839,
+        "base_date": "2026-12-03",
+        "base_close": 6594.31,
         "checks": [
           {
             "source": "eastmoney_quote",
             "status": "match",
-            "price": 6572.84,
+            "price": 6594.31,
             "diff_pct": 0.0,
-            "timestamp": 1796199099
+            "timestamp": 1796285499
           },
           {
             "source": "tencent_quote",
             "status": "match",
-            "price": 6572.84,
+            "price": 6594.31,
             "diff_pct": 0.0,
-            "timestamp": "2026-12-02 16:14:09"
+            "timestamp": "2026-12-03 16:14:09"
           },
           {
             "source": "sina_quote",
             "status": "match",
-            "price": 6572.8393,
-            "diff_pct": 0.0,
+            "price": 6594.3071,
+            "diff_pct": -0.0,
             "timestamp": null
           }
         ],
         "note": "至少两个独立来源与历史收盘价一致"
       },
-      "last_date": "2026-12-02"
+      "last_date": "2026-12-03"
     },
     "000852": {
-      "history_source": "sina_history+tencent_amount",
+      "history_source": "eastmoney_history",
       "history_attempts": [
         {
-          "source": "intraday",
-          "status": "reuse_local_history"
+          "source": "eastmoney_history",
+          "status": "ok",
+          "rows": 4108,
+          "elapsed_sec": 4.45,
+          "meta": {
+            "name": "中证1000",
+            "dktotal": 5323
+          }
         }
       ],
       "quality": {
@@ -245,51 +342,57 @@
         "errors": [],
         "warnings": [],
         "stats": {
-          "rows": 4107,
+          "rows": 4108,
           "first_date": "2010-01-04",
-          "last_date": "2026-12-02",
+          "last_date": "2026-12-03",
           "amount_coverage": 1.0,
-          "pct_checked": 1157,
+          "pct_checked": 4107,
           "extreme_days": 0
         }
       },
       "cross_validation": {
         "ok": true,
-        "base_date": "2026-12-02",
-        "base_close": 6281.685,
+        "base_date": "2026-12-03",
+        "base_close": 6315.79,
         "checks": [
           {
             "source": "eastmoney_quote",
             "status": "match",
-            "price": 6281.69,
-            "diff_pct": 0.0001,
-            "timestamp": 1796199117
+            "price": 6315.79,
+            "diff_pct": 0.0,
+            "timestamp": 1796285517
           },
           {
             "source": "tencent_quote",
             "status": "match",
-            "price": 6281.69,
-            "diff_pct": 0.0001,
-            "timestamp": "2026-12-02 16:14:27"
+            "price": 6315.79,
+            "diff_pct": 0.0,
+            "timestamp": "2026-12-03 16:14:27"
           },
           {
             "source": "sina_quote",
             "status": "match",
-            "price": 6281.685,
+            "price": 6315.7909,
             "diff_pct": 0.0,
             "timestamp": null
           }
         ],
         "note": "至少两个独立来源与历史收盘价一致"
       },
-      "last_date": "2026-12-02"
+      "last_date": "2026-12-03"
     },
     "399006": {
-      "history_source": "sina_history+tencent_amount",
+      "history_source": "eastmoney_history",
       "history_attempts": [
         {
-          "source": "intraday",
-          "status": "reuse_local_history"
+          "source": "eastmoney_history",
+          "status": "ok",
+          "rows": 4009,
+          "elapsed_sec": 2.69,
+          "meta": {
+            "name": "创业板指",
+            "dktotal": 4009
+          }
         }
       ],
       "quality": {
@@ -299,51 +402,57 @@
           "存在极端单日涨跌，已标记待复核（不自动判定为错误）：2024-09-30 +15.36%, 2024-10-08 +17.25%"
         ],
         "stats": {
-          "rows": 4008,
+          "rows": 4009,
           "first_date": "2010-06-01",
-          "last_date": "2026-12-02",
+          "last_date": "2026-12-03",
           "amount_coverage": 1.0,
-          "pct_checked": 1005,
+          "pct_checked": 4008,
           "extreme_days": 2
         }
       },
       "cross_validation": {
         "ok": true,
-        "base_date": "2026-12-02",
-        "base_close": 2484.3,
+        "base_date": "2026-12-03",
+        "base_close": 2464.51,
         "checks": [
           {
             "source": "eastmoney_quote",
             "status": "match",
-            "price": 2484.3,
+            "price": 2464.51,
             "diff_pct": 0.0,
-            "timestamp": 1796199099
+            "timestamp": 1796285490
           },
           {
             "source": "tencent_quote",
             "status": "match",
-            "price": 2484.3,
+            "price": 2464.51,
             "diff_pct": 0.0,
-            "timestamp": "2026-12-02 16:14:48"
+            "timestamp": "2026-12-03 16:14:39"
           },
           {
             "source": "sina_quote",
             "status": "match",
-            "price": 2484.3,
+            "price": 2464.51,
             "diff_pct": 0.0,
             "timestamp": null
           }
         ],
         "note": "至少两个独立来源与历史收盘价一致"
       },
-      "last_date": "2026-12-02"
+      "last_date": "2026-12-03"
     },
     "000688": {
-      "history_source": "sina_history+tencent_amount",
+      "history_source": "eastmoney_history",
       "history_attempts": [
         {
-          "source": "intraday",
-          "status": "reuse_local_history"
+          "source": "eastmoney_history",
+          "status": "ok",
+          "rows": 1678,
+          "elapsed_sec": 2.21,
+          "meta": {
+            "name": "科创50",
+            "dktotal": 1678
+          }
         }
       ],
       "quality": {
@@ -353,48 +462,48 @@
           "存在极端单日涨跌，已标记待复核（不自动判定为错误）：2024-09-30 +17.88%, 2024-10-08 +17.38%, 2026-11-27 +15.07%"
         ],
         "stats": {
-          "rows": 1677,
+          "rows": 1678,
           "first_date": "2019-12-31",
-          "last_date": "2026-12-02",
+          "last_date": "2026-12-03",
           "amount_coverage": 1.0,
-          "pct_checked": 0,
+          "pct_checked": 1677,
           "extreme_days": 3
         }
       },
       "cross_validation": {
         "ok": true,
-        "base_date": "2026-12-02",
-        "base_close": 1397.743,
+        "base_date": "2026-12-03",
+        "base_close": 1383.2,
         "checks": [
           {
             "source": "eastmoney_quote",
             "status": "match",
-            "price": 1397.74,
-            "diff_pct": -0.0002,
-            "timestamp": 1796199099
+            "price": 1383.2,
+            "diff_pct": 0.0,
+            "timestamp": 1796285499
           },
           {
             "source": "tencent_quote",
             "status": "match",
-            "price": 1397.74,
-            "diff_pct": -0.0002,
-            "timestamp": "2026-12-02 16:14:09"
+            "price": 1383.2,
+            "diff_pct": 0.0,
+            "timestamp": "2026-12-03 16:14:09"
           },
           {
             "source": "sina_quote",
             "status": "match",
-            "price": 1397.7426,
-            "diff_pct": -0.0,
+            "price": 1383.2032,
+            "diff_pct": 0.0002,
             "timestamp": null
           }
         ],
         "note": "至少两个独立来源与历史收盘价一致"
       },
-      "last_date": "2026-12-02"
+      "last_date": "2026-12-03"
     }
   },
-  "ssl_compat_used": false,
+  "ssl_compat_used": true,
   "notes": [
-    "数据截止 2026-12-02，页面显示的不是实时行情。"
+    "数据截止 2026-12-03，页面显示的不是实时行情。"
   ]
 }
