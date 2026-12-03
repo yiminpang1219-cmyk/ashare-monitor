@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T08:16:22+00:00",
-  "mode": "full",
+  "generated_at": "2026-12-03T09:36:33+00:00",
+  "mode": "intraday",
   "overall_status": "ok",
   "checks": {
     "quote_sources": {
@@ -17,80 +17,7 @@
         "detail": "返回 6 个指数"
       }
     },
-    "history_sources": {
-      "000001": [
-        {
-          "source": "eastmoney_history",
-          "status": "ok",
-          "rows": 4108,
-          "elapsed_sec": 2.8,
-          "meta": {
-            "name": "上证指数",
-            "dktotal": 8777
-          }
-        }
-      ],
-      "000300": [
-        {
-          "source": "eastmoney_history",
-          "status": "ok",
-          "rows": 4108,
-          "elapsed_sec": 1.94,
-          "meta": {
-            "name": "沪深300",
-            "dktotal": 5323
-          }
-        }
-      ],
-      "000905": [
-        {
-          "source": "eastmoney_history",
-          "status": "ok",
-          "rows": 4108,
-          "elapsed_sec": 2.0,
-          "meta": {
-            "name": "中证500",
-            "dktotal": 5323
-          }
-        }
-      ],
-      "000852": [
-        {
-          "source": "eastmoney_history",
-          "status": "ok",
-          "rows": 4108,
-          "elapsed_sec": 4.45,
-          "meta": {
-            "name": "中证1000",
-            "dktotal": 5323
-          }
-        }
-      ],
-      "399006": [
-        {
-          "source": "eastmoney_history",
-          "status": "ok",
-          "rows": 4009,
-          "elapsed_sec": 2.69,
-          "meta": {
-            "name": "创业板指",
-            "dktotal": 4009
-          }
-        }
-      ],
-      "000688": [
-        {
-          "source": "eastmoney_history",
-          "status": "ok",
-          "rows": 1678,
-          "elapsed_sec": 2.21,
-          "meta": {
-            "name": "科创50",
-            "dktotal": 1678
-          }
-        }
-      ]
-    },
+    "history_sources": {},
     "quote_consistency": {
       "000001": {
         "prices": {
@@ -153,14 +80,8 @@
       "history_source": "eastmoney_history",
       "history_attempts": [
         {
-          "source": "eastmoney_history",
-          "status": "ok",
-          "rows": 4108,
-          "elapsed_sec": 2.8,
-          "meta": {
-            "name": "上证指数",
-            "dktotal": 8777
-          }
+          "source": "intraday",
+          "status": "reuse_local_history"
         }
       ],
       "quality": {
@@ -211,14 +132,8 @@
       "history_source": "eastmoney_history",
       "history_attempts": [
         {
-          "source": "eastmoney_history",
-          "status": "ok",
-          "rows": 4108,
-          "elapsed_sec": 1.94,
-          "meta": {
-            "name": "沪深300",
-            "dktotal": 5323
-          }
+          "source": "intraday",
+          "status": "reuse_local_history"
         }
       ],
       "quality": {
@@ -269,14 +184,8 @@
       "history_source": "eastmoney_history",
       "history_attempts": [
         {
-          "source": "eastmoney_history",
-          "status": "ok",
-          "rows": 4108,
-          "elapsed_sec": 2.0,
-          "meta": {
-            "name": "中证500",
-            "dktotal": 5323
-          }
+          "source": "intraday",
+          "status": "reuse_local_history"
         }
       ],
       "quality": {
@@ -327,14 +236,8 @@
       "history_source": "eastmoney_history",
       "history_attempts": [
         {
-          "source": "eastmoney_history",
-          "status": "ok",
-          "rows": 4108,
-          "elapsed_sec": 4.45,
-          "meta": {
-            "name": "中证1000",
-            "dktotal": 5323
-          }
+          "source": "intraday",
+          "status": "reuse_local_history"
         }
       ],
       "quality": {
@@ -385,14 +288,8 @@
       "history_source": "eastmoney_history",
       "history_attempts": [
         {
-          "source": "eastmoney_history",
-          "status": "ok",
-          "rows": 4009,
-          "elapsed_sec": 2.69,
-          "meta": {
-            "name": "创业板指",
-            "dktotal": 4009
-          }
+          "source": "intraday",
+          "status": "reuse_local_history"
         }
       ],
       "quality": {
@@ -445,14 +342,8 @@
       "history_source": "eastmoney_history",
       "history_attempts": [
         {
-          "source": "eastmoney_history",
-          "status": "ok",
-          "rows": 1678,
-          "elapsed_sec": 2.21,
-          "meta": {
-            "name": "科创50",
-            "dktotal": 1678
-          }
+          "source": "intraday",
+          "status": "reuse_local_history"
         }
       ],
       "quality": {
@@ -502,7 +393,7 @@
       "last_date": "2026-12-03"
     }
   },
-  "ssl_compat_used": true,
+  "ssl_compat_used": false,
   "notes": [
     "数据截止 2026-12-03，页面显示的不是实时行情。"
   ]
