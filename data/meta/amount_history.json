@@ -227,6 +227,44 @@
         "check": "ok",
         "diff_pct": 0.0
       }
+    },
+    "2026-12-07": {
+      "000001": {
+        "amount": 733220670000.0,
+        "source": "tencent_snapshot",
+        "check": "ok",
+        "diff_pct": 0.0
+      },
+      "000300": {
+        "amount": 426995040000.0,
+        "source": "tencent_snapshot",
+        "check": "ok",
+        "diff_pct": 0.0
+      },
+      "000905": {
+        "amount": 304500250000.0,
+        "source": "tencent_snapshot",
+        "check": "ok",
+        "diff_pct": 0.0
+      },
+      "000852": {
+        "amount": 299824570000.0,
+        "source": "tencent_snapshot",
+        "check": "ok",
+        "diff_pct": 0.0
+      },
+      "399006": {
+        "amount": 382000360000.0,
+        "source": "tencent_snapshot",
+        "check": "ok",
+        "diff_pct": 0.0
+      },
+      "000688": {
+        "amount": 102107570000.0,
+        "source": "tencent_snapshot",
+        "check": "ok",
+        "diff_pct": 0.0
+      }
     }
   },
   "method": "腾讯实时快照 qt.gtimg.cn 字段[35]第三段(元)与字段[37](万元)交叉校验，相对误差≤1%才入库。历史成交额无法补齐，本库从建立之日起累积。"

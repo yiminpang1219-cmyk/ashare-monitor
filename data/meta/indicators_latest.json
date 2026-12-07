@@ -1,50 +1,42 @@
 {
-  "generated_at": "2026-12-04T08:28:37+00:00",
+  "generated_at": "2026-12-07T08:35:52+00:00",
   "indices": {
     "000001": {
       "short": "上证指数",
-      "last_date": "2026-12-04",
+      "last_date": "2026-12-07",
       "latest_indicators": {
-        "close": 3618.69,
-        "ma5": 3655.636,
-        "ma10": 3592.534,
-        "ma20": 3605.353,
-        "ma30": 3621.873,
-        "ma60": 3730.4677,
-        "ma120": 3842.9937,
-        "ma250": 3946.2428,
-        "dif": -15.3887,
-        "dea": -32.3735,
-        "macd_hist": 33.9696,
-        "rsi6": 50.7785,
-        "rsi12": 49.1551,
-        "rsi24": 45.5401,
-        "k": 79.2064,
-        "d": 71.7911,
-        "j": 94.0371,
-        "boll_upper": 3729.8784,
-        "boll_mid": 3605.353,
-        "boll_lower": 3480.8276,
-        "boll_width": 6.9078,
-        "atr": 56.6172,
-        "atr_pct": 1.5646
+        "close": 3600.62,
+        "ma5": 3640.862,
+        "ma10": 3598.701,
+        "ma20": 3602.3445,
+        "ma30": 3618.643,
+        "ma60": 3724.976,
+        "ma120": 3839.7738,
+        "ma250": 3945.1652,
+        "dif": -15.4053,
+        "dea": -28.9798,
+        "macd_hist": 27.1491,
+        "rsi6": 45.8481,
+        "rsi12": 46.7315,
+        "rsi24": 44.3598,
+        "k": 73.8498,
+        "d": 72.4773,
+        "j": 76.5947,
+        "boll_upper": 3724.2469,
+        "boll_mid": 3602.3445,
+        "boll_lower": 3480.4421,
+        "boll_width": 6.768,
+        "atr": 55.7445,
+        "atr_pct": 1.5482
       },
       "active_signals": [
+        "below_ma20",
         "below_ma60",
-        "below_ma120"
+        "below_ma120",
+        "ma20_slope_down",
+        "bearish_3"
       ],
       "recent_signals": [
-        {
-          "date": "2026-11-06",
-          "signals": [
-            "below_ma20",
-            "below_ma60",
-            "below_ma120",
-            "bear_align",
-            "ma20_slope_down",
-            "gap_down"
-          ]
-        },
         {
           "date": "2026-11-09",
           "signals": [
@@ -250,54 +242,55 @@
             "below_ma60",
             "below_ma120"
           ]
-        }
-      ]
-    },
-    "000300": {
-      "short": "沪深300",
-      "last_date": "2026-12-04",
-      "latest_indicators": {
-        "close": 4005.79,
-        "ma5": 4067.68,
-        "ma10": 4012.236,
-        "ma20": 4012.6475,
-        "ma30": 4027.069,
-        "ma60": 4198.5472,
-        "ma120": 4462.2598,
-        "ma250": 4582.5044,
-        "dif": -22.6532,
-        "dea": -41.2567,
-        "macd_hist": 37.207,
-        "rsi6": 44.0509,
-        "rsi12": 45.3571,
-        "rsi24": 41.9543,
-        "k": 67.5081,
-        "d": 65.6262,
-        "j": 71.272,
-        "boll_upper": 4132.157,
-        "boll_mid": 4012.6475,
-        "boll_lower": 3893.138,
-        "boll_width": 5.9566,
-        "atr": 67.6392,
-        "atr_pct": 1.6885
-      },
-      "active_signals": [
-        "below_ma20",
-        "below_ma60",
-        "below_ma120",
-        "bearish_3"
-      ],
-      "recent_signals": [
+        },
         {
-          "date": "2026-11-06",
+          "date": "2026-12-07",
           "signals": [
             "below_ma20",
             "below_ma60",
             "below_ma120",
             "ma20_slope_down",
-            "gap_down"
+            "bearish_3"
           ]
-        },
+        }
+      ]
+    },
+    "000300": {
+      "short": "沪深300",
+      "last_date": "2026-12-07",
+      "latest_indicators": {
+        "close": 3994.11,
+        "ma5": 4043.638,
+        "ma10": 4015.818,
+        "ma20": 4009.5475,
+        "ma30": 4023.4213,
+        "ma60": 4189.3148,
+        "ma120": 4456.1907,
+        "ma250": 4580.5192,
+        "dif": -23.5966,
+        "dea": -37.7247,
+        "macd_hist": 28.2563,
+        "rsi6": 41.4303,
+        "rsi12": 43.995,
+        "rsi24": 41.3348,
+        "k": 61.0525,
+        "d": 64.1016,
+        "j": 54.9542,
+        "boll_upper": 4127.5941,
+        "boll_mid": 4009.5475,
+        "boll_lower": 3891.5009,
+        "boll_width": 5.8883,
+        "atr": 65.5835,
+        "atr_pct": 1.642
+      },
+      "active_signals": [
+        "below_ma20",
+        "below_ma60",
+        "below_ma120",
+        "ma20_slope_down",
+        "bearish_3"
+      ],
+      "recent_signals": [
         {
           "date": "2026-11-09",
           "signals": [
@@ -500,54 +493,55 @@
             "below_ma120",
             "bearish_3"
           ]
-        }
-      ]
-    },
-    "000905": {
-      "short": "中证500",
-      "last_date": "2026-12-04",
-      "latest_indicators": {
-        "close": 6415.04,
-        "ma5": 6530.256,
-        "ma10": 6296.008,
-        "ma20": 6354.771,
-        "ma30": 6412.932,
-        "ma60": 6890.541,
-        "ma120": 7495.3444,
-        "ma250": 7768.1162,
-        "dif": -72.1192,
-        "dea": -142.0643,
-        "macd_hist": 139.8902,
-        "rsi6": 52.112,
-        "rsi12": 49.5045,
-        "rsi24": 45.2055,
-        "k": 77.9215,
-        "d": 69.2987,
-        "j": 95.1671,
-        "boll_upper": 6851.1065,
-        "boll_mid": 6354.771,
-        "boll_lower": 5858.4355,
-        "boll_width": 15.6209,
-        "atr": 198.96,
-        "atr_pct": 3.1015
-      },
-      "active_signals": [
-        "below_ma60",
-        "below_ma120",
-        "ma20_slope_down"
-      ],
-      "recent_signals": [
+        },
         {
-          "date": "2026-11-06",
+          "date": "2026-12-07",
           "signals": [
             "below_ma20",
             "below_ma60",
             "below_ma120",
             "ma20_slope_down",
-            "gap_down",
-            "long_upper_shadow"
+            "bearish_3"
           ]
-        },
+        }
+      ]
+    },
+    "000905": {
+      "short": "中证500",
+      "last_date": "2026-12-07",
+      "latest_indicators": {
+        "close": 6354.942,
+        "ma5": 6486.6974,
+        "ma10": 6318.6035,
+        "ma20": 6343.2092,
+        "ma30": 6401.0052,
+        "ma60": 6868.9114,
+        "ma120": 7481.3371,
+        "ma250": 7765.7174,
+        "dif": -69.0559,
+        "dea": -127.4624,
+        "macd_hist": 116.8131,
+        "rsi6": 47.8105,
+        "rsi12": 47.4794,
+        "rsi24": 44.2384,
+        "k": 72.8804,
+        "d": 70.4927,
+        "j": 77.6558,
+        "boll_upper": 6828.0843,
+        "boll_mid": 6343.2092,
+        "boll_lower": 5858.334,
+        "boll_width": 15.288,
+        "atr": 196.1761,
+        "atr_pct": 3.087
+      },
+      "active_signals": [
+        "below_ma60",
+        "below_ma120",
+        "ma20_slope_down",
+        "gap_down",
+        "long_upper_shadow"
+      ],
+      "recent_signals": [
         {
           "date": "2026-11-09",
           "signals": [
@@ -756,56 +750,57 @@
             "below_ma60",
             "below_ma120",
             "ma20_slope_down"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "signals": [
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "gap_down",
+            "long_upper_shadow"
           ]
         }
       ]
     },
     "000852": {
       "short": "中证1000",
-      "last_date": "2026-12-04",
+      "last_date": "2026-12-07",
       "latest_indicators": {
-        "close": 6070.002,
-        "ma5": 6225.5864,
-        "ma10": 5979.556,
-        "ma20": 6116.8338,
-        "ma30": 6224.3532,
-        "ma60": 6747.5658,
-        "ma120": 7306.862,
-        "ma250": 7701.8913,
-        "dif": -126.7164,
-        "dea": -195.1048,
-        "macd_hist": 136.7769,
-        "rsi6": 48.5375,
-        "rsi12": 46.5155,
-        "rsi24": 43.4685,
-        "k": 75.5428,
-        "d": 66.6916,
-        "j": 93.2452,
-        "boll_upper": 6771.1854,
-        "boll_mid": 6116.8338,
-        "boll_lower": 5462.4822,
-        "boll_width": 21.3951,
-        "atr": 220.9908,
-        "atr_pct": 3.6407
+        "close": 5980.246,
+        "ma5": 6168.6338,
+        "ma10": 5996.3486,
+        "ma20": 6090.859,
+        "ma30": 6202.6689,
+        "ma60": 6722.1017,
+        "ma120": 7288.7019,
+        "ma250": 7696.8125,
+        "dif": -126.404,
+        "dea": -181.3647,
+        "macd_hist": 109.9212,
+        "rsi6": 43.5538,
+        "rsi12": 44.1098,
+        "rsi24": 42.2622,
+        "k": 68.9151,
+        "d": 67.4328,
+        "j": 71.8798,
+        "boll_upper": 6723.2233,
+        "boll_mid": 6090.859,
+        "boll_lower": 5458.4946,
+        "boll_width": 20.7644,
+        "atr": 218.5772,
+        "atr_pct": 3.655
       },
       "active_signals": [
         "below_ma20",
         "below_ma60",
         "below_ma120",
-        "ma20_slope_down"
+        "ma20_slope_down",
+        "gap_down",
+        "long_upper_shadow"
       ],
       "recent_signals": [
-        {
-          "date": "2026-11-06",
-          "signals": [
-            "below_ma20",
-            "below_ma60",
-            "below_ma120",
-            "ma20_slope_down",
-            "gap_down",
-            "long_upper_shadow"
-          ]
-        },
         {
           "date": "2026-11-09",
           "signals": [
@@ -1016,56 +1011,57 @@
             "below_ma120",
             "ma20_slope_down"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "gap_down",
+            "long_upper_shadow"
+          ]
         }
       ]
     },
     "399006": {
       "short": "创业板指",
-      "last_date": "2026-12-04",
+      "last_date": "2026-12-07",
       "latest_indicators": {
-        "close": 2354.088,
-        "ma5": 2462.8336,
-        "ma10": 2369.0737,
-        "ma20": 2379.0295,
-        "ma30": 2425.3354,
-        "ma60": 2768.1304,
-        "ma120": 3242.3508,
-        "ma250": 3341.8337,
-        "dif": -59.5973,
-        "dea": -96.0002,
-        "macd_hist": 72.8058,
-        "rsi6": 43.916,
-        "rsi12": 44.5067,
-        "rsi24": 41.1944,
-        "k": 65.3707,
-        "d": 62.1083,
-        "j": 71.8956,
-        "boll_upper": 2615.0839,
-        "boll_mid": 2379.0295,
-        "boll_lower": 2142.9751,
-        "boll_width": 19.8446,
-        "atr": 104.4754,
-        "atr_pct": 4.438
+        "close": 2301.073,
+        "ma5": 2414.6118,
+        "ma10": 2371.1606,
+        "ma20": 2371.1551,
+        "ma30": 2414.0968,
+        "ma60": 2751.7059,
+        "ma120": 3229.766,
+        "ma250": 3339.1143,
+        "dif": -62.8322,
+        "dea": -89.3666,
+        "macd_hist": 53.0688,
+        "rsi6": 38.2156,
+        "rsi12": 41.5818,
+        "rsi24": 39.7989,
+        "k": 55.7176,
+        "d": 59.978,
+        "j": 47.1966,
+        "boll_upper": 2606.5781,
+        "boll_mid": 2371.1551,
+        "boll_lower": 2135.732,
+        "boll_width": 19.8572,
+        "atr": 102.9311,
+        "atr_pct": 4.4732
       },
       "active_signals": [
         "below_ma20",
         "below_ma60",
         "below_ma120",
-        "ma20_slope_down"
+        "ma20_slope_down",
+        "bearish_3",
+        "gap_down"
       ],
       "recent_signals": [
-        {
-          "date": "2026-11-06",
-          "signals": [
-            "below_ma20",
-            "below_ma60",
-            "below_ma120",
-            "bear_align",
-            "ma20_slope_down",
-            "gap_down",
-            "long_upper_shadow"
-          ]
-        },
         {
           "date": "2026-11-09",
           "signals": [
@@ -1274,54 +1270,56 @@
             "below_ma120",
             "ma20_slope_down"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "signals": [
+            "below_ma20",
+            "below_ma60",
+            "below_ma120",
+            "ma20_slope_down",
+            "bearish_3",
+            "gap_down"
+          ]
         }
       ]
     },
     "000688": {
       "short": "科创50",
-      "last_date": "2026-12-04",
+      "last_date": "2026-12-07",
       "latest_indicators": {
-        "close": 1361.084,
-        "ma5": 1387.1424,
-        "ma10": 1311.6077,
-        "ma20": 1285.6335,
-        "ma30": 1270.1956,
-        "ma60": 1389.0089,
-        "ma120": 1598.1993,
-        "ma250": 1529.8751,
-        "dif": 12.1937,
-        "dea": -11.1006,
-        "macd_hist": 46.5884,
-        "rsi6": 57.8566,
-        "rsi12": 55.7391,
-        "rsi24": 50.3274,
-        "k": 76.7679,
-        "d": 69.3902,
-        "j": 91.5231,
-        "boll_upper": 1428.0099,
-        "boll_mid": 1285.6335,
-        "boll_lower": 1143.2572,
-        "boll_width": 22.1488,
-        "atr": 63.9259,
-        "atr_pct": 4.6967
+        "close": 1328.367,
+        "ma5": 1368.4156,
+        "ma10": 1321.6558,
+        "ma20": 1289.204,
+        "ma30": 1270.6246,
+        "ma60": 1384.859,
+        "ma120": 1595.4154,
+        "ma250": 1529.9799,
+        "dif": 11.5765,
+        "dea": -6.5651,
+        "macd_hist": 36.2833,
+        "rsi6": 49.9434,
+        "rsi12": 51.897,
+        "rsi24": 48.5026,
+        "k": 72.1519,
+        "d": 70.3108,
+        "j": 75.8342,
+        "boll_upper": 1432.1054,
+        "boll_mid": 1289.204,
+        "boll_lower": 1146.3027,
+        "boll_width": 22.1689,
+        "atr": 63.2168,
+        "atr_pct": 4.759
       },
       "active_signals": [
         "below_ma60",
-        "below_ma120"
+        "below_ma120",
+        "bearish_3",
+        "gap_down",
+        "long_upper_shadow"
       ],
       "recent_signals": [
-        {
-          "date": "2026-11-06",
-          "signals": [
-            "below_ma20",
-            "below_ma60",
-            "below_ma120",
-            "bear_align",
-            "ma20_slope_down",
-            "gap_down",
-            "long_upper_shadow"
-          ]
-        },
         {
           "date": "2026-11-09",
           "signals": [
@@ -1495,6 +1493,16 @@
           "signals": [
             "below_ma60",
             "below_ma120"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "signals": [
+            "below_ma60",
+            "below_ma120",
+            "bearish_3",
+            "gap_down",
+            "long_upper_shadow"
           ]
         }
       ]
