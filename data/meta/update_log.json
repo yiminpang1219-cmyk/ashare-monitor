@@ -190,5 +190,13 @@
     "status": "ok",
     "trading_date": "2026-12-08",
     "index_count": 6
+  },
+  {
+    "started_at": "2026-12-11T08:52:09+00:00",
+    "finished_at": "2026-12-11T08:52:37+00:00",
+    "mode": "full",
+    "status": "ok",
+    "trading_date": "2026-12-11",
+    "index_count": 6
   }
 ]

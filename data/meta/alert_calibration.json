@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:26:45+00:00",
+  "generated_at": "2026-12-11T08:52:45+00:00",
   "purpose": "把逃顶预警窗口校准到约一周（5—10 个交易日），并保留 20 日对照",
   "windows": [
     5,
@@ -209,9 +209,9 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 12,
+            "alerts": 13,
             "true_alerts": 0,
-            "false_alerts": 12,
+            "false_alerts": 13,
             "precision": 0.0,
             "false_dates": [
               "2025-01-03",
@@ -225,7 +225,8 @@
               "2026-07-30",
               "2026-09-10",
               "2026-09-29",
-              "2026-11-16"
+              "2026-11-16",
+              "2026-12-10"
             ]
           },
           "oos_alert_stats": {
@@ -3955,10 +3956,10 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 14,
+            "alerts": 15,
             "true_alerts": 1,
-            "false_alerts": 13,
-            "precision": 0.071,
+            "false_alerts": 14,
+            "precision": 0.067,
             "false_dates": [
               "2025-01-03",
               "2025-02-05",
@@ -3972,7 +3973,8 @@
               "2026-08-21",
               "2026-09-03",
               "2026-09-29",
-              "2026-11-13"
+              "2026-11-13",
+              "2026-12-09"
             ]
           },
           "oos_alert_stats": {
@@ -4953,10 +4955,10 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 31,
+            "alerts": 32,
             "true_alerts": 2,
-            "false_alerts": 29,
-            "precision": 0.065,
+            "false_alerts": 30,
+            "precision": 0.062,
             "false_dates": [
               "2025-01-02",
               "2025-01-10",
@@ -4986,7 +4988,8 @@
               "2026-10-26",
               "2026-11-03",
               "2026-11-13",
-              "2026-11-23"
+              "2026-11-23",
+              "2026-12-11"
             ]
           },
           "oos_alert_stats": {
@@ -6182,7 +6185,7 @@
                   "peak_date": "2019-04-19",
                   "alert_date": "2019-04-16",
                   "lead_days": 3,
-                  "price_ratio": 0.9915,
+                  "price_ratio": 0.9916,
                   "effective": true,
                   "final_drawdown": -13.49
                 },
@@ -7446,9 +7449,9 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 11,
+            "alerts": 12,
             "true_alerts": 0,
-            "false_alerts": 11,
+            "false_alerts": 12,
             "precision": 0.0,
             "false_dates": [
               "2025-01-02",
@@ -7461,7 +7464,8 @@
               "2026-04-07",
               "2026-09-07",
               "2026-09-29",
-              "2026-11-16"
+              "2026-11-16",
+              "2026-12-10"
             ]
           },
           "oos_alert_stats": {
@@ -11647,9 +11651,9 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 9,
+            "alerts": 10,
             "true_alerts": 0,
-            "false_alerts": 9,
+            "false_alerts": 10,
             "precision": 0.0,
             "false_dates": [
               "2025-03-26",
@@ -11660,7 +11664,8 @@
               "2026-04-07",
               "2026-09-08",
               "2026-09-29",
-              "2026-11-16"
+              "2026-11-16",
+              "2026-12-10"
             ]
           },
           "oos_alert_stats": {
@@ -15834,9 +15839,9 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 10,
+            "alerts": 11,
             "true_alerts": 0,
-            "false_alerts": 10,
+            "false_alerts": 11,
             "precision": 0.0,
             "false_dates": [
               "2025-01-02",
@@ -15848,7 +15853,8 @@
               "2026-08-24",
               "2026-09-14",
               "2026-09-29",
-              "2026-11-16"
+              "2026-11-16",
+              "2026-12-09"
             ]
           },
           "oos_alert_stats": {
