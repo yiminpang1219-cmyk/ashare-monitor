@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:19:42+00:00",
+  "generated_at": "2026-12-28T08:24:25+00:00",
   "purpose": "把逃顶预警窗口校准到约一周（5—10 个交易日），并保留 20 日对照",
   "windows": [
     5,
@@ -2346,9 +2346,9 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 17,
+            "alerts": 18,
             "true_alerts": 0,
-            "false_alerts": 17,
+            "false_alerts": 18,
             "precision": 0.0,
             "false_dates": [
               "2025-01-09",
@@ -2367,7 +2367,8 @@
               "2026-10-26",
               "2026-11-03",
               "2026-11-16",
-              "2026-11-24"
+              "2026-11-24",
+              "2026-12-23"
             ]
           },
           "oos_alert_stats": {
@@ -4283,10 +4284,10 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 32,
+            "alerts": 33,
             "true_alerts": 1,
-            "false_alerts": 31,
-            "precision": 0.031,
+            "false_alerts": 32,
+            "precision": 0.03,
             "false_dates": [
               "2025-01-03",
               "2025-01-13",
@@ -4318,7 +4319,8 @@
               "2026-11-10",
               "2026-11-18",
               "2026-11-26",
-              "2026-12-15"
+              "2026-12-15",
+              "2026-12-25"
             ]
           },
           "oos_alert_stats": {
@@ -4956,10 +4958,10 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 32,
+            "alerts": 33,
             "true_alerts": 2,
-            "false_alerts": 30,
-            "precision": 0.062,
+            "false_alerts": 31,
+            "precision": 0.061,
             "false_dates": [
               "2025-01-02",
               "2025-01-10",
@@ -4990,7 +4992,8 @@
               "2026-11-03",
               "2026-11-13",
               "2026-11-23",
-              "2026-12-11"
+              "2026-12-11",
+              "2026-12-25"
             ]
           },
           "oos_alert_stats": {
@@ -5910,9 +5913,9 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 20,
+            "alerts": 21,
             "true_alerts": 0,
-            "false_alerts": 20,
+            "false_alerts": 21,
             "precision": 0.0,
             "false_dates": [
               "2025-01-03",
@@ -5934,7 +5937,8 @@
               "2026-11-02",
               "2026-11-13",
               "2026-11-23",
-              "2026-12-17"
+              "2026-12-17",
+              "2026-12-25"
             ]
           },
           "oos_alert_stats": {
@@ -8566,10 +8570,10 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 29,
+            "alerts": 30,
             "true_alerts": 3,
-            "false_alerts": 26,
-            "precision": 0.103,
+            "false_alerts": 27,
+            "precision": 0.1,
             "false_dates": [
               "2025-01-02",
               "2025-01-10",
@@ -8596,7 +8600,8 @@
               "2026-10-30",
               "2026-11-10",
               "2026-11-18",
-              "2026-11-26"
+              "2026-11-26",
+              "2026-12-25"
             ]
           },
           "oos_alert_stats": {
@@ -9767,10 +9772,10 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 18,
+            "alerts": 19,
             "true_alerts": 2,
-            "false_alerts": 16,
-            "precision": 0.111,
+            "false_alerts": 17,
+            "precision": 0.105,
             "false_dates": [
               "2025-01-06",
               "2025-01-14",
@@ -9787,7 +9792,8 @@
               "2026-10-22",
               "2026-10-30",
               "2026-11-16",
-              "2026-11-24"
+              "2026-11-24",
+              "2026-12-25"
             ]
           },
           "oos_alert_stats": {
@@ -12795,10 +12801,10 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 30,
+            "alerts": 31,
             "true_alerts": 3,
-            "false_alerts": 27,
-            "precision": 0.1,
+            "false_alerts": 28,
+            "precision": 0.097,
             "false_dates": [
               "2025-01-08",
               "2025-03-21",
@@ -12826,7 +12832,8 @@
               "2026-10-30",
               "2026-11-16",
               "2026-11-24",
-              "2026-12-07"
+              "2026-12-07",
+              "2026-12-25"
             ]
           },
           "oos_alert_stats": {
@@ -14024,10 +14031,10 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 16,
+            "alerts": 17,
             "true_alerts": 2,
-            "false_alerts": 14,
-            "precision": 0.125,
+            "false_alerts": 15,
+            "precision": 0.118,
             "false_dates": [
               "2025-01-08",
               "2025-04-14",
@@ -14042,7 +14049,8 @@
               "2026-10-28",
               "2026-11-05",
               "2026-11-16",
-              "2026-11-24"
+              "2026-11-24",
+              "2026-12-24"
             ]
           },
           "oos_alert_stats": {
@@ -15841,9 +15849,9 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 11,
+            "alerts": 12,
             "true_alerts": 0,
-            "false_alerts": 11,
+            "false_alerts": 12,
             "precision": 0.0,
             "false_dates": [
               "2025-01-02",
@@ -15856,7 +15864,8 @@
               "2026-09-14",
               "2026-09-29",
               "2026-11-16",
-              "2026-12-09"
+              "2026-12-09",
+              "2026-12-25"
             ]
           },
           "oos_alert_stats": {
@@ -16164,10 +16173,10 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 30,
+            "alerts": 31,
             "true_alerts": 1,
-            "false_alerts": 29,
-            "precision": 0.033,
+            "false_alerts": 30,
+            "precision": 0.032,
             "false_dates": [
               "2025-01-02",
               "2025-01-10",
@@ -16197,7 +16206,8 @@
               "2026-11-09",
               "2026-11-17",
               "2026-11-25",
-              "2026-12-08"
+              "2026-12-08",
+              "2026-12-25"
             ]
           },
           "oos_alert_stats": {
@@ -16883,9 +16893,9 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 30,
+            "alerts": 31,
             "true_alerts": 0,
-            "false_alerts": 30,
+            "false_alerts": 31,
             "precision": 0.0,
             "false_dates": [
               "2025-01-02",
@@ -16917,7 +16927,8 @@
               "2026-11-09",
               "2026-11-17",
               "2026-11-25",
-              "2026-12-08"
+              "2026-12-08",
+              "2026-12-24"
             ]
           },
           "oos_alert_stats": {
@@ -17281,9 +17292,9 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 18,
+            "alerts": 19,
             "true_alerts": 0,
-            "false_alerts": 18,
+            "false_alerts": 19,
             "precision": 0.0,
             "false_dates": [
               "2025-01-02",
@@ -17303,7 +17314,8 @@
               "2026-10-23",
               "2026-11-02",
               "2026-11-16",
-              "2026-11-24"
+              "2026-11-24",
+              "2026-12-25"
             ]
           },
           "oos_alert_stats": {
@@ -17895,9 +17907,9 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 18,
+            "alerts": 19,
             "true_alerts": 0,
-            "false_alerts": 18,
+            "false_alerts": 19,
             "precision": 0.0,
             "false_dates": [
               "2025-01-02",
@@ -17917,7 +17929,8 @@
               "2026-10-30",
               "2026-11-09",
               "2026-11-17",
-              "2026-11-25"
+              "2026-11-25",
+              "2026-12-23"
             ]
           },
           "oos_alert_stats": {
@@ -19697,10 +19710,10 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 33,
+            "alerts": 34,
             "true_alerts": 4,
-            "false_alerts": 29,
-            "precision": 0.121,
+            "false_alerts": 30,
+            "precision": 0.118,
             "false_dates": [
               "2025-01-03",
               "2025-01-13",
@@ -19730,7 +19743,8 @@
               "2026-10-23",
               "2026-11-02",
               "2026-11-10",
-              "2026-11-18"
+              "2026-11-18",
+              "2026-12-28"
             ]
           },
           "oos_alert_stats": {
@@ -20188,10 +20202,10 @@
             }
           },
           "is_alert_stats": {
-            "alerts": 34,
+            "alerts": 35,
             "true_alerts": 3,
-            "false_alerts": 31,
-            "precision": 0.088,
+            "false_alerts": 32,
+            "precision": 0.086,
             "false_dates": [
               "2025-01-02",
               "2025-01-10",
@@ -20223,7 +20237,8 @@
               "2026-10-29",
               "2026-11-06",
               "2026-11-17",
-              "2026-11-26"
+              "2026-11-26",
+              "2026-12-28"
             ]
           },
           "oos_alert_stats": {
