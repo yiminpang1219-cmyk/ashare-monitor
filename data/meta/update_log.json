@@ -246,5 +246,13 @@
     "status": "ok",
     "trading_date": "2026-12-28",
     "index_count": 6
+  },
+  {
+    "started_at": "2026-12-28T09:35:32+00:00",
+    "finished_at": "2026-12-28T09:35:35+00:00",
+    "mode": "intraday",
+    "status": "ok",
+    "trading_date": "2026-12-28",
+    "index_count": 6
   }
 ]
