@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-28T08:24:22+00:00",
+  "generated_at": "2026-12-29T08:04:22+00:00",
   "market": {
     "status": "ok",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "stage": "S3",
     "stage_name": "下跌趋势形成",
     "stage_summary": "趋势已经转弱或下跌趋势形成，需区分短期调整与中期破坏。",
     "stage_distribution": {
-      "S3": 4,
-      "S4": 2
+      "S3": 5,
+      "S4": 1
     },
-    "top_score": 27.9,
-    "bottom_score": 55.3,
+    "top_score": 30.4,
+    "bottom_score": 51.0,
     "top_level": "风险累积",
     "bottom_level": "反弹尝试区",
     "top_types": [],
     "bottom_subs": [],
     "evidence_lines": [
-      "000001：连续5日收于MA20下方、MACD底背离",
-      "000300：连续12日收于MA20下方、MACD底背离、RSI6超卖(13.7)",
-      "000905：连续4日收于MA20下方、MACD底背离",
-      "000852：连续4日收于MA20下方、MACD底背离",
-      "399006：连续5日收于MA20下方、MACD底背离",
-      "000688：连续6日收于MA20下方、MACD底背离、RSI6超卖(19.9)"
+      "000001：连续6日收于MA20下方、MACD底背离",
+      "000300：连续13日收于MA20下方、MACD底背离",
+      "000905：连续5日收于MA20下方、MACD底背离",
+      "000852：连续5日收于MA20下方、MACD底背离",
+      "399006：连续6日收于MA20下方、MACD底背离",
+      "000688：连续7日收于MA20下方、MACD底背离"
     ],
     "watch_next": [
       "MA20是否由走平转下降",
@@ -36,20 +36,20 @@
     "000001": {
       "name": "上证指数",
       "evidence": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "stage": "S3",
         "stage_name": "下跌趋势形成",
         "stage_summary": "趋势已经转弱或下跌趋势形成，需区分短期调整与中期破坏。",
         "top_type": null,
         "bottom_sub": null,
-        "top_score": 27.8,
-        "bottom_score": 54.0,
+        "top_score": 33.3,
+        "bottom_score": 33.0,
         "top_items": [
           {
             "name": "价格位置",
             "score": 0,
             "max": 20,
-            "reason": "近60日区间位置 21.1/100"
+            "reason": "近60日区间位置 23.5/100"
           },
           {
             "name": "MACD顶背离",
@@ -61,13 +61,13 @@
             "name": "RSI超买/转弱",
             "score": 0,
             "max": 15,
-            "reason": "RSI6=21.6"
+            "reason": "RSI6=30.6"
           },
           {
             "name": "均线斜率变化",
-            "score": 10,
+            "score": 15,
             "max": 15,
-            "reason": "MA20五日斜率=0.13%"
+            "reason": "MA20五日斜率=-0.07%"
           },
           {
             "name": "量价背离",
@@ -79,7 +79,7 @@
             "name": "趋势结构走弱",
             "score": 10,
             "max": 10,
-            "reason": "连续5日收于MA20下方；空头排列=是"
+            "reason": "连续6日收于MA20下方；空头排列=是"
           },
           {
             "name": "高位K线警示",
@@ -99,19 +99,19 @@
             "name": "阶段回撤幅度",
             "score": 6,
             "max": 15,
-            "reason": "距近120日高点 -12.1%"
+            "reason": "距近120日高点 -11.7%"
           },
           {
             "name": "60/120日区间位置",
-            "score": 15,
+            "score": 10,
             "max": 15,
-            "reason": "近120日区间位置 13.7/100"
+            "reason": "近120日区间位置 15.4/100"
           },
           {
             "name": "RSI超卖与回升",
-            "score": 10,
+            "score": 0,
             "max": 15,
-            "reason": "RSI6=21.6"
+            "reason": "RSI6=30.6"
           },
           {
             "name": "MACD底背离",
@@ -139,21 +139,21 @@
           },
           {
             "name": "趋势修复信号",
-            "score": 6,
+            "score": 0,
             "max": 15,
-            "reason": "站上MA20=否；MA20转向=向上；RSI12≥50=否"
+            "reason": "站上MA20=否；MA20转向=非向上；RSI12≥50=否"
           }
         ],
         "key_facts": {
-          "close": 3553.67,
-          "pos60": 21.1,
-          "pos120": 13.7,
-          "dd120": -12.06,
-          "ma20_slope_5d": 0.13,
-          "ma60_slope_5d": -0.758,
-          "below_ma20_days": 5,
-          "rsi6": 21.6,
-          "rsi12": 36.0,
+          "close": 3562.5,
+          "pos60": 23.5,
+          "pos120": 15.4,
+          "dd120": -11.74,
+          "ma20_slope_5d": -0.071,
+          "ma60_slope_5d": -0.724,
+          "below_ma20_days": 6,
+          "rsi6": 30.6,
+          "rsi12": 38.8,
           "macd_top_div_recent5": false,
           "macd_bottom_div_recent10": true,
           "macd_golden": false,
@@ -161,10 +161,10 @@
           "above_ma5_ma10": false,
           "above_ma20": false,
           "bear_align": true,
-          "ret5": -1.95,
-          "ret20": -3.29,
+          "ret5": -1.13,
+          "ret20": -2.48,
           "long_lower_shadow": false,
-          "atr_pct": 1.12
+          "atr_pct": 1.08
         }
       },
       "credibility": {
@@ -174,12 +174,6 @@
         "breadth_available": false
       },
       "stage_series_tail": [
-        {
-          "date": "2026-09-29",
-          "stage": "S3",
-          "top": 26.7,
-          "bottom": 48.0
-        },
         {
           "date": "2026-09-30",
           "stage": "S3",
@@ -533,26 +527,32 @@
           "stage": "S3",
           "top": 27.8,
           "bottom": 54.0
+        },
+        {
+          "date": "2026-12-29",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 33.0
         }
       ]
     },
     "000300": {
       "name": "沪深300",
       "evidence": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "stage": "S3",
         "stage_name": "下跌趋势形成",
         "stage_summary": "趋势已经转弱或下跌趋势形成，需区分短期调整与中期破坏。",
         "top_type": null,
         "bottom_sub": null,
         "top_score": 33.3,
-        "bottom_score": 58.0,
+        "bottom_score": 53.0,
         "top_items": [
           {
             "name": "价格位置",
             "score": 0,
             "max": 20,
-            "reason": "近60日区间位置 0.4/100"
+            "reason": "近60日区间位置 3.0/100"
           },
           {
             "name": "MACD顶背离",
@@ -564,13 +564,13 @@
             "name": "RSI超买/转弱",
             "score": 0,
             "max": 15,
-            "reason": "RSI6=13.7"
+            "reason": "RSI6=26.4"
           },
           {
             "name": "均线斜率变化",
             "score": 15,
             "max": 15,
-            "reason": "MA20五日斜率=-0.40%"
+            "reason": "MA20五日斜率=-0.60%"
           },
           {
             "name": "量价背离",
@@ -582,7 +582,7 @@
             "name": "趋势结构走弱",
             "score": 10,
             "max": 10,
-            "reason": "连续12日收于MA20下方；空头排列=是"
+            "reason": "连续13日收于MA20下方；空头排列=是"
           },
           {
             "name": "高位K线警示",
@@ -602,19 +602,19 @@
             "name": "阶段回撤幅度",
             "score": 11,
             "max": 15,
-            "reason": "距近120日高点 -20.0%"
+            "reason": "距近120日高点 -19.8%"
           },
           {
             "name": "60/120日区间位置",
             "score": 15,
             "max": 15,
-            "reason": "近120日区间位置 0.2/100"
+            "reason": "近120日区间位置 1.4/100"
           },
           {
             "name": "RSI超卖与回升",
-            "score": 15,
+            "score": 10,
             "max": 15,
-            "reason": "RSI6=13.7"
+            "reason": "RSI6=26.4"
           },
           {
             "name": "MACD底背离",
@@ -648,15 +648,15 @@
           }
         ],
         "key_facts": {
-          "close": 3899.959,
-          "pos60": 0.4,
-          "pos120": 0.2,
-          "dd120": -20.02,
-          "ma20_slope_5d": -0.401,
-          "ma60_slope_5d": -1.122,
-          "below_ma20_days": 12,
-          "rsi6": 13.7,
-          "rsi12": 29.9,
+          "close": 3912.01,
+          "pos60": 3.0,
+          "pos120": 1.4,
+          "dd120": -19.78,
+          "ma20_slope_5d": -0.605,
+          "ma60_slope_5d": -1.064,
+          "below_ma20_days": 13,
+          "rsi6": 26.4,
+          "rsi12": 33.8,
           "macd_top_div_recent5": false,
           "macd_bottom_div_recent10": true,
           "macd_golden": false,
@@ -664,10 +664,10 @@
           "above_ma5_ma10": false,
           "above_ma20": false,
           "bear_align": true,
-          "ret5": -2.19,
-          "ret20": -5.21,
+          "ret5": -1.13,
+          "ret20": -4.17,
           "long_lower_shadow": false,
-          "atr_pct": 1.2
+          "atr_pct": 1.16
         }
       },
       "credibility": {
@@ -677,12 +677,6 @@
         "breadth_available": false
       },
       "stage_series_tail": [
-        {
-          "date": "2026-09-29",
-          "stage": "S3",
-          "top": 33.3,
-          "bottom": 48.0
-        },
         {
           "date": "2026-09-30",
           "stage": "S3",
@@ -1036,26 +1030,32 @@
           "stage": "S3",
           "top": 33.3,
           "bottom": 58.0
+        },
+        {
+          "date": "2026-12-29",
+          "stage": "S3",
+          "top": 33.3,
+          "bottom": 53.0
         }
       ]
     },
     "000905": {
       "name": "中证500",
       "evidence": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "stage": "S3",
         "stage_name": "下跌趋势形成",
         "stage_summary": "趋势已经转弱或下跌趋势形成，需区分短期调整与中期破坏。",
         "top_type": null,
         "bottom_sub": null,
-        "top_score": 23.3,
-        "bottom_score": 48.0,
+        "top_score": 27.8,
+        "bottom_score": 53.0,
         "top_items": [
           {
             "name": "价格位置",
             "score": 0,
             "max": 20,
-            "reason": "近60日区间位置 28.5/100"
+            "reason": "近60日区间位置 28.8/100"
           },
           {
             "name": "MACD顶背离",
@@ -1067,13 +1067,13 @@
             "name": "RSI超买/转弱",
             "score": 0,
             "max": 15,
-            "reason": "RSI6=32.0"
+            "reason": "RSI6=32.9"
           },
           {
             "name": "均线斜率变化",
-            "score": 6,
+            "score": 10,
             "max": 15,
-            "reason": "MA20五日斜率=0.90%"
+            "reason": "MA20五日斜率=0.46%"
           },
           {
             "name": "量价背离",
@@ -1085,7 +1085,7 @@
             "name": "趋势结构走弱",
             "score": 10,
             "max": 10,
-            "reason": "连续4日收于MA20下方；空头排列=是"
+            "reason": "连续5日收于MA20下方；空头排列=是"
           },
           {
             "name": "高位K线警示",
@@ -1105,19 +1105,19 @@
             "name": "阶段回撤幅度",
             "score": 15,
             "max": 15,
-            "reason": "距近120日高点 -27.1%"
+            "reason": "距近120日高点 -27.0%"
           },
           {
             "name": "60/120日区间位置",
             "score": 10,
             "max": 15,
-            "reason": "近120日区间位置 16.1/100"
+            "reason": "近120日区间位置 16.2/100"
           },
           {
             "name": "RSI超卖与回升",
             "score": 0,
             "max": 15,
-            "reason": "RSI6=32.0"
+            "reason": "RSI6=32.9"
           },
           {
             "name": "MACD底背离",
@@ -1127,9 +1127,9 @@
           },
           {
             "name": "下跌动能衰减",
-            "score": 5,
+            "score": 10,
             "max": 15,
-            "reason": "ATR=回落；长下影=无"
+            "reason": "ATR=回落；长下影=有"
           },
           {
             "name": "初步反弹信号",
@@ -1151,15 +1151,15 @@
           }
         ],
         "key_facts": {
-          "close": 6311.96,
-          "pos60": 28.5,
-          "pos120": 16.1,
-          "dd120": -27.05,
-          "ma20_slope_5d": 0.896,
-          "ma60_slope_5d": -1.646,
-          "below_ma20_days": 4,
-          "rsi6": 32.0,
-          "rsi12": 42.0,
+          "close": 6316.01,
+          "pos60": 28.8,
+          "pos120": 16.2,
+          "dd120": -27.01,
+          "ma20_slope_5d": 0.464,
+          "ma60_slope_5d": -1.591,
+          "below_ma20_days": 5,
+          "rsi6": 32.9,
+          "rsi12": 42.3,
           "macd_top_div_recent5": false,
           "macd_bottom_div_recent10": true,
           "macd_golden": false,
@@ -1167,10 +1167,10 @@
           "above_ma5_ma10": false,
           "above_ma20": false,
           "bear_align": true,
-          "ret5": -3.95,
-          "ret20": -3.97,
-          "long_lower_shadow": false,
-          "atr_pct": 2.32
+          "ret5": -2.61,
+          "ret20": -2.78,
+          "long_lower_shadow": true,
+          "atr_pct": 2.27
         }
       },
       "credibility": {
@@ -1180,12 +1180,6 @@
         "breadth_available": false
       },
       "stage_series_tail": [
-        {
-          "date": "2026-09-29",
-          "stage": "S3",
-          "top": 33.3,
-          "bottom": 53.0
-        },
         {
           "date": "2026-09-30",
           "stage": "S3",
@@ -1539,26 +1533,32 @@
           "stage": "S3",
           "top": 23.3,
           "bottom": 48.0
+        },
+        {
+          "date": "2026-12-29",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 53.0
         }
       ]
     },
     "000852": {
       "name": "中证1000",
       "evidence": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "stage": "S3",
         "stage_name": "下跌趋势形成",
         "stage_summary": "趋势已经转弱或下跌趋势形成，需区分短期调整与中期破坏。",
         "top_type": null,
         "bottom_sub": null,
-        "top_score": 23.3,
+        "top_score": 27.8,
         "bottom_score": 53.0,
         "top_items": [
           {
             "name": "价格位置",
             "score": 0,
             "max": 20,
-            "reason": "近60日区间位置 20.4/100"
+            "reason": "近60日区间位置 22.7/100"
           },
           {
             "name": "MACD顶背离",
@@ -1570,13 +1570,13 @@
             "name": "RSI超买/转弱",
             "score": 0,
             "max": 15,
-            "reason": "RSI6=31.3"
+            "reason": "RSI6=36.6"
           },
           {
             "name": "均线斜率变化",
-            "score": 6,
+            "score": 10,
             "max": 15,
-            "reason": "MA20五日斜率=0.74%"
+            "reason": "MA20五日斜率=0.25%"
           },
           {
             "name": "量价背离",
@@ -1588,7 +1588,7 @@
             "name": "趋势结构走弱",
             "score": 10,
             "max": 10,
-            "reason": "连续4日收于MA20下方；空头排列=是"
+            "reason": "连续5日收于MA20下方；空头排列=是"
           },
           {
             "name": "高位K线警示",
@@ -1608,19 +1608,19 @@
             "name": "阶段回撤幅度",
             "score": 15,
             "max": 15,
-            "reason": "距近120日高点 -30.4%"
+            "reason": "距近120日高点 -28.5%"
           },
           {
             "name": "60/120日区间位置",
             "score": 15,
             "max": 15,
-            "reason": "近120日区间位置 12.4/100"
+            "reason": "近120日区间位置 14.5/100"
           },
           {
             "name": "RSI超卖与回升",
             "score": 0,
             "max": 15,
-            "reason": "RSI6=31.3"
+            "reason": "RSI6=36.6"
           },
           {
             "name": "MACD底背离",
@@ -1654,15 +1654,15 @@
           }
         ],
         "key_facts": {
-          "close": 5897.71,
-          "pos60": 20.4,
-          "pos120": 12.4,
-          "dd120": -30.39,
-          "ma20_slope_5d": 0.739,
-          "ma60_slope_5d": -2.084,
-          "below_ma20_days": 4,
-          "rsi6": 31.3,
-          "rsi12": 39.9,
+          "close": 5933.725,
+          "pos60": 22.7,
+          "pos120": 14.5,
+          "dd120": -28.52,
+          "ma20_slope_5d": 0.249,
+          "ma60_slope_5d": -2.03,
+          "below_ma20_days": 5,
+          "rsi6": 36.6,
+          "rsi12": 41.9,
           "macd_top_div_recent5": false,
           "macd_bottom_div_recent10": true,
           "macd_golden": false,
@@ -1670,10 +1670,10 @@
           "above_ma5_ma10": false,
           "above_ma20": false,
           "bear_align": true,
-          "ret5": -5.77,
-          "ret20": -5.86,
+          "ret5": -3.24,
+          "ret20": -4.22,
           "long_lower_shadow": false,
-          "atr_pct": 2.91
+          "atr_pct": 2.84
         }
       },
       "credibility": {
@@ -1683,12 +1683,6 @@
         "breadth_available": false
       },
       "stage_series_tail": [
-        {
-          "date": "2026-09-29",
-          "stage": "S3",
-          "top": 26.7,
-          "bottom": 48.0
-        },
         {
           "date": "2026-09-30",
           "stage": "S3",
@@ -2042,13 +2036,19 @@
           "stage": "S3",
           "top": 23.3,
           "bottom": 53.0
+        },
+        {
+          "date": "2026-12-29",
+          "stage": "S3",
+          "top": 27.8,
+          "bottom": 53.0
         }
       ]
     },
     "399006": {
       "name": "创业板指",
       "evidence": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "stage": "S4",
         "stage_name": "下跌加速与恐慌释放",
         "stage_summary": "出现加速下跌或恐慌抛售；超卖本身不等于底部。",
@@ -2061,7 +2061,7 @@
             "name": "价格位置",
             "score": 0,
             "max": 20,
-            "reason": "近60日区间位置 1.1/100"
+            "reason": "近60日区间位置 1.7/100"
           },
           {
             "name": "MACD顶背离",
@@ -2073,13 +2073,13 @@
             "name": "RSI超买/转弱",
             "score": 0,
             "max": 15,
-            "reason": "RSI6=26.2"
+            "reason": "RSI6=28.4"
           },
           {
             "name": "均线斜率变化",
             "score": 15,
             "max": 15,
-            "reason": "MA20五日斜率=-1.07%"
+            "reason": "MA20五日斜率=-1.66%"
           },
           {
             "name": "量价背离",
@@ -2091,7 +2091,7 @@
             "name": "趋势结构走弱",
             "score": 10,
             "max": 10,
-            "reason": "连续5日收于MA20下方；空头排列=是"
+            "reason": "连续6日收于MA20下方；空头排列=是"
           },
           {
             "name": "高位K线警示",
@@ -2111,19 +2111,19 @@
             "name": "阶段回撤幅度",
             "score": 15,
             "max": 15,
-            "reason": "距近120日高点 -45.4%"
+            "reason": "距近120日高点 -45.3%"
           },
           {
             "name": "60/120日区间位置",
             "score": 15,
             "max": 15,
-            "reason": "近120日区间位置 0.6/100"
+            "reason": "近120日区间位置 0.9/100"
           },
           {
             "name": "RSI超卖与回升",
             "score": 10,
             "max": 15,
-            "reason": "RSI6=26.2"
+            "reason": "RSI6=28.4"
           },
           {
             "name": "MACD底背离",
@@ -2157,15 +2157,15 @@
           }
         ],
         "key_facts": {
-          "close": 2194.403,
-          "pos60": 1.1,
-          "pos120": 0.6,
-          "dd120": -45.39,
-          "ma20_slope_5d": -1.072,
-          "ma60_slope_5d": -3.527,
-          "below_ma20_days": 5,
-          "rsi6": 26.2,
-          "rsi12": 35.4,
+          "close": 2199.484,
+          "pos60": 1.7,
+          "pos120": 0.9,
+          "dd120": -45.26,
+          "ma20_slope_5d": -1.656,
+          "ma60_slope_5d": -3.441,
+          "below_ma20_days": 6,
+          "rsi6": 28.4,
+          "rsi12": 36.1,
           "macd_top_div_recent5": false,
           "macd_bottom_div_recent10": true,
           "macd_golden": false,
@@ -2173,10 +2173,10 @@
           "above_ma5_ma10": false,
           "above_ma20": false,
           "bear_align": true,
-          "ret5": -7.23,
-          "ret20": -13.68,
+          "ret5": -3.74,
+          "ret20": -10.92,
           "long_lower_shadow": false,
-          "atr_pct": 3.42
+          "atr_pct": 3.32
         }
       },
       "credibility": {
@@ -2186,12 +2186,6 @@
         "breadth_available": false
       },
       "stage_series_tail": [
-        {
-          "date": "2026-09-29",
-          "stage": "S4",
-          "top": 33.3,
-          "bottom": 57.0
-        },
         {
           "date": "2026-09-30",
           "stage": "S4",
@@ -2545,26 +2539,32 @@
           "stage": "S4",
           "top": 33.3,
           "bottom": 57.0
+        },
+        {
+          "date": "2026-12-29",
+          "stage": "S4",
+          "top": 33.3,
+          "bottom": 57.0
         }
       ]
     },
     "000688": {
       "name": "科创50",
       "evidence": {
-        "date": "2026-12-28",
-        "stage": "S4",
-        "stage_name": "下跌加速与恐慌释放",
-        "stage_summary": "出现加速下跌或恐慌抛售；超卖本身不等于底部。",
+        "date": "2026-12-29",
+        "stage": "S3",
+        "stage_name": "下跌趋势形成",
+        "stage_summary": "趋势已经转弱或下跌趋势形成，需区分短期调整与中期破坏。",
         "top_type": null,
         "bottom_sub": null,
         "top_score": 26.7,
-        "bottom_score": 62.0,
+        "bottom_score": 57.0,
         "top_items": [
           {
             "name": "价格位置",
             "score": 0,
             "max": 20,
-            "reason": "近60日区间位置 14.5/100"
+            "reason": "近60日区间位置 17.3/100"
           },
           {
             "name": "MACD顶背离",
@@ -2576,13 +2576,13 @@
             "name": "RSI超买/转弱",
             "score": 0,
             "max": 15,
-            "reason": "RSI6=19.9"
+            "reason": "RSI6=22.9"
           },
           {
             "name": "均线斜率变化",
             "score": 15,
             "max": 15,
-            "reason": "MA20五日斜率=-0.52%"
+            "reason": "MA20五日斜率=-1.21%"
           },
           {
             "name": "量价背离",
@@ -2594,7 +2594,7 @@
             "name": "趋势结构走弱",
             "score": 4,
             "max": 10,
-            "reason": "连续6日收于MA20下方；空头排列=否"
+            "reason": "连续7日收于MA20下方；空头排列=否"
           },
           {
             "name": "高位K线警示",
@@ -2614,19 +2614,19 @@
             "name": "阶段回撤幅度",
             "score": 15,
             "max": 15,
-            "reason": "距近120日高点 -44.5%"
+            "reason": "距近120日高点 -44.3%"
           },
           {
             "name": "60/120日区间位置",
             "score": 15,
             "max": 15,
-            "reason": "近120日区间位置 5.9/100"
+            "reason": "近120日区间位置 6.3/100"
           },
           {
             "name": "RSI超卖与回升",
-            "score": 15,
+            "score": 10,
             "max": 15,
-            "reason": "RSI6=19.9"
+            "reason": "RSI6=22.9"
           },
           {
             "name": "MACD底背离",
@@ -2660,15 +2660,15 @@
           }
         ],
         "key_facts": {
-          "close": 1212.067,
-          "pos60": 14.5,
-          "pos120": 5.9,
-          "dd120": -44.55,
-          "ma20_slope_5d": -0.517,
-          "ma60_slope_5d": -2.384,
-          "below_ma20_days": 6,
-          "rsi6": 19.9,
-          "rsi12": 34.2,
+          "close": 1216.624,
+          "pos60": 17.3,
+          "pos120": 6.3,
+          "dd120": -44.34,
+          "ma20_slope_5d": -1.209,
+          "ma60_slope_5d": -2.365,
+          "below_ma20_days": 7,
+          "rsi6": 22.9,
+          "rsi12": 35.3,
           "macd_top_div_recent5": false,
           "macd_bottom_div_recent10": true,
           "macd_golden": false,
@@ -2676,10 +2676,10 @@
           "above_ma5_ma10": false,
           "above_ma20": false,
           "bear_align": false,
-          "ret5": -8.87,
-          "ret20": -14.76,
+          "ret5": -4.98,
+          "ret20": -11.3,
           "long_lower_shadow": false,
-          "atr_pct": 4.1
+          "atr_pct": 3.97
         }
       },
       "credibility": {
@@ -2689,12 +2689,6 @@
         "breadth_available": false
       },
       "stage_series_tail": [
-        {
-          "date": "2026-09-29",
-          "stage": "S3",
-          "top": 16.7,
-          "bottom": 30.0
-        },
         {
           "date": "2026-09-30",
           "stage": "S4",
@@ -3048,6 +3042,12 @@
           "stage": "S4",
           "top": 26.7,
           "bottom": 62.0
+        },
+        {
+          "date": "2026-12-29",
+          "stage": "S3",
+          "top": 26.7,
+          "bottom": 57.0
         }
       ]
     }

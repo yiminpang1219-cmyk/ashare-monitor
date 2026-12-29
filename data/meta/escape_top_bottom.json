@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:24:25+00:00",
+  "generated_at": "2026-12-29T08:04:26+00:00",
   "method": {
     "event": "滚动最高点回撤达阈值后60个交易日内最低点；阈值：上证-8%/沪深300、中证500 -10%/中证1000 -12%/创业板、科创50 -15%",
     "signal": "仅用截至当日数据；共振跨指数按当日可得指数计算；无未来函数",
@@ -221,7 +221,7 @@
           "trough_i": 3572,
           "peak_date": "2024-05-20",
           "trough_date": "2024-09-13",
-          "peak_close": 3171.14,
+          "peak_close": 3171.15,
           "trough_close": 2704.09,
           "drawdown_pct": -14.73,
           "days_peak_to_trough": 83,
@@ -428,10 +428,10 @@
             "avg_lead_days": 10,
             "median_lead_days": 10,
             "avg_drawdown_at_alert": -2.8,
-            "alert_events": 13,
+            "alert_events": 14,
             "true_alerts": 1,
-            "false_alerts": 12,
-            "precision": 0.077,
+            "false_alerts": 13,
+            "precision": 0.071,
             "hits": [
               {
                 "peak_date": "2026-03-02",
@@ -971,9 +971,9 @@
             "avg_lead_days": null,
             "median_lead_days": null,
             "avg_drawdown_at_alert": null,
-            "alert_events": 17,
+            "alert_events": 18,
             "true_alerts": 0,
-            "false_alerts": 17,
+            "false_alerts": 18,
             "precision": 0.0,
             "hits": [],
             "misses": [
@@ -1173,10 +1173,10 @@
             "avg_lead_days": 10,
             "median_lead_days": 10,
             "avg_drawdown_at_alert": -2.8,
-            "alert_events": 20,
+            "alert_events": 21,
             "true_alerts": 3,
-            "false_alerts": 17,
-            "precision": 0.15,
+            "false_alerts": 18,
+            "precision": 0.143,
             "hits": [
               {
                 "peak_date": "2026-03-02",
@@ -2855,9 +2855,9 @@
       },
       "baseline": {
         "全样本": {
-          "days": 482,
-          "avg_r10": 0.27,
-          "win_r10": 57.2
+          "days": 483,
+          "avg_r10": 0.26,
+          "win_r10": 57.1
         },
         "仅底部区域": {
           "days": 71,
@@ -2866,13 +2866,13 @@
         }
       },
       "current": {
-        "date": "2026-12-28",
-        "close": 3553.67,
-        "pos60": 24.1,
-        "top_score": 48,
-        "below_ma20_days": 5,
-        "rsi6": 21.6,
-        "macd_hist": -11.72,
+        "date": "2026-12-29",
+        "close": 3562.5,
+        "pos60": 26.3,
+        "top_score": 70,
+        "below_ma20_days": 6,
+        "rsi6": 30.6,
+        "macd_hist": -11.45,
         "buy_signals_last_5d": []
       }
     },
@@ -5617,7 +5617,7 @@
               "avg": -1.62,
               "median": -1.97,
               "win_pct": 26.7,
-              "worst": -6.08
+              "worst": -6.07
             },
             "r20": {
               "n": 15,
@@ -5651,24 +5651,24 @@
       },
       "baseline": {
         "全样本": {
-          "days": 482,
+          "days": 483,
           "avg_r10": 0.13,
-          "win_r10": 51.3
+          "win_r10": 51.2
         },
         "仅底部区域": {
-          "days": 120,
-          "avg_r10": -0.43,
-          "win_r10": 44.5
+          "days": 121,
+          "avg_r10": -0.44,
+          "win_r10": 44.1
         }
       },
       "current": {
-        "date": "2026-12-28",
-        "close": 3899.96,
-        "pos60": 4.4,
-        "top_score": 60,
-        "below_ma20_days": 12,
-        "rsi6": 13.7,
-        "macd_hist": -13.97,
+        "date": "2026-12-29",
+        "close": 3912.01,
+        "pos60": 6.8,
+        "top_score": 70,
+        "below_ma20_days": 13,
+        "rsi6": 26.4,
+        "macd_hist": -12.53,
         "buy_signals_last_5d": []
       }
     },
@@ -5861,7 +5861,7 @@
           "trough_i": 1546,
           "peak_date": "2016-04-14",
           "trough_date": "2016-05-18",
-          "peak_close": 6401.85,
+          "peak_close": 6401.86,
           "trough_close": 5631.19,
           "drawdown_pct": -12.04,
           "days_peak_to_trough": 23,
@@ -6029,7 +6029,7 @@
           "trough_i": 3649,
           "peak_date": "2024-11-11",
           "trough_date": "2025-01-10",
-          "peak_close": 6330.61,
+          "peak_close": 6330.62,
           "trough_close": 5369.28,
           "drawdown_pct": -15.19,
           "days_peak_to_trough": 43,
@@ -6054,7 +6054,7 @@
           "peak_date": "2026-02-27",
           "trough_date": "2026-03-23",
           "peak_close": 8658.45,
-          "trough_close": 7440.74,
+          "trough_close": 7440.75,
           "drawdown_pct": -14.06,
           "days_peak_to_trough": 16,
           "pos60_at_peak": 99.3,
@@ -6066,7 +6066,7 @@
           "peak_date": "2026-05-13",
           "trough_date": "2026-07-30",
           "peak_close": 8918.24,
-          "trough_close": 7309.57,
+          "trough_close": 7309.58,
           "drawdown_pct": -18.04,
           "days_peak_to_trough": 55,
           "pos60_at_peak": 99.5,
@@ -9165,9 +9165,9 @@
       },
       "baseline": {
         "全样本": {
-          "days": 482,
-          "avg_r10": 0.47,
-          "win_r10": 57.2
+          "days": 483,
+          "avg_r10": 0.46,
+          "win_r10": 57.1
         },
         "仅底部区域": {
           "days": 80,
@@ -9176,13 +9176,13 @@
         }
       },
       "current": {
-        "date": "2026-12-28",
-        "close": 6311.96,
-        "pos60": 30.2,
-        "top_score": 56,
-        "below_ma20_days": 4,
-        "rsi6": 32.0,
-        "macd_hist": -28.32,
+        "date": "2026-12-29",
+        "close": 6316.01,
+        "pos60": 30.4,
+        "top_score": 66,
+        "below_ma20_days": 5,
+        "rsi6": 32.9,
+        "macd_hist": -33.44,
         "buy_signals_last_5d": []
       }
     },
@@ -12472,24 +12472,24 @@
       },
       "baseline": {
         "全样本": {
-          "days": 482,
-          "avg_r10": 0.29,
-          "win_r10": 57.6
+          "days": 483,
+          "avg_r10": 0.28,
+          "win_r10": 57.5
         },
         "仅底部区域": {
-          "days": 73,
+          "days": 74,
           "avg_r10": 0.98,
           "win_r10": 64.3
         }
       },
       "current": {
-        "date": "2026-12-28",
-        "close": 5897.71,
-        "pos60": 23.0,
-        "top_score": 56,
-        "below_ma20_days": 4,
-        "rsi6": 31.3,
-        "macd_hist": -23.13,
+        "date": "2026-12-29",
+        "close": 5933.73,
+        "pos60": 24.9,
+        "top_score": 66,
+        "below_ma20_days": 5,
+        "rsi6": 36.6,
+        "macd_hist": -27.49,
         "buy_signals_last_5d": []
       }
     },
@@ -15221,10 +15221,10 @@
               "worst": -17.65
             },
             "r20": {
-              "n": 5,
-              "avg": -12.15,
-              "median": -22.51,
-              "win_pct": 40.0,
+              "n": 6,
+              "avg": -11.95,
+              "median": -16.71,
+              "win_pct": 33.3,
               "worst": -25.51
             },
             "r40": {
@@ -15366,24 +15366,24 @@
       },
       "baseline": {
         "全样本": {
-          "days": 482,
-          "avg_r10": 0.47,
-          "win_r10": 55.9
+          "days": 483,
+          "avg_r10": 0.45,
+          "win_r10": 55.8
         },
         "仅底部区域": {
-          "days": 116,
-          "avg_r10": -1.81,
-          "win_r10": 38.7
+          "days": 117,
+          "avg_r10": -1.84,
+          "win_r10": 38.3
         }
       },
       "current": {
-        "date": "2026-12-28",
-        "close": 2194.4,
-        "pos60": 3.9,
-        "top_score": 68,
-        "below_ma20_days": 5,
-        "rsi6": 26.2,
-        "macd_hist": -14.06,
+        "date": "2026-12-29",
+        "close": 2199.48,
+        "pos60": 4.4,
+        "top_score": 78,
+        "below_ma20_days": 6,
+        "rsi6": 28.4,
+        "macd_hist": -14.09,
         "buy_signals_last_5d": []
       }
     },
@@ -17919,24 +17919,24 @@
       },
       "baseline": {
         "全样本": {
-          "days": 482,
-          "avg_r10": 0.94,
-          "win_r10": 51.7
+          "days": 483,
+          "avg_r10": 0.92,
+          "win_r10": 51.6
         },
         "仅底部区域": {
-          "days": 116,
+          "days": 117,
           "avg_r10": 1.08,
           "win_r10": 56.6
         }
       },
       "current": {
-        "date": "2026-12-28",
-        "close": 1212.07,
-        "pos60": 17.9,
-        "top_score": 56,
-        "below_ma20_days": 6,
-        "rsi6": 19.9,
-        "macd_hist": -31.31,
+        "date": "2026-12-29",
+        "close": 1216.62,
+        "pos60": 18.9,
+        "top_score": 66,
+        "below_ma20_days": 7,
+        "rsi6": 22.9,
+        "macd_hist": -31.56,
         "buy_signals_last_5d": []
       }
     }
